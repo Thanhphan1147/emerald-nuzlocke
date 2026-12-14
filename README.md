@@ -2,6 +2,8 @@
 
 A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
 
+**Live:** https://thanhphan1147.github.io/emerald-nuzlocke/
+
 ## What it does
 
 - Story-ordered route list, split into chapters from Littleroot to the Elite Four.
