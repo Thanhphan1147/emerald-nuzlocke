@@ -1,0 +1,69 @@
+# Emerald Nuzlocke
+
+A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
+
+## What it does
+
+- Story-ordered route list, split into chapters from Littleroot to the Elite Four.
+- Tap a route to pick one of its Emerald encounters.
+- Dupes clause is on by default: species you already caught are greyed out on later routes. Toggle it off if you play without the clause.
+- Key items and hidden items for every location, with optional check-offs.
+- Hardcore level caps for every rival, villain, gym leader, Elite Four member, and the champion.
+- Everything is saved locally in your browser. No account, no backend.
+- Optional routes and post-game areas are kept separate so the main story stays clean.
+
+## Data sources
+
+- **Encounters:** [PokéAPI](https://pokeapi.co/) location-area data, filtered to Emerald.
+- **Level caps and boss teams:** [berger130706/pokemon-nuzlocke-level-caps](https://github.com/berger130706/pokemon-nuzlocke-level-caps).
+- **Items:** [Altissimo1's Ruby / Sapphire / Emerald location guides](https://github.com/Altissimo1/altissimo1.github.io).
+- **Sprites:** [PokéAPI sprites](https://github.com/PokeAPI/sprites).
+- Story order and chapter grouping were assembled for this tracker from a normal Emerald playthrough.
+
+The generated `data/emerald.json` is committed, so the site has no runtime API dependency. Sprites are stored in `assets/sprites/`.
+
+## Run locally
+
+Any static file server works:
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+Do not open `index.html` with the `file://` protocol; the data fetch needs HTTP.
+
+## Rebuild the data
+
+```bash
+pip install beautifulsoup4
+python3 scripts/build_data.py
+```
+
+Fetches are cached in `.cache/` to keep rebuilds quick and polite. Delete that folder to force fresh source data.
+
+## Docker
+
+```bash
+docker compose up --build
+# open http://localhost:8080
+```
+
+Or without Compose:
+
+```bash
+docker build -t emerald-nuzlocke .
+docker run --rm -p 8080:80 emerald-nuzlocke
+```
+
+## Deploy to GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` publishes the repository root to GitHub Pages on every push to `main`.
+
+1. Create a repository and push this folder to `main`.
+2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+3. The first workflow run will publish the site.
+
+## Notes
+
+This is an unofficial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak, and The Pokémon Company. No game ROMs or copyrighted game assets are included; sprites are fetched from the public PokéAPI sprite repository.
