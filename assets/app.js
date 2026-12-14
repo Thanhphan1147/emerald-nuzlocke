@@ -129,6 +129,29 @@
     }
   }
 
+  function sanitizeState() {
+    for (const routeId of Object.keys(state.encounters)) {
+      const route = state.routeById[routeId];
+      if (!route || !route.encounters.some((entry) => entry.slug === state.encounters[routeId])) {
+        delete state.encounters[routeId];
+      }
+    }
+    for (const routeId of Object.keys(state.items)) {
+      const route = state.routeById[routeId];
+      if (!route) {
+        delete state.items[routeId];
+        continue;
+      }
+      const allowed = new Set(
+        [...route.items.key, ...route.items.hidden, ...route.items.other].map(itemKey),
+      );
+      for (const key of Object.keys(state.items[routeId])) {
+        if (!allowed.has(key)) delete state.items[routeId][key];
+      }
+      if (!Object.keys(state.items[routeId]).length) delete state.items[routeId];
+    }
+  }
+
   function chapterOf(route) {
     return state.chapters.find((chapter) => chapter.id === route.chapter) || null;
   }
@@ -834,6 +857,7 @@
       state.chapters = data.chapters;
       state.caps = data.caps;
       loadState();
+      sanitizeState();
       renderChapterNav();
       renderFeed();
       renderSummary();
