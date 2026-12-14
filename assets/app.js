@@ -334,7 +334,10 @@
     }
     const chips = $$(".chapter-chip");
     for (const chip of chips) {
-      chip.classList.toggle("is-active", chip.dataset.chapter === activeId);
+      const isActive = chip.dataset.chapter === activeId;
+      chip.classList.toggle("is-active", isActive);
+      if (isActive) chip.setAttribute("aria-current", "true");
+      else chip.removeAttribute("aria-current");
     }
   }
 
