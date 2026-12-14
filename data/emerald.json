@@ -1724,8 +1724,7 @@
           "chance": 4,
           "notes": [],
           "types": [
-            "psychic",
-            "fairy"
+            "psychic"
           ]
         },
         {
@@ -1771,8 +1770,7 @@
           "chance": 99,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -1900,7 +1898,6 @@
       "typeCounts": [
         "bug",
         "dark",
-        "fairy",
         "grass",
         "normal",
         "psychic",
@@ -1940,8 +1937,7 @@
           "chance": 100,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -2086,7 +2082,6 @@
       },
       "encounterCount": 4,
       "typeCounts": [
-        "fairy",
         "water"
       ]
     },
@@ -2173,8 +2168,7 @@
           "chance": 20,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -2446,7 +2440,6 @@
       "typeCounts": [
         "bug",
         "dark",
-        "fairy",
         "flying",
         "normal",
         "water"
@@ -5338,8 +5331,7 @@
           "chance": 100,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -5594,7 +5586,6 @@
       "typeCounts": [
         "bug",
         "dark",
-        "fairy",
         "grass",
         "poison",
         "water"
@@ -5933,8 +5924,7 @@
           "chance": 99,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -6154,7 +6144,6 @@
       },
       "encounterCount": 9,
       "typeCounts": [
-        "fairy",
         "grass",
         "ground",
         "psychic",
@@ -6219,8 +6208,7 @@
           "chance": 25,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         }
       ],
@@ -6268,7 +6256,6 @@
       },
       "encounterCount": 2,
       "typeCounts": [
-        "fairy",
         "fire",
         "ground",
         "water"
@@ -6820,8 +6807,7 @@
           "chance": 99,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -7000,7 +6986,6 @@
       "encounterCount": 10,
       "typeCounts": [
         "dark",
-        "fairy",
         "flying",
         "grass",
         "ground",
@@ -7932,8 +7917,7 @@
           "chance": 10,
           "notes": [],
           "types": [
-            "normal",
-            "fairy"
+            "normal"
           ]
         },
         {
@@ -8169,7 +8153,6 @@
       },
       "encounterCount": 9,
       "typeCounts": [
-        "fairy",
         "flying",
         "normal",
         "poison",
@@ -9434,8 +9417,7 @@
           "chance": 100,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -9795,7 +9777,6 @@
       "encounterCount": 10,
       "typeCounts": [
         "dark",
-        "fairy",
         "grass",
         "ground",
         "normal",
@@ -10859,7 +10840,7 @@
           "chance": 5,
           "notes": [],
           "types": [
-            "fairy"
+            "normal"
           ]
         },
         {
@@ -10976,8 +10957,7 @@
           "chance": 39,
           "notes": [],
           "types": [
-            "water",
-            "fairy"
+            "water"
           ]
         },
         {
@@ -11269,7 +11249,6 @@
         "bug",
         "dark",
         "electric",
-        "fairy",
         "fighting",
         "fire",
         "flying",
@@ -17372,8 +17351,7 @@
           "chance": 5,
           "notes": [],
           "types": [
-            "steel",
-            "fairy"
+            "steel"
           ]
         },
         {
@@ -17596,7 +17574,6 @@
       "encounterCount": 16,
       "typeCounts": [
         "dark",
-        "fairy",
         "fighting",
         "flying",
         "ghost",

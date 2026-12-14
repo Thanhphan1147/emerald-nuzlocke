@@ -43,6 +43,15 @@ RSE_BASE = "https://raw.githubusercontent.com/Altissimo1/altissimo1.github.io/ma
 
 STARTERS = {"treecko", "torchic", "mudkip"}
 
+# PokéAPI uses modern typings; these species gained/changed types after Gen III.
+GEN3_TYPES = {
+    "jigglypuff": ["normal"],
+    "marill": ["water"],
+    "mawile": ["steel"],
+    "ralts": ["psychic"],
+    "snubbull": ["normal"],
+}
+
 
 def fetch(url: str, cache_key: str, binary: bool = False):
     """Fetch a URL with a small disk cache so rebuilds are quick and kind."""
@@ -449,7 +458,7 @@ def build_encounters(routes: list[dict]) -> tuple[dict, dict]:
 def fetch_pokemon_meta(pokemon: dict[int, dict]) -> None:
     for pid, info in pokemon.items():
         data = pokeapi(f"pokemon/{pid}")
-        info["types"] = [t["type"]["name"] for t in data.get("types", [])]
+        info["types"] = GEN3_TYPES.get(info["slug"], [t["type"]["name"] for t in data.get("types", [])])
         sprite_path = SPRITE_DIR / f"{pid}.png"
         if not sprite_path.exists():
             raw = fetch(data["sprites"]["front_default"], f"sprites/{pid}.png", binary=True)
