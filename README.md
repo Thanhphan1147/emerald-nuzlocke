@@ -8,8 +8,10 @@ A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
 
 - Story-ordered route list, split into chapters from Littleroot to the Elite Four.
 - Tap a route to pick one of its Emerald encounters.
-- Dupes clause is on by default: species you already caught are greyed out on later routes. Toggle it off if you play without the clause.
+- Dupes clause is on by default and includes evolution lines: if you caught a Poochyena, later Mightyena encounters are greyed out too. Toggle it off if you play without the clause.
 - Key items and hidden items for every location, with optional check-offs.
+- Level-up learnsets for every caught Pokémon, pulled from Emerald move data.
+- A full 25-nature chart for planning stat changes.
 - Hardcore level caps for every rival, villain, gym leader, Elite Four member, and the champion.
 - Everything is saved locally in your browser. No account, no backend.
 - Optional routes and post-game areas are kept separate so the main story stays clean.
@@ -17,6 +19,7 @@ A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
 ## Data sources
 
 - **Encounters:** [PokéAPI](https://pokeapi.co/) location-area data, filtered to Emerald.
+- **Learnsets, evolution lines, and move data:** [PokéAPI](https://pokeapi.co/) Pokémon, species, evolution-chain, and move endpoints, filtered to Emerald level-up moves.
 - **Level caps and boss teams:** [berger130706/pokemon-nuzlocke-level-caps](https://github.com/berger130706/pokemon-nuzlocke-level-caps).
 - **Items:** [Altissimo1's Ruby / Sapphire / Emerald location guides](https://github.com/Altissimo1/altissimo1.github.io).
 - **Sprites:** [PokéAPI sprites](https://github.com/PokeAPI/sprites).

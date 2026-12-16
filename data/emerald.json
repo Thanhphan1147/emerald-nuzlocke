@@ -19099,6 +19099,9919 @@
       ]
     }
   ],
+  "species": {
+    "abra": {
+      "id": 63,
+      "name": "Abra",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 27,
+      "family": [
+        "abra",
+        "kadabra",
+        "alakazam"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "teleport"
+        }
+      ]
+    },
+    "absol": {
+      "id": 359,
+      "name": "Absol",
+      "types": [
+        "dark"
+      ],
+      "familyId": 185,
+      "family": [
+        "absol"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 5,
+          "move": "leer"
+        },
+        {
+          "level": 9,
+          "move": "taunt"
+        },
+        {
+          "level": 13,
+          "move": "quick-attack"
+        },
+        {
+          "level": 17,
+          "move": "razor-wind"
+        },
+        {
+          "level": 21,
+          "move": "bite"
+        },
+        {
+          "level": 26,
+          "move": "swords-dance"
+        },
+        {
+          "level": 31,
+          "move": "double-team"
+        },
+        {
+          "level": 36,
+          "move": "slash"
+        },
+        {
+          "level": 41,
+          "move": "future-sight"
+        },
+        {
+          "level": 46,
+          "move": "perish-song"
+        }
+      ]
+    },
+    "aipom": {
+      "id": 190,
+      "name": "Aipom",
+      "types": [
+        "normal"
+      ],
+      "familyId": 93,
+      "family": [
+        "aipom",
+        "ambipom"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 6,
+          "move": "sand-attack"
+        },
+        {
+          "level": 13,
+          "move": "astonish"
+        },
+        {
+          "level": 18,
+          "move": "baton-pass"
+        },
+        {
+          "level": 25,
+          "move": "tickle"
+        },
+        {
+          "level": 31,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 38,
+          "move": "swift"
+        },
+        {
+          "level": 43,
+          "move": "screech"
+        },
+        {
+          "level": 50,
+          "move": "agility"
+        }
+      ]
+    },
+    "altaria": {
+      "id": 334,
+      "name": "Altaria",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "familyId": 168,
+      "family": [
+        "swablu",
+        "altaria"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 1,
+          "move": "sing"
+        },
+        {
+          "level": 8,
+          "move": "astonish"
+        },
+        {
+          "level": 11,
+          "move": "sing"
+        },
+        {
+          "level": 18,
+          "move": "fury-attack"
+        },
+        {
+          "level": 21,
+          "move": "safeguard"
+        },
+        {
+          "level": 28,
+          "move": "mist"
+        },
+        {
+          "level": 31,
+          "move": "take-down"
+        },
+        {
+          "level": 35,
+          "move": "dragon-breath"
+        },
+        {
+          "level": 40,
+          "move": "dragon-dance"
+        },
+        {
+          "level": 45,
+          "move": "refresh"
+        },
+        {
+          "level": 54,
+          "move": "perish-song"
+        },
+        {
+          "level": 59,
+          "move": "sky-attack"
+        }
+      ]
+    },
+    "anorith": {
+      "id": 347,
+      "name": "Anorith",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "familyId": 177,
+      "family": [
+        "anorith",
+        "armaldo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 7,
+          "move": "harden"
+        },
+        {
+          "level": 13,
+          "move": "mud-sport"
+        },
+        {
+          "level": 19,
+          "move": "water-gun"
+        },
+        {
+          "level": 25,
+          "move": "metal-claw"
+        },
+        {
+          "level": 31,
+          "move": "protect"
+        },
+        {
+          "level": 37,
+          "move": "ancient-power"
+        },
+        {
+          "level": 43,
+          "move": "fury-cutter"
+        },
+        {
+          "level": 49,
+          "move": "slash"
+        },
+        {
+          "level": 55,
+          "move": "rock-blast"
+        }
+      ]
+    },
+    "aron": {
+      "id": 304,
+      "name": "Aron",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "familyId": 151,
+      "family": [
+        "aron",
+        "lairon",
+        "aggron"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 10,
+          "move": "headbutt"
+        },
+        {
+          "level": 13,
+          "move": "metal-claw"
+        },
+        {
+          "level": 17,
+          "move": "iron-defense"
+        },
+        {
+          "level": 21,
+          "move": "roar"
+        },
+        {
+          "level": 25,
+          "move": "take-down"
+        },
+        {
+          "level": 29,
+          "move": "iron-tail"
+        },
+        {
+          "level": 34,
+          "move": "protect"
+        },
+        {
+          "level": 39,
+          "move": "metal-sound"
+        },
+        {
+          "level": 44,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "bagon": {
+      "id": 371,
+      "name": "Bagon",
+      "types": [
+        "dragon"
+      ],
+      "familyId": 191,
+      "family": [
+        "bagon",
+        "shelgon",
+        "salamence"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "rage"
+        },
+        {
+          "level": 5,
+          "move": "bite"
+        },
+        {
+          "level": 9,
+          "move": "leer"
+        },
+        {
+          "level": 17,
+          "move": "headbutt"
+        },
+        {
+          "level": 21,
+          "move": "focus-energy"
+        },
+        {
+          "level": 25,
+          "move": "ember"
+        },
+        {
+          "level": 33,
+          "move": "dragon-breath"
+        },
+        {
+          "level": 37,
+          "move": "scary-face"
+        },
+        {
+          "level": 41,
+          "move": "crunch"
+        },
+        {
+          "level": 49,
+          "move": "dragon-claw"
+        },
+        {
+          "level": 53,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "baltoy": {
+      "id": 343,
+      "name": "Baltoy",
+      "types": [
+        "ground",
+        "psychic"
+      ],
+      "familyId": 175,
+      "family": [
+        "baltoy",
+        "claydol"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "confusion"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 5,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 11,
+          "move": "psybeam"
+        },
+        {
+          "level": 15,
+          "move": "rock-tomb"
+        },
+        {
+          "level": 19,
+          "move": "self-destruct"
+        },
+        {
+          "level": 25,
+          "move": "ancient-power"
+        },
+        {
+          "level": 31,
+          "move": "sandstorm"
+        },
+        {
+          "level": 37,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 45,
+          "move": "explosion"
+        }
+      ]
+    },
+    "banette": {
+      "id": 354,
+      "name": "Banette",
+      "types": [
+        "ghost"
+      ],
+      "familyId": 181,
+      "family": [
+        "shuppet",
+        "banette"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "curse"
+        },
+        {
+          "level": 1,
+          "move": "knock-off"
+        },
+        {
+          "level": 1,
+          "move": "night-shade"
+        },
+        {
+          "level": 1,
+          "move": "screech"
+        },
+        {
+          "level": 8,
+          "move": "screech"
+        },
+        {
+          "level": 13,
+          "move": "night-shade"
+        },
+        {
+          "level": 20,
+          "move": "curse"
+        },
+        {
+          "level": 25,
+          "move": "spite"
+        },
+        {
+          "level": 32,
+          "move": "will-o-wisp"
+        },
+        {
+          "level": 39,
+          "move": "feint-attack"
+        },
+        {
+          "level": 48,
+          "move": "shadow-ball"
+        },
+        {
+          "level": 55,
+          "move": "snatch"
+        },
+        {
+          "level": 64,
+          "move": "grudge"
+        }
+      ]
+    },
+    "barboach": {
+      "id": 339,
+      "name": "Barboach",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "familyId": 173,
+      "family": [
+        "barboach",
+        "whiscash"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "mud-slap"
+        },
+        {
+          "level": 6,
+          "move": "mud-sport"
+        },
+        {
+          "level": 6,
+          "move": "water-sport"
+        },
+        {
+          "level": 11,
+          "move": "water-gun"
+        },
+        {
+          "level": 16,
+          "move": "magnitude"
+        },
+        {
+          "level": 21,
+          "move": "amnesia"
+        },
+        {
+          "level": 26,
+          "move": "rest"
+        },
+        {
+          "level": 26,
+          "move": "snore"
+        },
+        {
+          "level": 31,
+          "move": "earthquake"
+        },
+        {
+          "level": 36,
+          "move": "future-sight"
+        },
+        {
+          "level": 41,
+          "move": "fissure"
+        }
+      ]
+    },
+    "beldum": {
+      "id": 374,
+      "name": "Beldum",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "familyId": 192,
+      "family": [
+        "beldum",
+        "metang",
+        "metagross"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "take-down"
+        }
+      ]
+    },
+    "cacnea": {
+      "id": 331,
+      "name": "Cacnea",
+      "types": [
+        "grass"
+      ],
+      "familyId": 167,
+      "family": [
+        "cacnea",
+        "cacturne"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 5,
+          "move": "absorb"
+        },
+        {
+          "level": 9,
+          "move": "growth"
+        },
+        {
+          "level": 13,
+          "move": "leech-seed"
+        },
+        {
+          "level": 17,
+          "move": "sand-attack"
+        },
+        {
+          "level": 21,
+          "move": "pin-missile"
+        },
+        {
+          "level": 25,
+          "move": "ingrain"
+        },
+        {
+          "level": 29,
+          "move": "feint-attack"
+        },
+        {
+          "level": 33,
+          "move": "spikes"
+        },
+        {
+          "level": 37,
+          "move": "needle-arm"
+        },
+        {
+          "level": 41,
+          "move": "cotton-spore"
+        },
+        {
+          "level": 45,
+          "move": "sandstorm"
+        }
+      ]
+    },
+    "carvanha": {
+      "id": 318,
+      "name": "Carvanha",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "familyId": 160,
+      "family": [
+        "carvanha",
+        "sharpedo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 7,
+          "move": "rage"
+        },
+        {
+          "level": 13,
+          "move": "focus-energy"
+        },
+        {
+          "level": 16,
+          "move": "scary-face"
+        },
+        {
+          "level": 22,
+          "move": "crunch"
+        },
+        {
+          "level": 28,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "take-down"
+        },
+        {
+          "level": 37,
+          "move": "swagger"
+        },
+        {
+          "level": 43,
+          "move": "agility"
+        }
+      ]
+    },
+    "cascoon": {
+      "id": 268,
+      "name": "Cascoon",
+      "types": [
+        "bug"
+      ],
+      "familyId": 135,
+      "family": [
+        "wurmple",
+        "silcoon",
+        "beautifly",
+        "cascoon",
+        "dustox"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "harden"
+        }
+      ]
+    },
+    "castform": {
+      "id": 351,
+      "name": "Castform",
+      "types": [
+        "normal"
+      ],
+      "familyId": 179,
+      "family": [
+        "castform"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 10,
+          "move": "ember"
+        },
+        {
+          "level": 10,
+          "move": "powder-snow"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 20,
+          "move": "hail"
+        },
+        {
+          "level": 20,
+          "move": "rain-dance"
+        },
+        {
+          "level": 20,
+          "move": "sunny-day"
+        },
+        {
+          "level": 30,
+          "move": "weather-ball"
+        }
+      ]
+    },
+    "chimecho": {
+      "id": 358,
+      "name": "Chimecho",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 184,
+      "family": [
+        "chingling",
+        "chimecho"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "wrap"
+        },
+        {
+          "level": 6,
+          "move": "growl"
+        },
+        {
+          "level": 9,
+          "move": "astonish"
+        },
+        {
+          "level": 14,
+          "move": "confusion"
+        },
+        {
+          "level": 17,
+          "move": "take-down"
+        },
+        {
+          "level": 22,
+          "move": "uproar"
+        },
+        {
+          "level": 25,
+          "move": "yawn"
+        },
+        {
+          "level": 30,
+          "move": "psywave"
+        },
+        {
+          "level": 33,
+          "move": "double-edge"
+        },
+        {
+          "level": 38,
+          "move": "heal-bell"
+        },
+        {
+          "level": 41,
+          "move": "safeguard"
+        },
+        {
+          "level": 46,
+          "move": "psychic"
+        }
+      ]
+    },
+    "chinchou": {
+      "id": 170,
+      "name": "Chinchou",
+      "types": [
+        "water",
+        "electric"
+      ],
+      "familyId": 86,
+      "family": [
+        "chinchou",
+        "lanturn"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bubble"
+        },
+        {
+          "level": 1,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 5,
+          "move": "supersonic"
+        },
+        {
+          "level": 13,
+          "move": "flail"
+        },
+        {
+          "level": 17,
+          "move": "water-gun"
+        },
+        {
+          "level": 25,
+          "move": "spark"
+        },
+        {
+          "level": 29,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 37,
+          "move": "take-down"
+        },
+        {
+          "level": 41,
+          "move": "hydro-pump"
+        },
+        {
+          "level": 49,
+          "move": "charge"
+        }
+      ]
+    },
+    "clamperl": {
+      "id": 366,
+      "name": "Clamperl",
+      "types": [
+        "water"
+      ],
+      "familyId": 188,
+      "family": [
+        "clamperl",
+        "huntail",
+        "gorebyss"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "clamp"
+        },
+        {
+          "level": 1,
+          "move": "iron-defense"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 1,
+          "move": "whirlpool"
+        }
+      ]
+    },
+    "claydol": {
+      "id": 344,
+      "name": "Claydol",
+      "types": [
+        "ground",
+        "psychic"
+      ],
+      "familyId": 175,
+      "family": [
+        "baltoy",
+        "claydol"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "confusion"
+        },
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 1,
+          "move": "teleport"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 5,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 11,
+          "move": "psybeam"
+        },
+        {
+          "level": 15,
+          "move": "rock-tomb"
+        },
+        {
+          "level": 19,
+          "move": "self-destruct"
+        },
+        {
+          "level": 25,
+          "move": "ancient-power"
+        },
+        {
+          "level": 31,
+          "move": "sandstorm"
+        },
+        {
+          "level": 36,
+          "move": "hyper-beam"
+        },
+        {
+          "level": 42,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 55,
+          "move": "explosion"
+        }
+      ]
+    },
+    "corphish": {
+      "id": 341,
+      "name": "Corphish",
+      "types": [
+        "water"
+      ],
+      "familyId": 174,
+      "family": [
+        "corphish",
+        "crawdaunt"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bubble"
+        },
+        {
+          "level": 7,
+          "move": "harden"
+        },
+        {
+          "level": 10,
+          "move": "vice-grip"
+        },
+        {
+          "level": 13,
+          "move": "leer"
+        },
+        {
+          "level": 20,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 23,
+          "move": "protect"
+        },
+        {
+          "level": 26,
+          "move": "knock-off"
+        },
+        {
+          "level": 32,
+          "move": "taunt"
+        },
+        {
+          "level": 35,
+          "move": "crabhammer"
+        },
+        {
+          "level": 38,
+          "move": "swords-dance"
+        },
+        {
+          "level": 44,
+          "move": "guillotine"
+        }
+      ]
+    },
+    "corsola": {
+      "id": 222,
+      "name": "Corsola",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "familyId": 113,
+      "family": [
+        "corsola",
+        "cursola"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "harden"
+        },
+        {
+          "level": 12,
+          "move": "bubble"
+        },
+        {
+          "level": 17,
+          "move": "recover"
+        },
+        {
+          "level": 17,
+          "move": "refresh"
+        },
+        {
+          "level": 23,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 28,
+          "move": "spike-cannon"
+        },
+        {
+          "level": 34,
+          "move": "rock-blast"
+        },
+        {
+          "level": 39,
+          "move": "mirror-coat"
+        },
+        {
+          "level": 45,
+          "move": "ancient-power"
+        }
+      ]
+    },
+    "ditto": {
+      "id": 132,
+      "name": "Ditto",
+      "types": [
+        "normal"
+      ],
+      "familyId": 66,
+      "family": [
+        "ditto"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "transform"
+        }
+      ]
+    },
+    "dodrio": {
+      "id": 85,
+      "name": "Dodrio",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 36,
+      "family": [
+        "doduo",
+        "dodrio"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "fury-attack"
+        },
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 1,
+          "move": "pursuit"
+        },
+        {
+          "level": 9,
+          "move": "pursuit"
+        },
+        {
+          "level": 13,
+          "move": "fury-attack"
+        },
+        {
+          "level": 21,
+          "move": "tri-attack"
+        },
+        {
+          "level": 25,
+          "move": "rage"
+        },
+        {
+          "level": 38,
+          "move": "uproar"
+        },
+        {
+          "level": 47,
+          "move": "drill-peck"
+        },
+        {
+          "level": 60,
+          "move": "agility"
+        }
+      ]
+    },
+    "doduo": {
+      "id": 84,
+      "name": "Doduo",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 36,
+      "family": [
+        "doduo",
+        "dodrio"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 9,
+          "move": "pursuit"
+        },
+        {
+          "level": 13,
+          "move": "fury-attack"
+        },
+        {
+          "level": 21,
+          "move": "tri-attack"
+        },
+        {
+          "level": 25,
+          "move": "rage"
+        },
+        {
+          "level": 33,
+          "move": "uproar"
+        },
+        {
+          "level": 37,
+          "move": "drill-peck"
+        },
+        {
+          "level": 45,
+          "move": "agility"
+        }
+      ]
+    },
+    "duskull": {
+      "id": 355,
+      "name": "Duskull",
+      "types": [
+        "ghost"
+      ],
+      "familyId": 182,
+      "family": [
+        "duskull",
+        "dusclops",
+        "dusknoir"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "night-shade"
+        },
+        {
+          "level": 5,
+          "move": "disable"
+        },
+        {
+          "level": 12,
+          "move": "foresight"
+        },
+        {
+          "level": 16,
+          "move": "astonish"
+        },
+        {
+          "level": 23,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 27,
+          "move": "pursuit"
+        },
+        {
+          "level": 34,
+          "move": "curse"
+        },
+        {
+          "level": 38,
+          "move": "will-o-wisp"
+        },
+        {
+          "level": 45,
+          "move": "mean-look"
+        },
+        {
+          "level": 49,
+          "move": "future-sight"
+        }
+      ]
+    },
+    "electrike": {
+      "id": 309,
+      "name": "Electrike",
+      "types": [
+        "electric"
+      ],
+      "familyId": 153,
+      "family": [
+        "electrike",
+        "manectric"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 9,
+          "move": "leer"
+        },
+        {
+          "level": 12,
+          "move": "howl"
+        },
+        {
+          "level": 17,
+          "move": "quick-attack"
+        },
+        {
+          "level": 20,
+          "move": "spark"
+        },
+        {
+          "level": 25,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 28,
+          "move": "roar"
+        },
+        {
+          "level": 33,
+          "move": "bite"
+        },
+        {
+          "level": 36,
+          "move": "thunder"
+        },
+        {
+          "level": 41,
+          "move": "charge"
+        }
+      ]
+    },
+    "electrode": {
+      "id": 101,
+      "name": "Electrode",
+      "types": [
+        "electric"
+      ],
+      "familyId": 44,
+      "family": [
+        "voltorb",
+        "electrode"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "charge"
+        },
+        {
+          "level": 1,
+          "move": "screech"
+        },
+        {
+          "level": 1,
+          "move": "sonic-boom"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 8,
+          "move": "screech"
+        },
+        {
+          "level": 15,
+          "move": "sonic-boom"
+        },
+        {
+          "level": 21,
+          "move": "spark"
+        },
+        {
+          "level": 27,
+          "move": "self-destruct"
+        },
+        {
+          "level": 34,
+          "move": "rollout"
+        },
+        {
+          "level": 41,
+          "move": "light-screen"
+        },
+        {
+          "level": 48,
+          "move": "swift"
+        },
+        {
+          "level": 54,
+          "move": "explosion"
+        },
+        {
+          "level": 59,
+          "move": "mirror-coat"
+        }
+      ]
+    },
+    "feebas": {
+      "id": 349,
+      "name": "Feebas",
+      "types": [
+        "water"
+      ],
+      "familyId": 178,
+      "family": [
+        "feebas",
+        "milotic"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 15,
+          "move": "tackle"
+        },
+        {
+          "level": 30,
+          "move": "flail"
+        }
+      ]
+    },
+    "geodude": {
+      "id": 74,
+      "name": "Geodude",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "familyId": 31,
+      "family": [
+        "geodude",
+        "graveler",
+        "golem"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "defense-curl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "mud-sport"
+        },
+        {
+          "level": 11,
+          "move": "rock-throw"
+        },
+        {
+          "level": 16,
+          "move": "magnitude"
+        },
+        {
+          "level": 21,
+          "move": "self-destruct"
+        },
+        {
+          "level": 26,
+          "move": "rollout"
+        },
+        {
+          "level": 31,
+          "move": "rock-blast"
+        },
+        {
+          "level": 36,
+          "move": "earthquake"
+        },
+        {
+          "level": 41,
+          "move": "explosion"
+        },
+        {
+          "level": 46,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "girafarig": {
+      "id": 203,
+      "name": "Girafarig",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "familyId": 101,
+      "family": [
+        "girafarig",
+        "farigiraf"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 7,
+          "move": "astonish"
+        },
+        {
+          "level": 13,
+          "move": "confusion"
+        },
+        {
+          "level": 19,
+          "move": "stomp"
+        },
+        {
+          "level": 25,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 31,
+          "move": "agility"
+        },
+        {
+          "level": 37,
+          "move": "baton-pass"
+        },
+        {
+          "level": 43,
+          "move": "psybeam"
+        },
+        {
+          "level": 49,
+          "move": "crunch"
+        }
+      ]
+    },
+    "gligar": {
+      "id": 207,
+      "name": "Gligar",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "familyId": 104,
+      "family": [
+        "gligar",
+        "gliscor"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 6,
+          "move": "sand-attack"
+        },
+        {
+          "level": 13,
+          "move": "harden"
+        },
+        {
+          "level": 20,
+          "move": "quick-attack"
+        },
+        {
+          "level": 28,
+          "move": "feint-attack"
+        },
+        {
+          "level": 36,
+          "move": "slash"
+        },
+        {
+          "level": 44,
+          "move": "screech"
+        },
+        {
+          "level": 52,
+          "move": "guillotine"
+        }
+      ]
+    },
+    "gloom": {
+      "id": 44,
+      "name": "Gloom",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "familyId": 18,
+      "family": [
+        "oddish",
+        "gloom",
+        "vileplume",
+        "bellossom"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "absorb"
+        },
+        {
+          "level": 1,
+          "move": "poison-powder"
+        },
+        {
+          "level": 1,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 7,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 14,
+          "move": "poison-powder"
+        },
+        {
+          "level": 16,
+          "move": "stun-spore"
+        },
+        {
+          "level": 18,
+          "move": "sleep-powder"
+        },
+        {
+          "level": 24,
+          "move": "acid"
+        },
+        {
+          "level": 35,
+          "move": "moonlight"
+        },
+        {
+          "level": 44,
+          "move": "petal-dance"
+        }
+      ]
+    },
+    "golbat": {
+      "id": 42,
+      "name": "Golbat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "familyId": 17,
+      "family": [
+        "zubat",
+        "golbat",
+        "crobat"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "leech-life"
+        },
+        {
+          "level": 1,
+          "move": "screech"
+        },
+        {
+          "level": 1,
+          "move": "supersonic"
+        },
+        {
+          "level": 6,
+          "move": "supersonic"
+        },
+        {
+          "level": 11,
+          "move": "astonish"
+        },
+        {
+          "level": 16,
+          "move": "bite"
+        },
+        {
+          "level": 21,
+          "move": "wing-attack"
+        },
+        {
+          "level": 28,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 35,
+          "move": "air-cutter"
+        },
+        {
+          "level": 42,
+          "move": "mean-look"
+        },
+        {
+          "level": 49,
+          "move": "poison-fang"
+        },
+        {
+          "level": 56,
+          "move": "haze"
+        }
+      ]
+    },
+    "goldeen": {
+      "id": 118,
+      "name": "Goldeen",
+      "types": [
+        "water"
+      ],
+      "familyId": 55,
+      "family": [
+        "goldeen",
+        "seaking"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 10,
+          "move": "supersonic"
+        },
+        {
+          "level": 15,
+          "move": "horn-attack"
+        },
+        {
+          "level": 24,
+          "move": "flail"
+        },
+        {
+          "level": 29,
+          "move": "fury-attack"
+        },
+        {
+          "level": 38,
+          "move": "waterfall"
+        },
+        {
+          "level": 43,
+          "move": "horn-drill"
+        },
+        {
+          "level": 52,
+          "move": "agility"
+        }
+      ]
+    },
+    "golduck": {
+      "id": 55,
+      "name": "Golduck",
+      "types": [
+        "water"
+      ],
+      "familyId": 23,
+      "family": [
+        "psyduck",
+        "golduck"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "disable"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 5,
+          "move": "tail-whip"
+        },
+        {
+          "level": 10,
+          "move": "disable"
+        },
+        {
+          "level": 16,
+          "move": "confusion"
+        },
+        {
+          "level": 23,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "psych-up"
+        },
+        {
+          "level": 44,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 58,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "graveler": {
+      "id": 75,
+      "name": "Graveler",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "familyId": 31,
+      "family": [
+        "geodude",
+        "graveler",
+        "golem"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "defense-curl"
+        },
+        {
+          "level": 1,
+          "move": "mud-sport"
+        },
+        {
+          "level": 1,
+          "move": "rock-throw"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "mud-sport"
+        },
+        {
+          "level": 11,
+          "move": "rock-throw"
+        },
+        {
+          "level": 16,
+          "move": "magnitude"
+        },
+        {
+          "level": 21,
+          "move": "self-destruct"
+        },
+        {
+          "level": 29,
+          "move": "rollout"
+        },
+        {
+          "level": 37,
+          "move": "rock-blast"
+        },
+        {
+          "level": 45,
+          "move": "earthquake"
+        },
+        {
+          "level": 53,
+          "move": "explosion"
+        },
+        {
+          "level": 62,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "grimer": {
+      "id": 88,
+      "name": "Grimer",
+      "types": [
+        "poison"
+      ],
+      "familyId": 38,
+      "family": [
+        "grimer",
+        "muk"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-gas"
+        },
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 4,
+          "move": "harden"
+        },
+        {
+          "level": 8,
+          "move": "disable"
+        },
+        {
+          "level": 13,
+          "move": "sludge"
+        },
+        {
+          "level": 19,
+          "move": "minimize"
+        },
+        {
+          "level": 26,
+          "move": "screech"
+        },
+        {
+          "level": 34,
+          "move": "acid-armor"
+        },
+        {
+          "level": 43,
+          "move": "sludge-bomb"
+        },
+        {
+          "level": 53,
+          "move": "memento"
+        }
+      ]
+    },
+    "gulpin": {
+      "id": 316,
+      "name": "Gulpin",
+      "types": [
+        "poison"
+      ],
+      "familyId": 159,
+      "family": [
+        "gulpin",
+        "swalot"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 6,
+          "move": "yawn"
+        },
+        {
+          "level": 9,
+          "move": "poison-gas"
+        },
+        {
+          "level": 14,
+          "move": "sludge"
+        },
+        {
+          "level": 17,
+          "move": "amnesia"
+        },
+        {
+          "level": 23,
+          "move": "encore"
+        },
+        {
+          "level": 28,
+          "move": "toxic"
+        },
+        {
+          "level": 34,
+          "move": "spit-up"
+        },
+        {
+          "level": 34,
+          "move": "stockpile"
+        },
+        {
+          "level": 34,
+          "move": "swallow"
+        },
+        {
+          "level": 39,
+          "move": "sludge-bomb"
+        }
+      ]
+    },
+    "gyarados": {
+      "id": 130,
+      "name": "Gyarados",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "familyId": 64,
+      "family": [
+        "magikarp",
+        "gyarados"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "thrash"
+        },
+        {
+          "level": 20,
+          "move": "bite"
+        },
+        {
+          "level": 25,
+          "move": "dragon-rage"
+        },
+        {
+          "level": 30,
+          "move": "leer"
+        },
+        {
+          "level": 35,
+          "move": "twister"
+        },
+        {
+          "level": 40,
+          "move": "hydro-pump"
+        },
+        {
+          "level": 45,
+          "move": "rain-dance"
+        },
+        {
+          "level": 50,
+          "move": "dragon-dance"
+        },
+        {
+          "level": 55,
+          "move": "hyper-beam"
+        }
+      ]
+    },
+    "hariyama": {
+      "id": 297,
+      "name": "Hariyama",
+      "types": [
+        "fighting"
+      ],
+      "familyId": 146,
+      "family": [
+        "makuhita",
+        "hariyama"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "arm-thrust"
+        },
+        {
+          "level": 1,
+          "move": "focus-energy"
+        },
+        {
+          "level": 1,
+          "move": "sand-attack"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "sand-attack"
+        },
+        {
+          "level": 10,
+          "move": "arm-thrust"
+        },
+        {
+          "level": 13,
+          "move": "vital-throw"
+        },
+        {
+          "level": 19,
+          "move": "fake-out"
+        },
+        {
+          "level": 22,
+          "move": "whirlwind"
+        },
+        {
+          "level": 29,
+          "move": "knock-off"
+        },
+        {
+          "level": 33,
+          "move": "smelling-salts"
+        },
+        {
+          "level": 40,
+          "move": "belly-drum"
+        },
+        {
+          "level": 44,
+          "move": "endure"
+        },
+        {
+          "level": 51,
+          "move": "seismic-toss"
+        },
+        {
+          "level": 55,
+          "move": "reversal"
+        }
+      ]
+    },
+    "heracross": {
+      "id": 214,
+      "name": "Heracross",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "familyId": 108,
+      "family": [
+        "heracross"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "horn-attack"
+        },
+        {
+          "level": 11,
+          "move": "endure"
+        },
+        {
+          "level": 17,
+          "move": "fury-attack"
+        },
+        {
+          "level": 23,
+          "move": "brick-break"
+        },
+        {
+          "level": 30,
+          "move": "counter"
+        },
+        {
+          "level": 37,
+          "move": "take-down"
+        },
+        {
+          "level": 45,
+          "move": "reversal"
+        },
+        {
+          "level": 53,
+          "move": "megahorn"
+        }
+      ]
+    },
+    "hoothoot": {
+      "id": 163,
+      "name": "Hoothoot",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 83,
+      "family": [
+        "hoothoot",
+        "noctowl"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "foresight"
+        },
+        {
+          "level": 11,
+          "move": "peck"
+        },
+        {
+          "level": 16,
+          "move": "hypnosis"
+        },
+        {
+          "level": 22,
+          "move": "reflect"
+        },
+        {
+          "level": 28,
+          "move": "take-down"
+        },
+        {
+          "level": 34,
+          "move": "confusion"
+        },
+        {
+          "level": 48,
+          "move": "dream-eater"
+        }
+      ]
+    },
+    "horsea": {
+      "id": 116,
+      "name": "Horsea",
+      "types": [
+        "water"
+      ],
+      "familyId": 54,
+      "family": [
+        "horsea",
+        "seadra",
+        "kingdra"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bubble"
+        },
+        {
+          "level": 8,
+          "move": "smokescreen"
+        },
+        {
+          "level": 15,
+          "move": "leer"
+        },
+        {
+          "level": 22,
+          "move": "water-gun"
+        },
+        {
+          "level": 29,
+          "move": "twister"
+        },
+        {
+          "level": 36,
+          "move": "agility"
+        },
+        {
+          "level": 43,
+          "move": "hydro-pump"
+        },
+        {
+          "level": 50,
+          "move": "dragon-dance"
+        }
+      ]
+    },
+    "houndour": {
+      "id": 228,
+      "name": "Houndour",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "familyId": 118,
+      "family": [
+        "houndour",
+        "houndoom"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "ember"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 7,
+          "move": "howl"
+        },
+        {
+          "level": 13,
+          "move": "smog"
+        },
+        {
+          "level": 19,
+          "move": "roar"
+        },
+        {
+          "level": 25,
+          "move": "bite"
+        },
+        {
+          "level": 31,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 37,
+          "move": "feint-attack"
+        },
+        {
+          "level": 43,
+          "move": "flamethrower"
+        },
+        {
+          "level": 49,
+          "move": "crunch"
+        }
+      ]
+    },
+    "illumise": {
+      "id": 314,
+      "name": "Illumise",
+      "types": [
+        "bug"
+      ],
+      "familyId": 157,
+      "family": [
+        "illumise"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 9,
+          "move": "charm"
+        },
+        {
+          "level": 13,
+          "move": "moonlight"
+        },
+        {
+          "level": 17,
+          "move": "quick-attack"
+        },
+        {
+          "level": 21,
+          "move": "wish"
+        },
+        {
+          "level": 25,
+          "move": "encore"
+        },
+        {
+          "level": 29,
+          "move": "flatter"
+        },
+        {
+          "level": 33,
+          "move": "helping-hand"
+        },
+        {
+          "level": 37,
+          "move": "covet"
+        }
+      ]
+    },
+    "jigglypuff": {
+      "id": 39,
+      "name": "Jigglypuff",
+      "types": [
+        "normal"
+      ],
+      "familyId": 16,
+      "family": [
+        "igglybuff",
+        "jigglypuff",
+        "wigglytuff"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "sing"
+        },
+        {
+          "level": 4,
+          "move": "defense-curl"
+        },
+        {
+          "level": 9,
+          "move": "pound"
+        },
+        {
+          "level": 14,
+          "move": "disable"
+        },
+        {
+          "level": 19,
+          "move": "rollout"
+        },
+        {
+          "level": 24,
+          "move": "double-slap"
+        },
+        {
+          "level": 29,
+          "move": "rest"
+        },
+        {
+          "level": 34,
+          "move": "body-slam"
+        },
+        {
+          "level": 39,
+          "move": "mimic"
+        },
+        {
+          "level": 44,
+          "move": "hyper-voice"
+        },
+        {
+          "level": 49,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "kecleon": {
+      "id": 352,
+      "name": "Kecleon",
+      "types": [
+        "normal"
+      ],
+      "familyId": 180,
+      "family": [
+        "kecleon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "lick"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "thief"
+        },
+        {
+          "level": 4,
+          "move": "bind"
+        },
+        {
+          "level": 7,
+          "move": "feint-attack"
+        },
+        {
+          "level": 12,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 17,
+          "move": "psybeam"
+        },
+        {
+          "level": 24,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "slash"
+        },
+        {
+          "level": 40,
+          "move": "substitute"
+        },
+        {
+          "level": 49,
+          "move": "ancient-power"
+        }
+      ]
+    },
+    "koffing": {
+      "id": 109,
+      "name": "Koffing",
+      "types": [
+        "poison"
+      ],
+      "familyId": 49,
+      "family": [
+        "koffing",
+        "weezing"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-gas"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 9,
+          "move": "smog"
+        },
+        {
+          "level": 17,
+          "move": "self-destruct"
+        },
+        {
+          "level": 21,
+          "move": "sludge"
+        },
+        {
+          "level": 25,
+          "move": "smokescreen"
+        },
+        {
+          "level": 33,
+          "move": "haze"
+        },
+        {
+          "level": 41,
+          "move": "explosion"
+        },
+        {
+          "level": 45,
+          "move": "destiny-bond"
+        },
+        {
+          "level": 49,
+          "move": "memento"
+        }
+      ]
+    },
+    "lairon": {
+      "id": 305,
+      "name": "Lairon",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "familyId": 151,
+      "family": [
+        "aron",
+        "lairon",
+        "aggron"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "headbutt"
+        },
+        {
+          "level": 1,
+          "move": "mud-slap"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 10,
+          "move": "headbutt"
+        },
+        {
+          "level": 13,
+          "move": "metal-claw"
+        },
+        {
+          "level": 17,
+          "move": "iron-defense"
+        },
+        {
+          "level": 21,
+          "move": "roar"
+        },
+        {
+          "level": 25,
+          "move": "take-down"
+        },
+        {
+          "level": 29,
+          "move": "iron-tail"
+        },
+        {
+          "level": 37,
+          "move": "protect"
+        },
+        {
+          "level": 45,
+          "move": "metal-sound"
+        },
+        {
+          "level": 53,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "ledyba": {
+      "id": 165,
+      "name": "Ledyba",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "familyId": 84,
+      "family": [
+        "ledyba",
+        "ledian"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 8,
+          "move": "supersonic"
+        },
+        {
+          "level": 15,
+          "move": "comet-punch"
+        },
+        {
+          "level": 22,
+          "move": "light-screen"
+        },
+        {
+          "level": 22,
+          "move": "reflect"
+        },
+        {
+          "level": 22,
+          "move": "safeguard"
+        },
+        {
+          "level": 29,
+          "move": "baton-pass"
+        },
+        {
+          "level": 36,
+          "move": "swift"
+        },
+        {
+          "level": 43,
+          "move": "agility"
+        },
+        {
+          "level": 50,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "lileep": {
+      "id": 345,
+      "name": "Lileep",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "familyId": 176,
+      "family": [
+        "lileep",
+        "cradily"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 8,
+          "move": "constrict"
+        },
+        {
+          "level": 15,
+          "move": "acid"
+        },
+        {
+          "level": 22,
+          "move": "ingrain"
+        },
+        {
+          "level": 29,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 36,
+          "move": "amnesia"
+        },
+        {
+          "level": 43,
+          "move": "ancient-power"
+        },
+        {
+          "level": 50,
+          "move": "spit-up"
+        },
+        {
+          "level": 50,
+          "move": "stockpile"
+        },
+        {
+          "level": 50,
+          "move": "swallow"
+        }
+      ]
+    },
+    "linoone": {
+      "id": 264,
+      "name": "Linoone",
+      "types": [
+        "normal"
+      ],
+      "familyId": 134,
+      "family": [
+        "zigzagoon",
+        "linoone",
+        "obstagoon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "headbutt"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 5,
+          "move": "tail-whip"
+        },
+        {
+          "level": 9,
+          "move": "headbutt"
+        },
+        {
+          "level": 13,
+          "move": "sand-attack"
+        },
+        {
+          "level": 17,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 23,
+          "move": "mud-sport"
+        },
+        {
+          "level": 29,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 35,
+          "move": "covet"
+        },
+        {
+          "level": 41,
+          "move": "slash"
+        },
+        {
+          "level": 47,
+          "move": "rest"
+        },
+        {
+          "level": 53,
+          "move": "belly-drum"
+        }
+      ]
+    },
+    "lombre": {
+      "id": 271,
+      "name": "Lombre",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "familyId": 136,
+      "family": [
+        "lotad",
+        "lombre",
+        "ludicolo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 3,
+          "move": "growl"
+        },
+        {
+          "level": 7,
+          "move": "absorb"
+        },
+        {
+          "level": 13,
+          "move": "nature-power"
+        },
+        {
+          "level": 19,
+          "move": "fake-out"
+        },
+        {
+          "level": 25,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 31,
+          "move": "water-sport"
+        },
+        {
+          "level": 37,
+          "move": "thief"
+        },
+        {
+          "level": 43,
+          "move": "uproar"
+        },
+        {
+          "level": 49,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "lotad": {
+      "id": 270,
+      "name": "Lotad",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "familyId": 136,
+      "family": [
+        "lotad",
+        "lombre",
+        "ludicolo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 3,
+          "move": "growl"
+        },
+        {
+          "level": 7,
+          "move": "absorb"
+        },
+        {
+          "level": 13,
+          "move": "nature-power"
+        },
+        {
+          "level": 21,
+          "move": "mist"
+        },
+        {
+          "level": 31,
+          "move": "rain-dance"
+        },
+        {
+          "level": 43,
+          "move": "mega-drain"
+        }
+      ]
+    },
+    "loudred": {
+      "id": 294,
+      "name": "Loudred",
+      "types": [
+        "normal"
+      ],
+      "familyId": 145,
+      "family": [
+        "whismur",
+        "loudred",
+        "exploud"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "howl"
+        },
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 1,
+          "move": "uproar"
+        },
+        {
+          "level": 5,
+          "move": "uproar"
+        },
+        {
+          "level": 11,
+          "move": "astonish"
+        },
+        {
+          "level": 15,
+          "move": "howl"
+        },
+        {
+          "level": 23,
+          "move": "supersonic"
+        },
+        {
+          "level": 29,
+          "move": "stomp"
+        },
+        {
+          "level": 37,
+          "move": "screech"
+        },
+        {
+          "level": 43,
+          "move": "roar"
+        },
+        {
+          "level": 51,
+          "move": "rest"
+        },
+        {
+          "level": 51,
+          "move": "sleep-talk"
+        },
+        {
+          "level": 57,
+          "move": "hyper-voice"
+        }
+      ]
+    },
+    "luvdisc": {
+      "id": 370,
+      "name": "Luvdisc",
+      "types": [
+        "water"
+      ],
+      "familyId": 190,
+      "family": [
+        "luvdisc"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "charm"
+        },
+        {
+          "level": 12,
+          "move": "water-gun"
+        },
+        {
+          "level": 16,
+          "move": "agility"
+        },
+        {
+          "level": 24,
+          "move": "take-down"
+        },
+        {
+          "level": 28,
+          "move": "attract"
+        },
+        {
+          "level": 36,
+          "move": "sweet-kiss"
+        },
+        {
+          "level": 40,
+          "move": "flail"
+        },
+        {
+          "level": 48,
+          "move": "safeguard"
+        }
+      ]
+    },
+    "machop": {
+      "id": 66,
+      "name": "Machop",
+      "types": [
+        "fighting"
+      ],
+      "familyId": 28,
+      "family": [
+        "machop",
+        "machoke",
+        "machamp"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "low-kick"
+        },
+        {
+          "level": 7,
+          "move": "focus-energy"
+        },
+        {
+          "level": 13,
+          "move": "karate-chop"
+        },
+        {
+          "level": 19,
+          "move": "seismic-toss"
+        },
+        {
+          "level": 22,
+          "move": "foresight"
+        },
+        {
+          "level": 25,
+          "move": "revenge"
+        },
+        {
+          "level": 31,
+          "move": "vital-throw"
+        },
+        {
+          "level": 37,
+          "move": "submission"
+        },
+        {
+          "level": 40,
+          "move": "cross-chop"
+        },
+        {
+          "level": 43,
+          "move": "scary-face"
+        },
+        {
+          "level": 49,
+          "move": "dynamic-punch"
+        }
+      ]
+    },
+    "magikarp": {
+      "id": 129,
+      "name": "Magikarp",
+      "types": [
+        "water"
+      ],
+      "familyId": 64,
+      "family": [
+        "magikarp",
+        "gyarados"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 15,
+          "move": "tackle"
+        },
+        {
+          "level": 30,
+          "move": "flail"
+        }
+      ]
+    },
+    "magnemite": {
+      "id": 81,
+      "name": "Magnemite",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "familyId": 34,
+      "family": [
+        "magnemite",
+        "magneton",
+        "magnezone"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "metal-sound"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "thunder-shock"
+        },
+        {
+          "level": 11,
+          "move": "supersonic"
+        },
+        {
+          "level": 16,
+          "move": "sonic-boom"
+        },
+        {
+          "level": 21,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 26,
+          "move": "spark"
+        },
+        {
+          "level": 32,
+          "move": "lock-on"
+        },
+        {
+          "level": 38,
+          "move": "swift"
+        },
+        {
+          "level": 44,
+          "move": "screech"
+        },
+        {
+          "level": 50,
+          "move": "zap-cannon"
+        }
+      ]
+    },
+    "magneton": {
+      "id": 82,
+      "name": "Magneton",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "familyId": 34,
+      "family": [
+        "magnemite",
+        "magneton",
+        "magnezone"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "metal-sound"
+        },
+        {
+          "level": 1,
+          "move": "supersonic"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 1,
+          "move": "thunder-shock"
+        },
+        {
+          "level": 6,
+          "move": "thunder-shock"
+        },
+        {
+          "level": 11,
+          "move": "supersonic"
+        },
+        {
+          "level": 16,
+          "move": "sonic-boom"
+        },
+        {
+          "level": 21,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 26,
+          "move": "spark"
+        },
+        {
+          "level": 35,
+          "move": "lock-on"
+        },
+        {
+          "level": 44,
+          "move": "tri-attack"
+        },
+        {
+          "level": 53,
+          "move": "screech"
+        },
+        {
+          "level": 62,
+          "move": "zap-cannon"
+        }
+      ]
+    },
+    "makuhita": {
+      "id": 296,
+      "name": "Makuhita",
+      "types": [
+        "fighting"
+      ],
+      "familyId": 146,
+      "family": [
+        "makuhita",
+        "hariyama"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "focus-energy"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "sand-attack"
+        },
+        {
+          "level": 10,
+          "move": "arm-thrust"
+        },
+        {
+          "level": 13,
+          "move": "vital-throw"
+        },
+        {
+          "level": 19,
+          "move": "fake-out"
+        },
+        {
+          "level": 22,
+          "move": "whirlwind"
+        },
+        {
+          "level": 28,
+          "move": "knock-off"
+        },
+        {
+          "level": 31,
+          "move": "smelling-salts"
+        },
+        {
+          "level": 37,
+          "move": "belly-drum"
+        },
+        {
+          "level": 40,
+          "move": "endure"
+        },
+        {
+          "level": 46,
+          "move": "seismic-toss"
+        },
+        {
+          "level": 49,
+          "move": "reversal"
+        }
+      ]
+    },
+    "manectric": {
+      "id": 310,
+      "name": "Manectric",
+      "types": [
+        "electric"
+      ],
+      "familyId": 153,
+      "family": [
+        "electrike",
+        "manectric"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "howl"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 1,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 4,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 9,
+          "move": "leer"
+        },
+        {
+          "level": 12,
+          "move": "howl"
+        },
+        {
+          "level": 17,
+          "move": "quick-attack"
+        },
+        {
+          "level": 20,
+          "move": "spark"
+        },
+        {
+          "level": 25,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 31,
+          "move": "roar"
+        },
+        {
+          "level": 39,
+          "move": "bite"
+        },
+        {
+          "level": 45,
+          "move": "thunder"
+        },
+        {
+          "level": 53,
+          "move": "charge"
+        }
+      ]
+    },
+    "mareep": {
+      "id": 179,
+      "name": "Mareep",
+      "types": [
+        "electric"
+      ],
+      "familyId": 89,
+      "family": [
+        "mareep",
+        "flaaffy",
+        "ampharos"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 9,
+          "move": "thunder-shock"
+        },
+        {
+          "level": 16,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 23,
+          "move": "cotton-spore"
+        },
+        {
+          "level": 30,
+          "move": "light-screen"
+        },
+        {
+          "level": 37,
+          "move": "thunder"
+        }
+      ]
+    },
+    "marill": {
+      "id": 183,
+      "name": "Marill",
+      "types": [
+        "water"
+      ],
+      "familyId": 90,
+      "family": [
+        "azurill",
+        "marill",
+        "azumarill"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 3,
+          "move": "defense-curl"
+        },
+        {
+          "level": 6,
+          "move": "tail-whip"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 15,
+          "move": "rollout"
+        },
+        {
+          "level": 21,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 28,
+          "move": "double-edge"
+        },
+        {
+          "level": 36,
+          "move": "rain-dance"
+        },
+        {
+          "level": 45,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "mawile": {
+      "id": 303,
+      "name": "Mawile",
+      "types": [
+        "steel"
+      ],
+      "familyId": 150,
+      "family": [
+        "mawile"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 6,
+          "move": "fake-tears"
+        },
+        {
+          "level": 11,
+          "move": "bite"
+        },
+        {
+          "level": 16,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 21,
+          "move": "vice-grip"
+        },
+        {
+          "level": 26,
+          "move": "feint-attack"
+        },
+        {
+          "level": 31,
+          "move": "baton-pass"
+        },
+        {
+          "level": 36,
+          "move": "crunch"
+        },
+        {
+          "level": 41,
+          "move": "iron-defense"
+        },
+        {
+          "level": 46,
+          "move": "spit-up"
+        },
+        {
+          "level": 46,
+          "move": "stockpile"
+        },
+        {
+          "level": 46,
+          "move": "swallow"
+        }
+      ]
+    },
+    "mightyena": {
+      "id": 262,
+      "name": "Mightyena",
+      "types": [
+        "dark"
+      ],
+      "familyId": 133,
+      "family": [
+        "poochyena",
+        "mightyena"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "howl"
+        },
+        {
+          "level": 1,
+          "move": "sand-attack"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "howl"
+        },
+        {
+          "level": 9,
+          "move": "sand-attack"
+        },
+        {
+          "level": 13,
+          "move": "bite"
+        },
+        {
+          "level": 17,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 22,
+          "move": "roar"
+        },
+        {
+          "level": 27,
+          "move": "swagger"
+        },
+        {
+          "level": 32,
+          "move": "scary-face"
+        },
+        {
+          "level": 37,
+          "move": "take-down"
+        },
+        {
+          "level": 42,
+          "move": "taunt"
+        },
+        {
+          "level": 47,
+          "move": "crunch"
+        },
+        {
+          "level": 52,
+          "move": "thief"
+        }
+      ]
+    },
+    "miltank": {
+      "id": 241,
+      "name": "Miltank",
+      "types": [
+        "normal"
+      ],
+      "familyId": 122,
+      "family": [
+        "miltank"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "growl"
+        },
+        {
+          "level": 8,
+          "move": "defense-curl"
+        },
+        {
+          "level": 13,
+          "move": "stomp"
+        },
+        {
+          "level": 19,
+          "move": "milk-drink"
+        },
+        {
+          "level": 26,
+          "move": "bide"
+        },
+        {
+          "level": 34,
+          "move": "rollout"
+        },
+        {
+          "level": 43,
+          "move": "body-slam"
+        },
+        {
+          "level": 53,
+          "move": "heal-bell"
+        }
+      ]
+    },
+    "minun": {
+      "id": 312,
+      "name": "Minun",
+      "types": [
+        "electric"
+      ],
+      "familyId": 155,
+      "family": [
+        "minun"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 4,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 10,
+          "move": "quick-attack"
+        },
+        {
+          "level": 13,
+          "move": "helping-hand"
+        },
+        {
+          "level": 19,
+          "move": "spark"
+        },
+        {
+          "level": 22,
+          "move": "encore"
+        },
+        {
+          "level": 28,
+          "move": "charm"
+        },
+        {
+          "level": 31,
+          "move": "charge"
+        },
+        {
+          "level": 37,
+          "move": "thunder"
+        },
+        {
+          "level": 40,
+          "move": "baton-pass"
+        },
+        {
+          "level": 47,
+          "move": "agility"
+        }
+      ]
+    },
+    "mudkip": {
+      "id": 258,
+      "name": "Mudkip",
+      "types": [
+        "water"
+      ],
+      "familyId": 132,
+      "family": [
+        "mudkip",
+        "marshtomp",
+        "swampert"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "mud-slap"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 15,
+          "move": "bide"
+        },
+        {
+          "level": 19,
+          "move": "foresight"
+        },
+        {
+          "level": 24,
+          "move": "mud-sport"
+        },
+        {
+          "level": 28,
+          "move": "take-down"
+        },
+        {
+          "level": 33,
+          "move": "whirlpool"
+        },
+        {
+          "level": 37,
+          "move": "protect"
+        },
+        {
+          "level": 42,
+          "move": "hydro-pump"
+        },
+        {
+          "level": 46,
+          "move": "endeavor"
+        }
+      ]
+    },
+    "natu": {
+      "id": 177,
+      "name": "Natu",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "familyId": 88,
+      "family": [
+        "natu",
+        "xatu"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 10,
+          "move": "night-shade"
+        },
+        {
+          "level": 20,
+          "move": "teleport"
+        },
+        {
+          "level": 30,
+          "move": "future-sight"
+        },
+        {
+          "level": 30,
+          "move": "wish"
+        },
+        {
+          "level": 40,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 50,
+          "move": "psychic"
+        }
+      ]
+    },
+    "nincada": {
+      "id": 290,
+      "name": "Nincada",
+      "types": [
+        "bug",
+        "ground"
+      ],
+      "familyId": 144,
+      "family": [
+        "nincada",
+        "ninjask",
+        "shedinja"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 5,
+          "move": "leech-life"
+        },
+        {
+          "level": 9,
+          "move": "sand-attack"
+        },
+        {
+          "level": 14,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 19,
+          "move": "mind-reader"
+        },
+        {
+          "level": 25,
+          "move": "false-swipe"
+        },
+        {
+          "level": 31,
+          "move": "mud-slap"
+        },
+        {
+          "level": 38,
+          "move": "metal-claw"
+        },
+        {
+          "level": 45,
+          "move": "dig"
+        }
+      ]
+    },
+    "nosepass": {
+      "id": 299,
+      "name": "Nosepass",
+      "types": [
+        "rock"
+      ],
+      "familyId": 147,
+      "family": [
+        "nosepass",
+        "probopass"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 7,
+          "move": "harden"
+        },
+        {
+          "level": 13,
+          "move": "rock-throw"
+        },
+        {
+          "level": 16,
+          "move": "block"
+        },
+        {
+          "level": 22,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 28,
+          "move": "rock-slide"
+        },
+        {
+          "level": 31,
+          "move": "sandstorm"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 43,
+          "move": "zap-cannon"
+        },
+        {
+          "level": 46,
+          "move": "lock-on"
+        }
+      ]
+    },
+    "numel": {
+      "id": 322,
+      "name": "Numel",
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "familyId": 162,
+      "family": [
+        "numel",
+        "camerupt"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 11,
+          "move": "ember"
+        },
+        {
+          "level": 19,
+          "move": "magnitude"
+        },
+        {
+          "level": 25,
+          "move": "focus-energy"
+        },
+        {
+          "level": 29,
+          "move": "take-down"
+        },
+        {
+          "level": 31,
+          "move": "amnesia"
+        },
+        {
+          "level": 35,
+          "move": "earthquake"
+        },
+        {
+          "level": 41,
+          "move": "flamethrower"
+        },
+        {
+          "level": 49,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "nuzleaf": {
+      "id": 274,
+      "name": "Nuzleaf",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "familyId": 137,
+      "family": [
+        "seedot",
+        "nuzleaf",
+        "shiftry"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "growth"
+        },
+        {
+          "level": 13,
+          "move": "nature-power"
+        },
+        {
+          "level": 19,
+          "move": "fake-out"
+        },
+        {
+          "level": 25,
+          "move": "torment"
+        },
+        {
+          "level": 31,
+          "move": "feint-attack"
+        },
+        {
+          "level": 37,
+          "move": "razor-wind"
+        },
+        {
+          "level": 43,
+          "move": "swagger"
+        },
+        {
+          "level": 49,
+          "move": "extrasensory"
+        }
+      ]
+    },
+    "octillery": {
+      "id": 224,
+      "name": "Octillery",
+      "types": [
+        "water"
+      ],
+      "familyId": 114,
+      "family": [
+        "remoraid",
+        "octillery"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 11,
+          "move": "constrict"
+        },
+        {
+          "level": 22,
+          "move": "aurora-beam"
+        },
+        {
+          "level": 22,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 22,
+          "move": "psybeam"
+        },
+        {
+          "level": 25,
+          "move": "octazooka"
+        },
+        {
+          "level": 38,
+          "move": "focus-energy"
+        },
+        {
+          "level": 54,
+          "move": "ice-beam"
+        },
+        {
+          "level": 70,
+          "move": "hyper-beam"
+        }
+      ]
+    },
+    "oddish": {
+      "id": 43,
+      "name": "Oddish",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "familyId": 18,
+      "family": [
+        "oddish",
+        "gloom",
+        "vileplume",
+        "bellossom"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "absorb"
+        },
+        {
+          "level": 7,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 14,
+          "move": "poison-powder"
+        },
+        {
+          "level": 16,
+          "move": "stun-spore"
+        },
+        {
+          "level": 18,
+          "move": "sleep-powder"
+        },
+        {
+          "level": 23,
+          "move": "acid"
+        },
+        {
+          "level": 32,
+          "move": "moonlight"
+        },
+        {
+          "level": 39,
+          "move": "petal-dance"
+        }
+      ]
+    },
+    "pelipper": {
+      "id": 279,
+      "name": "Pelipper",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "familyId": 139,
+      "family": [
+        "wingull",
+        "pelipper"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 1,
+          "move": "wing-attack"
+        },
+        {
+          "level": 3,
+          "move": "water-gun"
+        },
+        {
+          "level": 7,
+          "move": "supersonic"
+        },
+        {
+          "level": 13,
+          "move": "wing-attack"
+        },
+        {
+          "level": 21,
+          "move": "mist"
+        },
+        {
+          "level": 25,
+          "move": "protect"
+        },
+        {
+          "level": 33,
+          "move": "stockpile"
+        },
+        {
+          "level": 33,
+          "move": "swallow"
+        },
+        {
+          "level": 47,
+          "move": "spit-up"
+        },
+        {
+          "level": 61,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "phanpy": {
+      "id": 231,
+      "name": "Phanpy",
+      "types": [
+        "ground"
+      ],
+      "familyId": 119,
+      "family": [
+        "phanpy",
+        "donphan"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 9,
+          "move": "defense-curl"
+        },
+        {
+          "level": 17,
+          "move": "flail"
+        },
+        {
+          "level": 25,
+          "move": "take-down"
+        },
+        {
+          "level": 33,
+          "move": "rollout"
+        },
+        {
+          "level": 41,
+          "move": "endure"
+        },
+        {
+          "level": 49,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "pikachu": {
+      "id": 25,
+      "name": "Pikachu",
+      "types": [
+        "electric"
+      ],
+      "familyId": 10,
+      "family": [
+        "pichu",
+        "pikachu",
+        "raichu"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "thunder-shock"
+        },
+        {
+          "level": 6,
+          "move": "tail-whip"
+        },
+        {
+          "level": 8,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 11,
+          "move": "quick-attack"
+        },
+        {
+          "level": 15,
+          "move": "double-team"
+        },
+        {
+          "level": 20,
+          "move": "slam"
+        },
+        {
+          "level": 26,
+          "move": "thunderbolt"
+        },
+        {
+          "level": 33,
+          "move": "agility"
+        },
+        {
+          "level": 41,
+          "move": "thunder"
+        },
+        {
+          "level": 50,
+          "move": "light-screen"
+        }
+      ]
+    },
+    "pineco": {
+      "id": 204,
+      "name": "Pineco",
+      "types": [
+        "bug"
+      ],
+      "familyId": 102,
+      "family": [
+        "pineco",
+        "forretress"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "protect"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 8,
+          "move": "self-destruct"
+        },
+        {
+          "level": 15,
+          "move": "take-down"
+        },
+        {
+          "level": 22,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 29,
+          "move": "bide"
+        },
+        {
+          "level": 36,
+          "move": "explosion"
+        },
+        {
+          "level": 43,
+          "move": "spikes"
+        },
+        {
+          "level": 50,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "pinsir": {
+      "id": 127,
+      "name": "Pinsir",
+      "types": [
+        "bug"
+      ],
+      "familyId": 62,
+      "family": [
+        "pinsir"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "focus-energy"
+        },
+        {
+          "level": 1,
+          "move": "vice-grip"
+        },
+        {
+          "level": 7,
+          "move": "bind"
+        },
+        {
+          "level": 13,
+          "move": "seismic-toss"
+        },
+        {
+          "level": 19,
+          "move": "harden"
+        },
+        {
+          "level": 25,
+          "move": "revenge"
+        },
+        {
+          "level": 31,
+          "move": "brick-break"
+        },
+        {
+          "level": 37,
+          "move": "guillotine"
+        },
+        {
+          "level": 43,
+          "move": "submission"
+        },
+        {
+          "level": 49,
+          "move": "swords-dance"
+        }
+      ]
+    },
+    "plusle": {
+      "id": 311,
+      "name": "Plusle",
+      "types": [
+        "electric"
+      ],
+      "familyId": 154,
+      "family": [
+        "plusle"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 4,
+          "move": "thunder-wave"
+        },
+        {
+          "level": 10,
+          "move": "quick-attack"
+        },
+        {
+          "level": 13,
+          "move": "helping-hand"
+        },
+        {
+          "level": 19,
+          "move": "spark"
+        },
+        {
+          "level": 22,
+          "move": "encore"
+        },
+        {
+          "level": 28,
+          "move": "fake-tears"
+        },
+        {
+          "level": 31,
+          "move": "charge"
+        },
+        {
+          "level": 37,
+          "move": "thunder"
+        },
+        {
+          "level": 40,
+          "move": "baton-pass"
+        },
+        {
+          "level": 47,
+          "move": "agility"
+        }
+      ]
+    },
+    "poochyena": {
+      "id": 261,
+      "name": "Poochyena",
+      "types": [
+        "dark"
+      ],
+      "familyId": 133,
+      "family": [
+        "poochyena",
+        "mightyena"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "howl"
+        },
+        {
+          "level": 9,
+          "move": "sand-attack"
+        },
+        {
+          "level": 13,
+          "move": "bite"
+        },
+        {
+          "level": 17,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 21,
+          "move": "roar"
+        },
+        {
+          "level": 25,
+          "move": "swagger"
+        },
+        {
+          "level": 29,
+          "move": "scary-face"
+        },
+        {
+          "level": 33,
+          "move": "take-down"
+        },
+        {
+          "level": 37,
+          "move": "taunt"
+        },
+        {
+          "level": 41,
+          "move": "crunch"
+        },
+        {
+          "level": 45,
+          "move": "thief"
+        }
+      ]
+    },
+    "psyduck": {
+      "id": 54,
+      "name": "Psyduck",
+      "types": [
+        "water"
+      ],
+      "familyId": 23,
+      "family": [
+        "psyduck",
+        "golduck"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 5,
+          "move": "tail-whip"
+        },
+        {
+          "level": 10,
+          "move": "disable"
+        },
+        {
+          "level": 16,
+          "move": "confusion"
+        },
+        {
+          "level": 23,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "psych-up"
+        },
+        {
+          "level": 40,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 50,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "quagsire": {
+      "id": 195,
+      "name": "Quagsire",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "familyId": 96,
+      "family": [
+        "wooper",
+        "quagsire",
+        "clodsire"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 11,
+          "move": "slam"
+        },
+        {
+          "level": 16,
+          "move": "mud-shot"
+        },
+        {
+          "level": 23,
+          "move": "amnesia"
+        },
+        {
+          "level": 35,
+          "move": "yawn"
+        },
+        {
+          "level": 42,
+          "move": "earthquake"
+        },
+        {
+          "level": 49,
+          "move": "rain-dance"
+        },
+        {
+          "level": 61,
+          "move": "haze"
+        },
+        {
+          "level": 61,
+          "move": "mist"
+        }
+      ]
+    },
+    "ralts": {
+      "id": 280,
+      "name": "Ralts",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 140,
+      "family": [
+        "ralts",
+        "kirlia",
+        "gardevoir",
+        "gallade"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 6,
+          "move": "confusion"
+        },
+        {
+          "level": 11,
+          "move": "double-team"
+        },
+        {
+          "level": 16,
+          "move": "teleport"
+        },
+        {
+          "level": 21,
+          "move": "calm-mind"
+        },
+        {
+          "level": 26,
+          "move": "psychic"
+        },
+        {
+          "level": 31,
+          "move": "imprison"
+        },
+        {
+          "level": 36,
+          "move": "future-sight"
+        },
+        {
+          "level": 41,
+          "move": "hypnosis"
+        },
+        {
+          "level": 46,
+          "move": "dream-eater"
+        }
+      ]
+    },
+    "rayquaza": {
+      "id": 384,
+      "name": "Rayquaza",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "familyId": 200,
+      "family": [
+        "rayquaza"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "twister"
+        },
+        {
+          "level": 5,
+          "move": "scary-face"
+        },
+        {
+          "level": 15,
+          "move": "ancient-power"
+        },
+        {
+          "level": 20,
+          "move": "dragon-claw"
+        },
+        {
+          "level": 30,
+          "move": "dragon-dance"
+        },
+        {
+          "level": 35,
+          "move": "crunch"
+        },
+        {
+          "level": 45,
+          "move": "fly"
+        },
+        {
+          "level": 50,
+          "move": "rest"
+        },
+        {
+          "level": 60,
+          "move": "extreme-speed"
+        },
+        {
+          "level": 65,
+          "move": "outrage"
+        },
+        {
+          "level": 75,
+          "move": "hyper-beam"
+        }
+      ]
+    },
+    "relicanth": {
+      "id": 369,
+      "name": "Relicanth",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "familyId": 189,
+      "family": [
+        "relicanth"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 8,
+          "move": "water-gun"
+        },
+        {
+          "level": 15,
+          "move": "rock-tomb"
+        },
+        {
+          "level": 22,
+          "move": "yawn"
+        },
+        {
+          "level": 29,
+          "move": "take-down"
+        },
+        {
+          "level": 36,
+          "move": "mud-sport"
+        },
+        {
+          "level": 43,
+          "move": "ancient-power"
+        },
+        {
+          "level": 50,
+          "move": "rest"
+        },
+        {
+          "level": 57,
+          "move": "double-edge"
+        },
+        {
+          "level": 64,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "remoraid": {
+      "id": 223,
+      "name": "Remoraid",
+      "types": [
+        "water"
+      ],
+      "familyId": 114,
+      "family": [
+        "remoraid",
+        "octillery"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 11,
+          "move": "lock-on"
+        },
+        {
+          "level": 22,
+          "move": "aurora-beam"
+        },
+        {
+          "level": 22,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 22,
+          "move": "psybeam"
+        },
+        {
+          "level": 33,
+          "move": "focus-energy"
+        },
+        {
+          "level": 44,
+          "move": "ice-beam"
+        },
+        {
+          "level": 55,
+          "move": "hyper-beam"
+        }
+      ]
+    },
+    "rhyhorn": {
+      "id": 111,
+      "name": "Rhyhorn",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "familyId": 50,
+      "family": [
+        "rhyhorn",
+        "rhydon",
+        "rhyperior"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "horn-attack"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 10,
+          "move": "stomp"
+        },
+        {
+          "level": 15,
+          "move": "fury-attack"
+        },
+        {
+          "level": 24,
+          "move": "scary-face"
+        },
+        {
+          "level": 29,
+          "move": "rock-blast"
+        },
+        {
+          "level": 38,
+          "move": "horn-drill"
+        },
+        {
+          "level": 43,
+          "move": "take-down"
+        },
+        {
+          "level": 52,
+          "move": "earthquake"
+        },
+        {
+          "level": 57,
+          "move": "megahorn"
+        }
+      ]
+    },
+    "sableye": {
+      "id": 302,
+      "name": "Sableye",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "familyId": 149,
+      "family": [
+        "sableye"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 5,
+          "move": "foresight"
+        },
+        {
+          "level": 9,
+          "move": "night-shade"
+        },
+        {
+          "level": 13,
+          "move": "astonish"
+        },
+        {
+          "level": 17,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 21,
+          "move": "fake-out"
+        },
+        {
+          "level": 25,
+          "move": "detect"
+        },
+        {
+          "level": 29,
+          "move": "feint-attack"
+        },
+        {
+          "level": 33,
+          "move": "knock-off"
+        },
+        {
+          "level": 37,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 41,
+          "move": "shadow-ball"
+        },
+        {
+          "level": 45,
+          "move": "mean-look"
+        }
+      ]
+    },
+    "sandshrew": {
+      "id": 27,
+      "name": "Sandshrew",
+      "types": [
+        "ground"
+      ],
+      "familyId": 11,
+      "family": [
+        "sandshrew",
+        "sandslash"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 6,
+          "move": "defense-curl"
+        },
+        {
+          "level": 11,
+          "move": "sand-attack"
+        },
+        {
+          "level": 17,
+          "move": "poison-sting"
+        },
+        {
+          "level": 23,
+          "move": "slash"
+        },
+        {
+          "level": 30,
+          "move": "swift"
+        },
+        {
+          "level": 37,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 45,
+          "move": "sand-tomb"
+        },
+        {
+          "level": 53,
+          "move": "sandstorm"
+        }
+      ]
+    },
+    "seaking": {
+      "id": 119,
+      "name": "Seaking",
+      "types": [
+        "water"
+      ],
+      "familyId": 55,
+      "family": [
+        "goldeen",
+        "seaking"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 1,
+          "move": "supersonic"
+        },
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 10,
+          "move": "supersonic"
+        },
+        {
+          "level": 15,
+          "move": "horn-attack"
+        },
+        {
+          "level": 24,
+          "move": "flail"
+        },
+        {
+          "level": 29,
+          "move": "fury-attack"
+        },
+        {
+          "level": 41,
+          "move": "waterfall"
+        },
+        {
+          "level": 49,
+          "move": "horn-drill"
+        },
+        {
+          "level": 61,
+          "move": "agility"
+        }
+      ]
+    },
+    "seedot": {
+      "id": 273,
+      "name": "Seedot",
+      "types": [
+        "grass"
+      ],
+      "familyId": 137,
+      "family": [
+        "seedot",
+        "nuzleaf",
+        "shiftry"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bide"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "growth"
+        },
+        {
+          "level": 13,
+          "move": "nature-power"
+        },
+        {
+          "level": 21,
+          "move": "synthesis"
+        },
+        {
+          "level": 31,
+          "move": "sunny-day"
+        },
+        {
+          "level": 43,
+          "move": "explosion"
+        }
+      ]
+    },
+    "seviper": {
+      "id": 336,
+      "name": "Seviper",
+      "types": [
+        "poison"
+      ],
+      "familyId": 170,
+      "family": [
+        "seviper"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "wrap"
+        },
+        {
+          "level": 7,
+          "move": "lick"
+        },
+        {
+          "level": 10,
+          "move": "bite"
+        },
+        {
+          "level": 16,
+          "move": "poison-tail"
+        },
+        {
+          "level": 19,
+          "move": "screech"
+        },
+        {
+          "level": 25,
+          "move": "glare"
+        },
+        {
+          "level": 28,
+          "move": "crunch"
+        },
+        {
+          "level": 34,
+          "move": "poison-fang"
+        },
+        {
+          "level": 37,
+          "move": "swagger"
+        },
+        {
+          "level": 43,
+          "move": "haze"
+        }
+      ]
+    },
+    "sharpedo": {
+      "id": 319,
+      "name": "Sharpedo",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "familyId": 160,
+      "family": [
+        "carvanha",
+        "sharpedo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "focus-energy"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "rage"
+        },
+        {
+          "level": 7,
+          "move": "rage"
+        },
+        {
+          "level": 13,
+          "move": "focus-energy"
+        },
+        {
+          "level": 16,
+          "move": "scary-face"
+        },
+        {
+          "level": 22,
+          "move": "crunch"
+        },
+        {
+          "level": 28,
+          "move": "screech"
+        },
+        {
+          "level": 33,
+          "move": "slash"
+        },
+        {
+          "level": 38,
+          "move": "taunt"
+        },
+        {
+          "level": 43,
+          "move": "swagger"
+        },
+        {
+          "level": 48,
+          "move": "skull-bash"
+        },
+        {
+          "level": 53,
+          "move": "agility"
+        }
+      ]
+    },
+    "shroomish": {
+      "id": 285,
+      "name": "Shroomish",
+      "types": [
+        "grass"
+      ],
+      "familyId": 142,
+      "family": [
+        "shroomish",
+        "breloom"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "absorb"
+        },
+        {
+          "level": 4,
+          "move": "tackle"
+        },
+        {
+          "level": 7,
+          "move": "stun-spore"
+        },
+        {
+          "level": 10,
+          "move": "leech-seed"
+        },
+        {
+          "level": 16,
+          "move": "mega-drain"
+        },
+        {
+          "level": 22,
+          "move": "headbutt"
+        },
+        {
+          "level": 28,
+          "move": "poison-powder"
+        },
+        {
+          "level": 36,
+          "move": "growth"
+        },
+        {
+          "level": 45,
+          "move": "giga-drain"
+        },
+        {
+          "level": 54,
+          "move": "spore"
+        }
+      ]
+    },
+    "shuckle": {
+      "id": 213,
+      "name": "Shuckle",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "familyId": 107,
+      "family": [
+        "shuckle"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 1,
+          "move": "withdraw"
+        },
+        {
+          "level": 9,
+          "move": "wrap"
+        },
+        {
+          "level": 14,
+          "move": "encore"
+        },
+        {
+          "level": 23,
+          "move": "safeguard"
+        },
+        {
+          "level": 28,
+          "move": "bide"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        }
+      ]
+    },
+    "shuppet": {
+      "id": 353,
+      "name": "Shuppet",
+      "types": [
+        "ghost"
+      ],
+      "familyId": 181,
+      "family": [
+        "shuppet",
+        "banette"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "knock-off"
+        },
+        {
+          "level": 8,
+          "move": "screech"
+        },
+        {
+          "level": 13,
+          "move": "night-shade"
+        },
+        {
+          "level": 20,
+          "move": "curse"
+        },
+        {
+          "level": 25,
+          "move": "spite"
+        },
+        {
+          "level": 32,
+          "move": "will-o-wisp"
+        },
+        {
+          "level": 37,
+          "move": "feint-attack"
+        },
+        {
+          "level": 44,
+          "move": "shadow-ball"
+        },
+        {
+          "level": 49,
+          "move": "snatch"
+        },
+        {
+          "level": 56,
+          "move": "grudge"
+        }
+      ]
+    },
+    "silcoon": {
+      "id": 266,
+      "name": "Silcoon",
+      "types": [
+        "bug"
+      ],
+      "familyId": 135,
+      "family": [
+        "wurmple",
+        "silcoon",
+        "beautifly",
+        "cascoon",
+        "dustox"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 7,
+          "move": "harden"
+        }
+      ]
+    },
+    "skarmory": {
+      "id": 227,
+      "name": "Skarmory",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "familyId": 117,
+      "family": [
+        "skarmory"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 10,
+          "move": "sand-attack"
+        },
+        {
+          "level": 13,
+          "move": "swift"
+        },
+        {
+          "level": 16,
+          "move": "agility"
+        },
+        {
+          "level": 26,
+          "move": "fury-attack"
+        },
+        {
+          "level": 29,
+          "move": "air-cutter"
+        },
+        {
+          "level": 32,
+          "move": "steel-wing"
+        },
+        {
+          "level": 42,
+          "move": "spikes"
+        },
+        {
+          "level": 45,
+          "move": "metal-sound"
+        }
+      ]
+    },
+    "skitty": {
+      "id": 300,
+      "name": "Skitty",
+      "types": [
+        "normal"
+      ],
+      "familyId": 148,
+      "family": [
+        "skitty",
+        "delcatty"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 3,
+          "move": "tail-whip"
+        },
+        {
+          "level": 7,
+          "move": "attract"
+        },
+        {
+          "level": 13,
+          "move": "sing"
+        },
+        {
+          "level": 15,
+          "move": "double-slap"
+        },
+        {
+          "level": 19,
+          "move": "assist"
+        },
+        {
+          "level": 25,
+          "move": "charm"
+        },
+        {
+          "level": 27,
+          "move": "feint-attack"
+        },
+        {
+          "level": 31,
+          "move": "covet"
+        },
+        {
+          "level": 37,
+          "move": "heal-bell"
+        },
+        {
+          "level": 39,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "slakoth": {
+      "id": 287,
+      "name": "Slakoth",
+      "types": [
+        "normal"
+      ],
+      "familyId": 143,
+      "family": [
+        "slakoth",
+        "vigoroth",
+        "slaking"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "yawn"
+        },
+        {
+          "level": 7,
+          "move": "encore"
+        },
+        {
+          "level": 13,
+          "move": "slack-off"
+        },
+        {
+          "level": 19,
+          "move": "feint-attack"
+        },
+        {
+          "level": 25,
+          "move": "amnesia"
+        },
+        {
+          "level": 31,
+          "move": "covet"
+        },
+        {
+          "level": 37,
+          "move": "counter"
+        },
+        {
+          "level": 43,
+          "move": "flail"
+        }
+      ]
+    },
+    "slugma": {
+      "id": 218,
+      "name": "Slugma",
+      "types": [
+        "fire"
+      ],
+      "familyId": 111,
+      "family": [
+        "slugma",
+        "magcargo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "smog"
+        },
+        {
+          "level": 1,
+          "move": "yawn"
+        },
+        {
+          "level": 8,
+          "move": "ember"
+        },
+        {
+          "level": 15,
+          "move": "rock-throw"
+        },
+        {
+          "level": 22,
+          "move": "harden"
+        },
+        {
+          "level": 29,
+          "move": "amnesia"
+        },
+        {
+          "level": 36,
+          "move": "flamethrower"
+        },
+        {
+          "level": 43,
+          "move": "rock-slide"
+        },
+        {
+          "level": 50,
+          "move": "body-slam"
+        }
+      ]
+    },
+    "smeargle": {
+      "id": 235,
+      "name": "Smeargle",
+      "types": [
+        "normal"
+      ],
+      "familyId": 121,
+      "family": [
+        "smeargle"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "sketch"
+        },
+        {
+          "level": 11,
+          "move": "sketch"
+        },
+        {
+          "level": 21,
+          "move": "sketch"
+        },
+        {
+          "level": 31,
+          "move": "sketch"
+        },
+        {
+          "level": 41,
+          "move": "sketch"
+        },
+        {
+          "level": 51,
+          "move": "sketch"
+        },
+        {
+          "level": 61,
+          "move": "sketch"
+        },
+        {
+          "level": 71,
+          "move": "sketch"
+        },
+        {
+          "level": 81,
+          "move": "sketch"
+        },
+        {
+          "level": 91,
+          "move": "sketch"
+        }
+      ]
+    },
+    "snorunt": {
+      "id": 361,
+      "name": "Snorunt",
+      "types": [
+        "ice"
+      ],
+      "familyId": 186,
+      "family": [
+        "snorunt",
+        "glalie",
+        "froslass"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "powder-snow"
+        },
+        {
+          "level": 7,
+          "move": "double-team"
+        },
+        {
+          "level": 10,
+          "move": "bite"
+        },
+        {
+          "level": 16,
+          "move": "icy-wind"
+        },
+        {
+          "level": 19,
+          "move": "headbutt"
+        },
+        {
+          "level": 25,
+          "move": "protect"
+        },
+        {
+          "level": 28,
+          "move": "crunch"
+        },
+        {
+          "level": 34,
+          "move": "ice-beam"
+        },
+        {
+          "level": 37,
+          "move": "hail"
+        },
+        {
+          "level": 43,
+          "move": "blizzard"
+        }
+      ]
+    },
+    "snubbull": {
+      "id": 209,
+      "name": "Snubbull",
+      "types": [
+        "normal"
+      ],
+      "familyId": 105,
+      "family": [
+        "snubbull",
+        "granbull"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "scary-face"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 4,
+          "move": "tail-whip"
+        },
+        {
+          "level": 8,
+          "move": "charm"
+        },
+        {
+          "level": 13,
+          "move": "bite"
+        },
+        {
+          "level": 19,
+          "move": "lick"
+        },
+        {
+          "level": 26,
+          "move": "roar"
+        },
+        {
+          "level": 34,
+          "move": "rage"
+        },
+        {
+          "level": 43,
+          "move": "take-down"
+        },
+        {
+          "level": 53,
+          "move": "crunch"
+        }
+      ]
+    },
+    "solrock": {
+      "id": 338,
+      "name": "Solrock",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "familyId": 172,
+      "family": [
+        "solrock"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 7,
+          "move": "confusion"
+        },
+        {
+          "level": 13,
+          "move": "rock-throw"
+        },
+        {
+          "level": 19,
+          "move": "fire-spin"
+        },
+        {
+          "level": 25,
+          "move": "psywave"
+        },
+        {
+          "level": 31,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 37,
+          "move": "rock-slide"
+        },
+        {
+          "level": 43,
+          "move": "solar-beam"
+        },
+        {
+          "level": 49,
+          "move": "explosion"
+        }
+      ]
+    },
+    "spheal": {
+      "id": 363,
+      "name": "Spheal",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "familyId": 187,
+      "family": [
+        "spheal",
+        "sealeo",
+        "walrein"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "powder-snow"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 7,
+          "move": "encore"
+        },
+        {
+          "level": 13,
+          "move": "ice-ball"
+        },
+        {
+          "level": 19,
+          "move": "body-slam"
+        },
+        {
+          "level": 25,
+          "move": "aurora-beam"
+        },
+        {
+          "level": 31,
+          "move": "hail"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 37,
+          "move": "snore"
+        },
+        {
+          "level": 43,
+          "move": "blizzard"
+        },
+        {
+          "level": 49,
+          "move": "sheer-cold"
+        }
+      ]
+    },
+    "spinarak": {
+      "id": 167,
+      "name": "Spinarak",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "familyId": 85,
+      "family": [
+        "spinarak",
+        "ariados"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 1,
+          "move": "string-shot"
+        },
+        {
+          "level": 6,
+          "move": "scary-face"
+        },
+        {
+          "level": 11,
+          "move": "constrict"
+        },
+        {
+          "level": 17,
+          "move": "night-shade"
+        },
+        {
+          "level": 23,
+          "move": "leech-life"
+        },
+        {
+          "level": 30,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 37,
+          "move": "spider-web"
+        },
+        {
+          "level": 45,
+          "move": "agility"
+        },
+        {
+          "level": 53,
+          "move": "psychic"
+        }
+      ]
+    },
+    "spinda": {
+      "id": 327,
+      "name": "Spinda",
+      "types": [
+        "normal"
+      ],
+      "familyId": 165,
+      "family": [
+        "spinda"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "uproar"
+        },
+        {
+          "level": 12,
+          "move": "feint-attack"
+        },
+        {
+          "level": 16,
+          "move": "psybeam"
+        },
+        {
+          "level": 23,
+          "move": "hypnosis"
+        },
+        {
+          "level": 27,
+          "move": "dizzy-punch"
+        },
+        {
+          "level": 34,
+          "move": "teeter-dance"
+        },
+        {
+          "level": 38,
+          "move": "psych-up"
+        },
+        {
+          "level": 45,
+          "move": "double-edge"
+        },
+        {
+          "level": 49,
+          "move": "flail"
+        },
+        {
+          "level": 56,
+          "move": "thrash"
+        }
+      ]
+    },
+    "spoink": {
+      "id": 325,
+      "name": "Spoink",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 164,
+      "family": [
+        "spoink",
+        "grumpig"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 7,
+          "move": "psywave"
+        },
+        {
+          "level": 10,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 16,
+          "move": "psybeam"
+        },
+        {
+          "level": 19,
+          "move": "psych-up"
+        },
+        {
+          "level": 25,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 28,
+          "move": "magic-coat"
+        },
+        {
+          "level": 34,
+          "move": "psychic"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 37,
+          "move": "snore"
+        },
+        {
+          "level": 43,
+          "move": "bounce"
+        }
+      ]
+    },
+    "stantler": {
+      "id": 234,
+      "name": "Stantler",
+      "types": [
+        "normal"
+      ],
+      "familyId": 120,
+      "family": [
+        "stantler",
+        "wyrdeer"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 7,
+          "move": "leer"
+        },
+        {
+          "level": 13,
+          "move": "astonish"
+        },
+        {
+          "level": 19,
+          "move": "hypnosis"
+        },
+        {
+          "level": 25,
+          "move": "stomp"
+        },
+        {
+          "level": 31,
+          "move": "sand-attack"
+        },
+        {
+          "level": 37,
+          "move": "take-down"
+        },
+        {
+          "level": 43,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 49,
+          "move": "calm-mind"
+        }
+      ]
+    },
+    "staryu": {
+      "id": 120,
+      "name": "Staryu",
+      "types": [
+        "water"
+      ],
+      "familyId": 56,
+      "family": [
+        "staryu",
+        "starmie"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "water-gun"
+        },
+        {
+          "level": 10,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 15,
+          "move": "recover"
+        },
+        {
+          "level": 19,
+          "move": "camouflage"
+        },
+        {
+          "level": 24,
+          "move": "swift"
+        },
+        {
+          "level": 28,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 33,
+          "move": "minimize"
+        },
+        {
+          "level": 37,
+          "move": "light-screen"
+        },
+        {
+          "level": 42,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 46,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "sunkern": {
+      "id": 191,
+      "name": "Sunkern",
+      "types": [
+        "grass"
+      ],
+      "familyId": 94,
+      "family": [
+        "sunkern",
+        "sunflora"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "absorb"
+        },
+        {
+          "level": 6,
+          "move": "growth"
+        },
+        {
+          "level": 13,
+          "move": "mega-drain"
+        },
+        {
+          "level": 18,
+          "move": "ingrain"
+        },
+        {
+          "level": 25,
+          "move": "endeavor"
+        },
+        {
+          "level": 30,
+          "move": "sunny-day"
+        },
+        {
+          "level": 37,
+          "move": "synthesis"
+        },
+        {
+          "level": 42,
+          "move": "giga-drain"
+        }
+      ]
+    },
+    "swablu": {
+      "id": 333,
+      "name": "Swablu",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 168,
+      "family": [
+        "swablu",
+        "altaria"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 8,
+          "move": "astonish"
+        },
+        {
+          "level": 11,
+          "move": "sing"
+        },
+        {
+          "level": 18,
+          "move": "fury-attack"
+        },
+        {
+          "level": 21,
+          "move": "safeguard"
+        },
+        {
+          "level": 28,
+          "move": "mist"
+        },
+        {
+          "level": 31,
+          "move": "take-down"
+        },
+        {
+          "level": 38,
+          "move": "mirror-move"
+        },
+        {
+          "level": 41,
+          "move": "refresh"
+        },
+        {
+          "level": 48,
+          "move": "perish-song"
+        }
+      ]
+    },
+    "swellow": {
+      "id": 277,
+      "name": "Swellow",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 138,
+      "family": [
+        "taillow",
+        "swellow"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "focus-energy"
+        },
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 1,
+          "move": "quick-attack"
+        },
+        {
+          "level": 4,
+          "move": "focus-energy"
+        },
+        {
+          "level": 8,
+          "move": "quick-attack"
+        },
+        {
+          "level": 13,
+          "move": "wing-attack"
+        },
+        {
+          "level": 19,
+          "move": "double-team"
+        },
+        {
+          "level": 28,
+          "move": "endeavor"
+        },
+        {
+          "level": 38,
+          "move": "aerial-ace"
+        },
+        {
+          "level": 49,
+          "move": "agility"
+        }
+      ]
+    },
+    "taillow": {
+      "id": 276,
+      "name": "Taillow",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "familyId": 138,
+      "family": [
+        "taillow",
+        "swellow"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 4,
+          "move": "focus-energy"
+        },
+        {
+          "level": 8,
+          "move": "quick-attack"
+        },
+        {
+          "level": 13,
+          "move": "wing-attack"
+        },
+        {
+          "level": 19,
+          "move": "double-team"
+        },
+        {
+          "level": 26,
+          "move": "endeavor"
+        },
+        {
+          "level": 34,
+          "move": "aerial-ace"
+        },
+        {
+          "level": 43,
+          "move": "agility"
+        }
+      ]
+    },
+    "teddiursa": {
+      "id": 216,
+      "name": "Teddiursa",
+      "types": [
+        "normal"
+      ],
+      "familyId": 110,
+      "family": [
+        "teddiursa",
+        "ursaring",
+        "ursaluna"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 7,
+          "move": "lick"
+        },
+        {
+          "level": 13,
+          "move": "fury-swipes"
+        },
+        {
+          "level": 19,
+          "move": "fake-tears"
+        },
+        {
+          "level": 25,
+          "move": "feint-attack"
+        },
+        {
+          "level": 31,
+          "move": "rest"
+        },
+        {
+          "level": 37,
+          "move": "slash"
+        },
+        {
+          "level": 43,
+          "move": "snore"
+        },
+        {
+          "level": 49,
+          "move": "thrash"
+        }
+      ]
+    },
+    "tentacool": {
+      "id": 72,
+      "name": "Tentacool",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "familyId": 30,
+      "family": [
+        "tentacool",
+        "tentacruel"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 6,
+          "move": "supersonic"
+        },
+        {
+          "level": 12,
+          "move": "constrict"
+        },
+        {
+          "level": 19,
+          "move": "acid"
+        },
+        {
+          "level": 25,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 30,
+          "move": "wrap"
+        },
+        {
+          "level": 36,
+          "move": "barrier"
+        },
+        {
+          "level": 43,
+          "move": "screech"
+        },
+        {
+          "level": 49,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "tentacruel": {
+      "id": 73,
+      "name": "Tentacruel",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "familyId": 30,
+      "family": [
+        "tentacool",
+        "tentacruel"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 1,
+          "move": "supersonic"
+        },
+        {
+          "level": 6,
+          "move": "supersonic"
+        },
+        {
+          "level": 12,
+          "move": "constrict"
+        },
+        {
+          "level": 19,
+          "move": "acid"
+        },
+        {
+          "level": 25,
+          "move": "bubble-beam"
+        },
+        {
+          "level": 30,
+          "move": "wrap"
+        },
+        {
+          "level": 38,
+          "move": "barrier"
+        },
+        {
+          "level": 47,
+          "move": "screech"
+        },
+        {
+          "level": 55,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "torchic": {
+      "id": 255,
+      "name": "Torchic",
+      "types": [
+        "fire"
+      ],
+      "familyId": 131,
+      "family": [
+        "torchic",
+        "combusken",
+        "blaziken"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 7,
+          "move": "focus-energy"
+        },
+        {
+          "level": 10,
+          "move": "ember"
+        },
+        {
+          "level": 16,
+          "move": "peck"
+        },
+        {
+          "level": 19,
+          "move": "sand-attack"
+        },
+        {
+          "level": 25,
+          "move": "fire-spin"
+        },
+        {
+          "level": 28,
+          "move": "quick-attack"
+        },
+        {
+          "level": 34,
+          "move": "slash"
+        },
+        {
+          "level": 37,
+          "move": "mirror-move"
+        },
+        {
+          "level": 43,
+          "move": "flamethrower"
+        }
+      ]
+    },
+    "torkoal": {
+      "id": 324,
+      "name": "Torkoal",
+      "types": [
+        "fire"
+      ],
+      "familyId": 163,
+      "family": [
+        "torkoal"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "ember"
+        },
+        {
+          "level": 4,
+          "move": "smog"
+        },
+        {
+          "level": 7,
+          "move": "curse"
+        },
+        {
+          "level": 14,
+          "move": "smokescreen"
+        },
+        {
+          "level": 17,
+          "move": "fire-spin"
+        },
+        {
+          "level": 20,
+          "move": "body-slam"
+        },
+        {
+          "level": 27,
+          "move": "protect"
+        },
+        {
+          "level": 30,
+          "move": "flamethrower"
+        },
+        {
+          "level": 33,
+          "move": "iron-defense"
+        },
+        {
+          "level": 40,
+          "move": "amnesia"
+        },
+        {
+          "level": 43,
+          "move": "flail"
+        },
+        {
+          "level": 46,
+          "move": "heat-wave"
+        }
+      ]
+    },
+    "trapinch": {
+      "id": 328,
+      "name": "Trapinch",
+      "types": [
+        "ground"
+      ],
+      "familyId": 166,
+      "family": [
+        "trapinch",
+        "vibrava",
+        "flygon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 9,
+          "move": "sand-attack"
+        },
+        {
+          "level": 17,
+          "move": "feint-attack"
+        },
+        {
+          "level": 25,
+          "move": "sand-tomb"
+        },
+        {
+          "level": 33,
+          "move": "crunch"
+        },
+        {
+          "level": 41,
+          "move": "dig"
+        },
+        {
+          "level": 49,
+          "move": "sandstorm"
+        },
+        {
+          "level": 57,
+          "move": "hyper-beam"
+        }
+      ]
+    },
+    "treecko": {
+      "id": 252,
+      "name": "Treecko",
+      "types": [
+        "grass"
+      ],
+      "familyId": 130,
+      "family": [
+        "treecko",
+        "grovyle",
+        "sceptile"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 6,
+          "move": "absorb"
+        },
+        {
+          "level": 11,
+          "move": "quick-attack"
+        },
+        {
+          "level": 16,
+          "move": "pursuit"
+        },
+        {
+          "level": 21,
+          "move": "screech"
+        },
+        {
+          "level": 26,
+          "move": "mega-drain"
+        },
+        {
+          "level": 31,
+          "move": "agility"
+        },
+        {
+          "level": 36,
+          "move": "slam"
+        },
+        {
+          "level": 41,
+          "move": "detect"
+        },
+        {
+          "level": 46,
+          "move": "giga-drain"
+        }
+      ]
+    },
+    "tropius": {
+      "id": 357,
+      "name": "Tropius",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "familyId": 183,
+      "family": [
+        "tropius"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "gust"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 7,
+          "move": "growth"
+        },
+        {
+          "level": 11,
+          "move": "razor-leaf"
+        },
+        {
+          "level": 17,
+          "move": "stomp"
+        },
+        {
+          "level": 21,
+          "move": "sweet-scent"
+        },
+        {
+          "level": 27,
+          "move": "whirlwind"
+        },
+        {
+          "level": 31,
+          "move": "magical-leaf"
+        },
+        {
+          "level": 37,
+          "move": "body-slam"
+        },
+        {
+          "level": 41,
+          "move": "solar-beam"
+        },
+        {
+          "level": 47,
+          "move": "synthesis"
+        }
+      ]
+    },
+    "volbeat": {
+      "id": 313,
+      "name": "Volbeat",
+      "types": [
+        "bug"
+      ],
+      "familyId": 156,
+      "family": [
+        "volbeat"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 9,
+          "move": "double-team"
+        },
+        {
+          "level": 13,
+          "move": "moonlight"
+        },
+        {
+          "level": 17,
+          "move": "quick-attack"
+        },
+        {
+          "level": 21,
+          "move": "tail-glow"
+        },
+        {
+          "level": 25,
+          "move": "signal-beam"
+        },
+        {
+          "level": 29,
+          "move": "protect"
+        },
+        {
+          "level": 33,
+          "move": "helping-hand"
+        },
+        {
+          "level": 37,
+          "move": "double-edge"
+        }
+      ]
+    },
+    "voltorb": {
+      "id": 100,
+      "name": "Voltorb",
+      "types": [
+        "electric"
+      ],
+      "familyId": 44,
+      "family": [
+        "voltorb",
+        "electrode"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "charge"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 8,
+          "move": "screech"
+        },
+        {
+          "level": 15,
+          "move": "sonic-boom"
+        },
+        {
+          "level": 21,
+          "move": "spark"
+        },
+        {
+          "level": 27,
+          "move": "self-destruct"
+        },
+        {
+          "level": 32,
+          "move": "rollout"
+        },
+        {
+          "level": 37,
+          "move": "light-screen"
+        },
+        {
+          "level": 42,
+          "move": "swift"
+        },
+        {
+          "level": 46,
+          "move": "explosion"
+        },
+        {
+          "level": 49,
+          "move": "mirror-coat"
+        }
+      ]
+    },
+    "vulpix": {
+      "id": 37,
+      "name": "Vulpix",
+      "types": [
+        "fire"
+      ],
+      "familyId": 15,
+      "family": [
+        "vulpix",
+        "ninetales"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "ember"
+        },
+        {
+          "level": 5,
+          "move": "tail-whip"
+        },
+        {
+          "level": 9,
+          "move": "roar"
+        },
+        {
+          "level": 13,
+          "move": "quick-attack"
+        },
+        {
+          "level": 17,
+          "move": "will-o-wisp"
+        },
+        {
+          "level": 21,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 25,
+          "move": "imprison"
+        },
+        {
+          "level": 29,
+          "move": "flamethrower"
+        },
+        {
+          "level": 33,
+          "move": "safeguard"
+        },
+        {
+          "level": 37,
+          "move": "grudge"
+        },
+        {
+          "level": 41,
+          "move": "fire-spin"
+        }
+      ]
+    },
+    "wailmer": {
+      "id": 320,
+      "name": "Wailmer",
+      "types": [
+        "water"
+      ],
+      "familyId": 161,
+      "family": [
+        "wailmer",
+        "wailord"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 5,
+          "move": "growl"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 14,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "whirlpool"
+        },
+        {
+          "level": 23,
+          "move": "astonish"
+        },
+        {
+          "level": 28,
+          "move": "water-pulse"
+        },
+        {
+          "level": 32,
+          "move": "mist"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 41,
+          "move": "water-spout"
+        },
+        {
+          "level": 46,
+          "move": "amnesia"
+        },
+        {
+          "level": 50,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "wailord": {
+      "id": 321,
+      "name": "Wailord",
+      "types": [
+        "water"
+      ],
+      "familyId": 161,
+      "family": [
+        "wailmer",
+        "wailord"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "rollout"
+        },
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 5,
+          "move": "growl"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 14,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "whirlpool"
+        },
+        {
+          "level": 23,
+          "move": "astonish"
+        },
+        {
+          "level": 28,
+          "move": "water-pulse"
+        },
+        {
+          "level": 32,
+          "move": "mist"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 44,
+          "move": "water-spout"
+        },
+        {
+          "level": 52,
+          "move": "amnesia"
+        },
+        {
+          "level": 59,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "whiscash": {
+      "id": 340,
+      "name": "Whiscash",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "familyId": 173,
+      "family": [
+        "barboach",
+        "whiscash"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "mud-slap"
+        },
+        {
+          "level": 1,
+          "move": "mud-sport"
+        },
+        {
+          "level": 1,
+          "move": "tickle"
+        },
+        {
+          "level": 1,
+          "move": "water-sport"
+        },
+        {
+          "level": 6,
+          "move": "mud-sport"
+        },
+        {
+          "level": 6,
+          "move": "water-sport"
+        },
+        {
+          "level": 11,
+          "move": "water-gun"
+        },
+        {
+          "level": 16,
+          "move": "magnitude"
+        },
+        {
+          "level": 21,
+          "move": "amnesia"
+        },
+        {
+          "level": 26,
+          "move": "rest"
+        },
+        {
+          "level": 26,
+          "move": "snore"
+        },
+        {
+          "level": 36,
+          "move": "earthquake"
+        },
+        {
+          "level": 46,
+          "move": "future-sight"
+        },
+        {
+          "level": 56,
+          "move": "fissure"
+        }
+      ]
+    },
+    "whismur": {
+      "id": 293,
+      "name": "Whismur",
+      "types": [
+        "normal"
+      ],
+      "familyId": 145,
+      "family": [
+        "whismur",
+        "loudred",
+        "exploud"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "pound"
+        },
+        {
+          "level": 5,
+          "move": "uproar"
+        },
+        {
+          "level": 11,
+          "move": "astonish"
+        },
+        {
+          "level": 15,
+          "move": "howl"
+        },
+        {
+          "level": 21,
+          "move": "supersonic"
+        },
+        {
+          "level": 25,
+          "move": "stomp"
+        },
+        {
+          "level": 31,
+          "move": "screech"
+        },
+        {
+          "level": 35,
+          "move": "roar"
+        },
+        {
+          "level": 41,
+          "move": "rest"
+        },
+        {
+          "level": 41,
+          "move": "sleep-talk"
+        },
+        {
+          "level": 45,
+          "move": "hyper-voice"
+        }
+      ]
+    },
+    "wingull": {
+      "id": 278,
+      "name": "Wingull",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "familyId": 139,
+      "family": [
+        "wingull",
+        "pelipper"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 7,
+          "move": "supersonic"
+        },
+        {
+          "level": 13,
+          "move": "wing-attack"
+        },
+        {
+          "level": 21,
+          "move": "mist"
+        },
+        {
+          "level": 31,
+          "move": "quick-attack"
+        },
+        {
+          "level": 43,
+          "move": "pursuit"
+        },
+        {
+          "level": 55,
+          "move": "agility"
+        }
+      ]
+    },
+    "wobbuffet": {
+      "id": 202,
+      "name": "Wobbuffet",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 100,
+      "family": [
+        "wynaut",
+        "wobbuffet"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "counter"
+        },
+        {
+          "level": 1,
+          "move": "destiny-bond"
+        },
+        {
+          "level": 1,
+          "move": "mirror-coat"
+        },
+        {
+          "level": 1,
+          "move": "safeguard"
+        }
+      ]
+    },
+    "wooper": {
+      "id": 194,
+      "name": "Wooper",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "familyId": 96,
+      "family": [
+        "wooper",
+        "quagsire",
+        "clodsire"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tail-whip"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 11,
+          "move": "slam"
+        },
+        {
+          "level": 16,
+          "move": "mud-shot"
+        },
+        {
+          "level": 21,
+          "move": "amnesia"
+        },
+        {
+          "level": 31,
+          "move": "yawn"
+        },
+        {
+          "level": 36,
+          "move": "earthquake"
+        },
+        {
+          "level": 41,
+          "move": "rain-dance"
+        },
+        {
+          "level": 51,
+          "move": "haze"
+        },
+        {
+          "level": 51,
+          "move": "mist"
+        }
+      ]
+    },
+    "wurmple": {
+      "id": 265,
+      "name": "Wurmple",
+      "types": [
+        "bug"
+      ],
+      "familyId": 135,
+      "family": [
+        "wurmple",
+        "silcoon",
+        "beautifly",
+        "cascoon",
+        "dustox"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "string-shot"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "poison-sting"
+        }
+      ]
+    },
+    "wynaut": {
+      "id": 360,
+      "name": "Wynaut",
+      "types": [
+        "psychic"
+      ],
+      "familyId": 100,
+      "family": [
+        "wynaut",
+        "wobbuffet"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "charm"
+        },
+        {
+          "level": 1,
+          "move": "encore"
+        },
+        {
+          "level": 1,
+          "move": "splash"
+        },
+        {
+          "level": 15,
+          "move": "counter"
+        },
+        {
+          "level": 15,
+          "move": "destiny-bond"
+        },
+        {
+          "level": 15,
+          "move": "mirror-coat"
+        },
+        {
+          "level": 15,
+          "move": "safeguard"
+        }
+      ]
+    },
+    "xatu": {
+      "id": 178,
+      "name": "Xatu",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "familyId": 88,
+      "family": [
+        "natu",
+        "xatu"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "peck"
+        },
+        {
+          "level": 10,
+          "move": "night-shade"
+        },
+        {
+          "level": 20,
+          "move": "teleport"
+        },
+        {
+          "level": 35,
+          "move": "future-sight"
+        },
+        {
+          "level": 35,
+          "move": "wish"
+        },
+        {
+          "level": 50,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 65,
+          "move": "psychic"
+        }
+      ]
+    },
+    "zigzagoon": {
+      "id": 263,
+      "name": "Zigzagoon",
+      "types": [
+        "normal"
+      ],
+      "familyId": 134,
+      "family": [
+        "zigzagoon",
+        "linoone",
+        "obstagoon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 5,
+          "move": "tail-whip"
+        },
+        {
+          "level": 9,
+          "move": "headbutt"
+        },
+        {
+          "level": 13,
+          "move": "sand-attack"
+        },
+        {
+          "level": 17,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 21,
+          "move": "mud-sport"
+        },
+        {
+          "level": 25,
+          "move": "pin-missile"
+        },
+        {
+          "level": 29,
+          "move": "covet"
+        },
+        {
+          "level": 33,
+          "move": "flail"
+        },
+        {
+          "level": 37,
+          "move": "rest"
+        },
+        {
+          "level": 41,
+          "move": "belly-drum"
+        }
+      ]
+    },
+    "zubat": {
+      "id": 41,
+      "name": "Zubat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "familyId": 17,
+      "family": [
+        "zubat",
+        "golbat",
+        "crobat"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "leech-life"
+        },
+        {
+          "level": 6,
+          "move": "supersonic"
+        },
+        {
+          "level": 11,
+          "move": "astonish"
+        },
+        {
+          "level": 16,
+          "move": "bite"
+        },
+        {
+          "level": 21,
+          "move": "wing-attack"
+        },
+        {
+          "level": 26,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 31,
+          "move": "air-cutter"
+        },
+        {
+          "level": 36,
+          "move": "mean-look"
+        },
+        {
+          "level": 41,
+          "move": "poison-fang"
+        },
+        {
+          "level": 46,
+          "move": "haze"
+        }
+      ]
+    }
+  },
+  "moves": {
+    "absorb": {
+      "name": "Absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "acid": {
+      "name": "Acid",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "special"
+    },
+    "acid-armor": {
+      "name": "Acid Armor",
+      "type": "poison",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "aerial-ace": {
+      "name": "Aerial Ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "agility": {
+      "name": "Agility",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "air-cutter": {
+      "name": "Air Cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "amnesia": {
+      "name": "Amnesia",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "ancient-power": {
+      "name": "Ancient Power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "arm-thrust": {
+      "name": "Arm Thrust",
+      "type": "fighting",
+      "power": 15,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "assist": {
+      "name": "Assist",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "astonish": {
+      "name": "Astonish",
+      "type": "ghost",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "attract": {
+      "name": "Attract",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "aurora-beam": {
+      "name": "Aurora Beam",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "barrier": {
+      "name": "Barrier",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "baton-pass": {
+      "name": "Baton Pass",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "belly-drum": {
+      "name": "Belly Drum",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "bide": {
+      "name": "Bide",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "bind": {
+      "name": "Bind",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "bite": {
+      "name": "Bite",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "blizzard": {
+      "name": "Blizzard",
+      "type": "ice",
+      "power": 110,
+      "accuracy": 70,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "block": {
+      "name": "Block",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "body-slam": {
+      "name": "Body Slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "bounce": {
+      "name": "Bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "brick-break": {
+      "name": "Brick Break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "bubble": {
+      "name": "Bubble",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "special"
+    },
+    "bubble-beam": {
+      "name": "Bubble Beam",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "calm-mind": {
+      "name": "Calm Mind",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "camouflage": {
+      "name": "Camouflage",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "charge": {
+      "name": "Charge",
+      "type": "electric",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "charm": {
+      "name": "Charm",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "clamp": {
+      "name": "Clamp",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "comet-punch": {
+      "name": "Comet Punch",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "confuse-ray": {
+      "name": "Confuse Ray",
+      "type": "ghost",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "confusion": {
+      "name": "Confusion",
+      "type": "psychic",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "constrict": {
+      "name": "Constrict",
+      "type": "normal",
+      "power": 10,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "cosmic-power": {
+      "name": "Cosmic Power",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "cotton-spore": {
+      "name": "Cotton Spore",
+      "type": "grass",
+      "power": null,
+      "accuracy": 100,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "counter": {
+      "name": "Counter",
+      "type": "fighting",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "covet": {
+      "name": "Covet",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "crabhammer": {
+      "name": "Crabhammer",
+      "type": "water",
+      "power": 100,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "cross-chop": {
+      "name": "Cross Chop",
+      "type": "fighting",
+      "power": 100,
+      "accuracy": 80,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "crunch": {
+      "name": "Crunch",
+      "type": "dark",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "curse": {
+      "name": "Curse",
+      "type": "ghost",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "defense-curl": {
+      "name": "Defense Curl",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "destiny-bond": {
+      "name": "Destiny Bond",
+      "type": "ghost",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "detect": {
+      "name": "Detect",
+      "type": "fighting",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "dig": {
+      "name": "Dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "disable": {
+      "name": "Disable",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "dizzy-punch": {
+      "name": "Dizzy Punch",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "double-edge": {
+      "name": "Double-Edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "double-slap": {
+      "name": "Double Slap",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "double-team": {
+      "name": "Double Team",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "dragon-breath": {
+      "name": "Dragon Breath",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "dragon-claw": {
+      "name": "Dragon Claw",
+      "type": "dragon",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "dragon-dance": {
+      "name": "Dragon Dance",
+      "type": "dragon",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "dragon-rage": {
+      "name": "Dragon Rage",
+      "type": "dragon",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "dream-eater": {
+      "name": "Dream Eater",
+      "type": "psychic",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "drill-peck": {
+      "name": "Drill Peck",
+      "type": "flying",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "dynamic-punch": {
+      "name": "Dynamic Punch",
+      "type": "fighting",
+      "power": 100,
+      "accuracy": 50,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "earthquake": {
+      "name": "Earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "ember": {
+      "name": "Ember",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "encore": {
+      "name": "Encore",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "endeavor": {
+      "name": "Endeavor",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "endure": {
+      "name": "Endure",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "explosion": {
+      "name": "Explosion",
+      "type": "normal",
+      "power": 250,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "extrasensory": {
+      "name": "Extrasensory",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "extreme-speed": {
+      "name": "Extreme Speed",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "fake-out": {
+      "name": "Fake Out",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "fake-tears": {
+      "name": "Fake Tears",
+      "type": "dark",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "false-swipe": {
+      "name": "False Swipe",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 40,
+      "damageClass": "physical"
+    },
+    "feint-attack": {
+      "name": "Feint Attack",
+      "type": "dark",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "fire-spin": {
+      "name": "Fire Spin",
+      "type": "fire",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "fissure": {
+      "name": "Fissure",
+      "type": "ground",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "flail": {
+      "name": "Flail",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "flamethrower": {
+      "name": "Flamethrower",
+      "type": "fire",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "flatter": {
+      "name": "Flatter",
+      "type": "dark",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "fly": {
+      "name": "Fly",
+      "type": "flying",
+      "power": 90,
+      "accuracy": 95,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "focus-energy": {
+      "name": "Focus Energy",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "foresight": {
+      "name": "Foresight",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "fury-attack": {
+      "name": "Fury Attack",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "fury-cutter": {
+      "name": "Fury Cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "fury-swipes": {
+      "name": "Fury Swipes",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 80,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "future-sight": {
+      "name": "Future Sight",
+      "type": "psychic",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "giga-drain": {
+      "name": "Giga Drain",
+      "type": "grass",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "glare": {
+      "name": "Glare",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "growl": {
+      "name": "Growl",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "growth": {
+      "name": "Growth",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "grudge": {
+      "name": "Grudge",
+      "type": "ghost",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "guillotine": {
+      "name": "Guillotine",
+      "type": "normal",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "gust": {
+      "name": "Gust",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "special"
+    },
+    "hail": {
+      "name": "Hail",
+      "type": "ice",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "harden": {
+      "name": "Harden",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "haze": {
+      "name": "Haze",
+      "type": "ice",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "headbutt": {
+      "name": "Headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "heal-bell": {
+      "name": "Heal Bell",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "heat-wave": {
+      "name": "Heat Wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "helping-hand": {
+      "name": "Helping Hand",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "horn-attack": {
+      "name": "Horn Attack",
+      "type": "normal",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "horn-drill": {
+      "name": "Horn Drill",
+      "type": "normal",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "howl": {
+      "name": "Howl",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "hydro-pump": {
+      "name": "Hydro Pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "hyper-beam": {
+      "name": "Hyper Beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "hyper-voice": {
+      "name": "Hyper Voice",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "hypnosis": {
+      "name": "Hypnosis",
+      "type": "psychic",
+      "power": null,
+      "accuracy": 60,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "ice-ball": {
+      "name": "Ice Ball",
+      "type": "ice",
+      "power": 30,
+      "accuracy": 90,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "ice-beam": {
+      "name": "Ice Beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "icy-wind": {
+      "name": "Icy Wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "imprison": {
+      "name": "Imprison",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "ingrain": {
+      "name": "Ingrain",
+      "type": "grass",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "iron-defense": {
+      "name": "Iron Defense",
+      "type": "steel",
+      "power": null,
+      "accuracy": null,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "iron-tail": {
+      "name": "Iron Tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "karate-chop": {
+      "name": "Karate Chop",
+      "type": "fighting",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "knock-off": {
+      "name": "Knock Off",
+      "type": "dark",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "leech-life": {
+      "name": "Leech Life",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "leech-seed": {
+      "name": "Leech Seed",
+      "type": "grass",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "leer": {
+      "name": "Leer",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "lick": {
+      "name": "Lick",
+      "type": "ghost",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "physical"
+    },
+    "light-screen": {
+      "name": "Light Screen",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "lock-on": {
+      "name": "Lock-On",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "low-kick": {
+      "name": "Low Kick",
+      "type": "fighting",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "magic-coat": {
+      "name": "Magic Coat",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "magical-leaf": {
+      "name": "Magical Leaf",
+      "type": "grass",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "magnitude": {
+      "name": "Magnitude",
+      "type": "ground",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "physical"
+    },
+    "mean-look": {
+      "name": "Mean Look",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "mega-drain": {
+      "name": "Mega Drain",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "megahorn": {
+      "name": "Megahorn",
+      "type": "bug",
+      "power": 120,
+      "accuracy": 85,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "memento": {
+      "name": "Memento",
+      "type": "dark",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "metal-claw": {
+      "name": "Metal Claw",
+      "type": "steel",
+      "power": 50,
+      "accuracy": 95,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "metal-sound": {
+      "name": "Metal Sound",
+      "type": "steel",
+      "power": null,
+      "accuracy": 85,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "milk-drink": {
+      "name": "Milk Drink",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "mimic": {
+      "name": "Mimic",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "mind-reader": {
+      "name": "Mind Reader",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "minimize": {
+      "name": "Minimize",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "mirror-coat": {
+      "name": "Mirror Coat",
+      "type": "psychic",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "mirror-move": {
+      "name": "Mirror Move",
+      "type": "flying",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "mist": {
+      "name": "Mist",
+      "type": "ice",
+      "power": null,
+      "accuracy": null,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "moonlight": {
+      "name": "Moonlight",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "mud-shot": {
+      "name": "Mud Shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "mud-slap": {
+      "name": "Mud-Slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "mud-sport": {
+      "name": "Mud Sport",
+      "type": "ground",
+      "power": null,
+      "accuracy": null,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "nature-power": {
+      "name": "Nature Power",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "needle-arm": {
+      "name": "Needle Arm",
+      "type": "grass",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "night-shade": {
+      "name": "Night Shade",
+      "type": "ghost",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "octazooka": {
+      "name": "Octazooka",
+      "type": "water",
+      "power": 65,
+      "accuracy": 85,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "odor-sleuth": {
+      "name": "Odor Sleuth",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "outrage": {
+      "name": "Outrage",
+      "type": "dragon",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "peck": {
+      "name": "Peck",
+      "type": "flying",
+      "power": 35,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "perish-song": {
+      "name": "Perish Song",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "petal-dance": {
+      "name": "Petal Dance",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "pin-missile": {
+      "name": "Pin Missile",
+      "type": "bug",
+      "power": 25,
+      "accuracy": 95,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "poison-fang": {
+      "name": "Poison Fang",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "poison-gas": {
+      "name": "Poison Gas",
+      "type": "poison",
+      "power": null,
+      "accuracy": 90,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "poison-powder": {
+      "name": "Poison Powder",
+      "type": "poison",
+      "power": null,
+      "accuracy": 75,
+      "pp": 35,
+      "damageClass": "status"
+    },
+    "poison-sting": {
+      "name": "Poison Sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "poison-tail": {
+      "name": "Poison Tail",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "pound": {
+      "name": "Pound",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "powder-snow": {
+      "name": "Powder Snow",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "protect": {
+      "name": "Protect",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "psybeam": {
+      "name": "Psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "psych-up": {
+      "name": "Psych Up",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "psychic": {
+      "name": "Psychic",
+      "type": "psychic",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "psywave": {
+      "name": "Psywave",
+      "type": "psychic",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "pursuit": {
+      "name": "Pursuit",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "quick-attack": {
+      "name": "Quick Attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "physical"
+    },
+    "rage": {
+      "name": "Rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "rain-dance": {
+      "name": "Rain Dance",
+      "type": "water",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "rapid-spin": {
+      "name": "Rapid Spin",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 40,
+      "damageClass": "physical"
+    },
+    "razor-leaf": {
+      "name": "Razor Leaf",
+      "type": "grass",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "razor-wind": {
+      "name": "Razor Wind",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "recover": {
+      "name": "Recover",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "reflect": {
+      "name": "Reflect",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "refresh": {
+      "name": "Refresh",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "rest": {
+      "name": "Rest",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "revenge": {
+      "name": "Revenge",
+      "type": "fighting",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "reversal": {
+      "name": "Reversal",
+      "type": "fighting",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "roar": {
+      "name": "Roar",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "rock-blast": {
+      "name": "Rock Blast",
+      "type": "rock",
+      "power": 25,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "rock-slide": {
+      "name": "Rock Slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "rock-throw": {
+      "name": "Rock Throw",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "rock-tomb": {
+      "name": "Rock Tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "rollout": {
+      "name": "Rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "safeguard": {
+      "name": "Safeguard",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 25,
+      "damageClass": "status"
+    },
+    "sand-attack": {
+      "name": "Sand Attack",
+      "type": "ground",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "sand-tomb": {
+      "name": "Sand Tomb",
+      "type": "ground",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "sandstorm": {
+      "name": "Sandstorm",
+      "type": "rock",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "scary-face": {
+      "name": "Scary Face",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "scratch": {
+      "name": "Scratch",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "screech": {
+      "name": "Screech",
+      "type": "normal",
+      "power": null,
+      "accuracy": 85,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "seismic-toss": {
+      "name": "Seismic Toss",
+      "type": "fighting",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "self-destruct": {
+      "name": "Self-Destruct",
+      "type": "normal",
+      "power": 200,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "shadow-ball": {
+      "name": "Shadow Ball",
+      "type": "ghost",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "sheer-cold": {
+      "name": "Sheer Cold",
+      "type": "ice",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "signal-beam": {
+      "name": "Signal Beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "sing": {
+      "name": "Sing",
+      "type": "normal",
+      "power": null,
+      "accuracy": 55,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "sketch": {
+      "name": "Sketch",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 1,
+      "damageClass": "status"
+    },
+    "skull-bash": {
+      "name": "Skull Bash",
+      "type": "normal",
+      "power": 130,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "sky-attack": {
+      "name": "Sky Attack",
+      "type": "flying",
+      "power": 140,
+      "accuracy": 90,
+      "pp": 5,
+      "damageClass": "physical"
+    },
+    "slack-off": {
+      "name": "Slack Off",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "slam": {
+      "name": "Slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "slash": {
+      "name": "Slash",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "sleep-powder": {
+      "name": "Sleep Powder",
+      "type": "grass",
+      "power": null,
+      "accuracy": 75,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "sleep-talk": {
+      "name": "Sleep Talk",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "sludge": {
+      "name": "Sludge",
+      "type": "poison",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "sludge-bomb": {
+      "name": "Sludge Bomb",
+      "type": "poison",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "smelling-salts": {
+      "name": "Smelling Salts",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "smog": {
+      "name": "Smog",
+      "type": "poison",
+      "power": 30,
+      "accuracy": 70,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "smokescreen": {
+      "name": "Smokescreen",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "snatch": {
+      "name": "Snatch",
+      "type": "dark",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "snore": {
+      "name": "Snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "solar-beam": {
+      "name": "Solar Beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "sonic-boom": {
+      "name": "Sonic Boom",
+      "type": "normal",
+      "power": null,
+      "accuracy": 90,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "spark": {
+      "name": "Spark",
+      "type": "electric",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "spider-web": {
+      "name": "Spider Web",
+      "type": "bug",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "spike-cannon": {
+      "name": "Spike Cannon",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "spikes": {
+      "name": "Spikes",
+      "type": "ground",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "spit-up": {
+      "name": "Spit Up",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "spite": {
+      "name": "Spite",
+      "type": "ghost",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "splash": {
+      "name": "Splash",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "spore": {
+      "name": "Spore",
+      "type": "grass",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "steel-wing": {
+      "name": "Steel Wing",
+      "type": "steel",
+      "power": 70,
+      "accuracy": 90,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "stockpile": {
+      "name": "Stockpile",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "stomp": {
+      "name": "Stomp",
+      "type": "normal",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "string-shot": {
+      "name": "String Shot",
+      "type": "bug",
+      "power": null,
+      "accuracy": 95,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "stun-spore": {
+      "name": "Stun Spore",
+      "type": "grass",
+      "power": null,
+      "accuracy": 75,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "submission": {
+      "name": "Submission",
+      "type": "fighting",
+      "power": 80,
+      "accuracy": 80,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "substitute": {
+      "name": "Substitute",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "sunny-day": {
+      "name": "Sunny Day",
+      "type": "fire",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "supersonic": {
+      "name": "Supersonic",
+      "type": "normal",
+      "power": null,
+      "accuracy": 55,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "swagger": {
+      "name": "Swagger",
+      "type": "normal",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "swallow": {
+      "name": "Swallow",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "sweet-kiss": {
+      "name": "Sweet Kiss",
+      "type": "normal",
+      "power": null,
+      "accuracy": 75,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "sweet-scent": {
+      "name": "Sweet Scent",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "swift": {
+      "name": "Swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "swords-dance": {
+      "name": "Swords Dance",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "synthesis": {
+      "name": "Synthesis",
+      "type": "grass",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "damageClass": "status"
+    },
+    "tackle": {
+      "name": "Tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "tail-glow": {
+      "name": "Tail Glow",
+      "type": "bug",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "tail-whip": {
+      "name": "Tail Whip",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "status"
+    },
+    "take-down": {
+      "name": "Take Down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "taunt": {
+      "name": "Taunt",
+      "type": "dark",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "teeter-dance": {
+      "name": "Teeter Dance",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "teleport": {
+      "name": "Teleport",
+      "type": "psychic",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "thief": {
+      "name": "Thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "physical"
+    },
+    "thrash": {
+      "name": "Thrash",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "thunder": {
+      "name": "Thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "thunder-shock": {
+      "name": "Thunder Shock",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "special"
+    },
+    "thunder-wave": {
+      "name": "Thunder Wave",
+      "type": "electric",
+      "power": null,
+      "accuracy": 90,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "thunderbolt": {
+      "name": "Thunderbolt",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "tickle": {
+      "name": "Tickle",
+      "type": "normal",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "torment": {
+      "name": "Torment",
+      "type": "dark",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "toxic": {
+      "name": "Toxic",
+      "type": "poison",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "transform": {
+      "name": "Transform",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "tri-attack": {
+      "name": "Tri Attack",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "twister": {
+      "name": "Twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "uproar": {
+      "name": "Uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "vice-grip": {
+      "name": "Vice Grip",
+      "type": "normal",
+      "power": 55,
+      "accuracy": 100,
+      "pp": 30,
+      "damageClass": "physical"
+    },
+    "vital-throw": {
+      "name": "Vital Throw",
+      "type": "fighting",
+      "power": 70,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "physical"
+    },
+    "water-gun": {
+      "name": "Water Gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "damageClass": "special"
+    },
+    "water-pulse": {
+      "name": "Water Pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20,
+      "damageClass": "special"
+    },
+    "water-sport": {
+      "name": "Water Sport",
+      "type": "water",
+      "power": null,
+      "accuracy": null,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "water-spout": {
+      "name": "Water Spout",
+      "type": "water",
+      "power": 150,
+      "accuracy": 100,
+      "pp": 5,
+      "damageClass": "special"
+    },
+    "waterfall": {
+      "name": "Waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "damageClass": "physical"
+    },
+    "weather-ball": {
+      "name": "Weather Ball",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 10,
+      "damageClass": "special"
+    },
+    "whirlpool": {
+      "name": "Whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "special"
+    },
+    "whirlwind": {
+      "name": "Whirlwind",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "damageClass": "status"
+    },
+    "will-o-wisp": {
+      "name": "Will-O-Wisp",
+      "type": "fire",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15,
+      "damageClass": "status"
+    },
+    "wing-attack": {
+      "name": "Wing Attack",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 35,
+      "damageClass": "physical"
+    },
+    "wish": {
+      "name": "Wish",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "withdraw": {
+      "name": "Withdraw",
+      "type": "water",
+      "power": null,
+      "accuracy": null,
+      "pp": 40,
+      "damageClass": "status"
+    },
+    "wrap": {
+      "name": "Wrap",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 90,
+      "pp": 20,
+      "damageClass": "physical"
+    },
+    "yawn": {
+      "name": "Yawn",
+      "type": "normal",
+      "power": null,
+      "accuracy": null,
+      "pp": 10,
+      "damageClass": "status"
+    },
+    "zap-cannon": {
+      "name": "Zap Cannon",
+      "type": "electric",
+      "power": 120,
+      "accuracy": 50,
+      "pp": 5,
+      "damageClass": "special"
+    }
+  },
   "sources": [
     {
       "label": "Encounters",
@@ -19121,5 +29034,5 @@
       "url": "https://github.com/PokeAPI/sprites"
     }
   ],
-  "generatedAt": "2026-12-14"
+  "generatedAt": "2026-12-16"
 }

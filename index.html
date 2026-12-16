@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="A minimal Pokémon Emerald Nuzlocke tracker: story-ordered routes, encounters, level caps, key items, and hidden items.">
-  <meta name="theme-color" content="#07130e">
+  <meta name="description" content="A minimal Pokémon Emerald Nuzlocke tracker: story-ordered routes, encounters, evolution-aware dupes clause, level caps, natures, learnsets, key items, and hidden items.">
+  <meta name="theme-color" content="#f2f7f0">
   <title>Emerald Nuzlocke</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,12 +68,18 @@
           <label class="switch" for="dupesToggle">
             <input type="checkbox" id="dupesToggle" checked>
             <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-            <span>Dupes clause</span>
+            <span>Dupes + evolutions</span>
           </label>
-          <button class="cap-shortcut" id="capsShortcut" type="button">
-            <span class="cap-shortcut-label">Chapter cap</span>
-            <span class="cap-shortcut-value" id="nextCapLabel">—</span>
-          </button>
+          <div class="summary-tools">
+            <button class="cap-shortcut" id="naturesBtn" type="button">
+              <span class="cap-shortcut-label">Natures</span>
+              <span class="cap-shortcut-value">25</span>
+            </button>
+            <button class="cap-shortcut" id="capsShortcut" type="button">
+              <span class="cap-shortcut-label">Cap</span>
+              <span class="cap-shortcut-value" id="nextCapLabel">—</span>
+            </button>
+          </div>
         </div>
       </section>
 
@@ -165,6 +171,29 @@
         <a href="https://github.com/berger130706/pokemon-nuzlocke-level-caps" target="_blank" rel="noreferrer">pokemon-nuzlocke-level-caps</a>.
         Hardcore Nuzlocke convention: never level past the next boss's ace.
       </p>
+    </div>
+  </section>
+
+  <div class="sheet-backdrop" id="naturesBackdrop" hidden></div>
+
+  <section class="sheet" id="naturesSheet" role="dialog" aria-modal="true" aria-labelledby="naturesTitle" hidden>
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <header class="sheet-head">
+      <div class="sheet-title-wrap">
+        <p class="eyebrow">Stat reference</p>
+        <h2 id="naturesTitle">Nature chart</h2>
+        <p class="sheet-meta">Every nature raises one stat by 10% and lowers another by 10%. Neutral natures change nothing.</p>
+      </div>
+      <button class="icon-btn sheet-close" id="naturesClose" type="button" aria-label="Close nature chart">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </header>
+    <div class="sheet-body">
+      <div id="naturesList" class="natures-list"></div>
+      <div id="neutralNatures" class="neutral-natures"></div>
+      <p class="source-note">A Pokémon's nature is fixed when you catch or receive it. Use the chart to plan which stat to raise or lower.</p>
     </div>
   </section>
 

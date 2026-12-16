@@ -9,6 +9,8 @@ Sources
   https://github.com/berger130706/pokemon-nuzlocke-level-caps
 * Items: Altissimo1's Ruby / Sapphire / Emerald location guides
   https://github.com/Altissimo1/altissimo1.github.io
+* Learnsets, evolution families, and move data: PokéAPI Pokémon, species,
+  evolution-chain, and move endpoints, filtered to Emerald level-up moves.
 * Sprites: PokéAPI sprites
   https://github.com/PokeAPI/sprites
 
@@ -26,6 +28,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -455,7 +458,48 @@ def build_encounters(routes: list[dict]) -> tuple[dict, dict]:
     return route_map, pokemon
 
 
-def fetch_pokemon_meta(pokemon: dict[int, dict]) -> None:
+GEN3_MOVE_TYPES = {
+    "charm": "normal",
+    "moonlight": "normal",
+    "sweet-kiss": "normal",
+}
+
+MOVE_NAME_FIXES = {
+    "u-turn": "U-turn",
+    "x-scissor": "X-Scissor",
+    "will-o-wisp": "Will-O-Wisp",
+    "double-edge": "Double-Edge",
+    "self-destruct": "Self-Destruct",
+    "soft-boiled": "Soft-Boiled",
+    "mud-slap": "Mud-Slap",
+    "lock-on": "Lock-On",
+    "vice-grip": "Vice Grip",
+    "bubble-beam": "Bubble Beam",
+    "thunder-shock": "Thunder Shock",
+}
+
+
+def pretty_move(slug: str) -> str:
+    if slug in MOVE_NAME_FIXES:
+        return MOVE_NAME_FIXES[slug]
+    return " ".join(part.capitalize() for part in slug.split("-"))
+
+
+def parallel_map(func, items, workers: int = 6):
+    items = list(items)
+    if not items:
+        return []
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(func, items))
+
+
+def walk_evolution_chain(node: dict, names: list[str]) -> None:
+    names.append(node["species"]["name"])
+    for child in node.get("evolves_to", []):
+        walk_evolution_chain(child, names)
+
+
+def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
     for pid, info in pokemon.items():
         data = pokeapi(f"pokemon/{pid}")
         info["types"] = GEN3_TYPES.get(info["slug"], [t["type"]["name"] for t in data.get("types", [])])
@@ -463,6 +507,64 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> None:
         if not sprite_path.exists():
             raw = fetch(data["sprites"]["front_default"], f"sprites/{pid}.png", binary=True)
             sprite_path.write_bytes(raw)
+        info["speciesId"] = species_id(data["species"]["url"])
+        level_moves = set()
+        for entry in data.get("moves", []):
+            for detail in entry.get("version_group_details", []):
+                if (detail["version_group"]["name"] == "emerald"
+                        and detail["move_learn_method"]["name"] == "level-up"):
+                    level_moves.add((int(detail["level_learned_at"]), entry["move"]["name"]))
+        info["learnset"] = sorted(level_moves, key=lambda item: (item[0], item[1]))
+
+    move_names = sorted({move for info in pokemon.values() for _, move in info["learnset"]})
+
+    def load_move(name: str) -> dict:
+        data = pokeapi(f"move/{name}")
+        return {
+            "name": pretty_move(name),
+            "type": GEN3_MOVE_TYPES.get(name, data["type"]["name"]),
+            "power": data.get("power"),
+            "accuracy": data.get("accuracy"),
+            "pp": data.get("pp"),
+            "damageClass": (data.get("damage_class") or {}).get("name"),
+        }
+
+    moves_payload = dict(zip(move_names, parallel_map(load_move, move_names)))
+
+    species_ids = sorted({info["speciesId"] for info in pokemon.values() if info.get("speciesId")})
+
+    def load_species(sid: int):
+        return sid, pokeapi(f"pokemon-species/{sid}")
+
+    species_by_id = dict(parallel_map(load_species, species_ids))
+    chain_ids = sorted({
+        species_id(species_data["evolution_chain"]["url"])
+        for species_data in species_by_id.values()
+        if species_data.get("evolution_chain")
+    })
+
+    def load_chain(cid: int):
+        data = pokeapi(f"evolution-chain/{cid}")
+        names: list[str] = []
+        walk_evolution_chain(data["chain"], names)
+        return cid, names
+
+    chains = dict(parallel_map(load_chain, chain_ids))
+
+    species_payload = {}
+    for info in pokemon.values():
+        species_data = species_by_id.get(info["speciesId"], {})
+        chain_url = (species_data.get("evolution_chain") or {}).get("url")
+        chain_id = species_id(chain_url) if chain_url else None
+        species_payload[info["slug"]] = {
+            "id": info["id"],
+            "name": info["name"],
+            "types": info["types"],
+            "familyId": chain_id or info["speciesId"],
+            "family": chains.get(chain_id, [info["slug"]]),
+            "learnset": [{"level": level, "move": move} for level, move in info["learnset"]],
+        }
+    return moves_payload, dict(sorted(species_payload.items()))
 
 
 # ---------------------------------------------------------------------------
@@ -734,8 +836,8 @@ def main() -> None:
 
     print("Fetching encounters…", file=sys.stderr)
     encounters, pokemon = build_encounters(ROUTES)
-    print(f"Fetching sprites/types for {len(pokemon)} species…", file=sys.stderr)
-    fetch_pokemon_meta(pokemon)
+    print(f"Fetching sprites, learnsets and evolutions for {len(pokemon)} species…", file=sys.stderr)
+    moves_payload, species_payload = fetch_pokemon_meta(pokemon)
     print("Parsing items…", file=sys.stderr)
     hidden_set = build_hidden_set()
     items = build_items(ROUTES, hidden_set)
@@ -771,6 +873,8 @@ def main() -> None:
         "chapters": chapters,
         "routes": routes,
         "caps": caps,
+        "species": species_payload,
+        "moves": moves_payload,
         "sources": [
             {"label": "Encounters", "name": "PokéAPI", "url": "https://pokeapi.co/"},
             {"label": "Level caps", "name": "pokemon-nuzlocke-level-caps", "url": "https://github.com/berger130706/pokemon-nuzlocke-level-caps"},
@@ -783,7 +887,8 @@ def main() -> None:
     total_enc = sum(r["encounterCount"] for r in routes)
     total_items = sum(r["itemCounts"]["total"] for r in routes)
     print(f"Wrote {DATA_PATH.relative_to(ROOT)}: {len(routes)} locations, "
-          f"{total_enc} encounter entries, {total_items} item entries", file=sys.stderr)
+          f"{total_enc} encounter entries, {total_items} item entries, "
+          f"{len(species_payload)} species / {len(moves_payload)} moves", file=sys.stderr)
 
 
 if __name__ == "__main__":

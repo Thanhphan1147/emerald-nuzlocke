@@ -24,6 +24,37 @@
     { id: "league", label: "League", tiers: ["elite_four", "champion"] },
     { id: "postgame", label: "Post-game", tiers: ["postgame"] },
   ];
+  const STAT_LABELS = {
+    atk: "Attack",
+    def: "Defense",
+    spa: "Sp. Atk",
+    spd: "Sp. Def",
+    spe: "Speed",
+  };
+  const NATURE_STAT_ORDER = ["atk", "def", "spa", "spd", "spe"];
+  const NATURES = [
+    { name: "Lonely", up: "atk", down: "def" },
+    { name: "Brave", up: "atk", down: "spe" },
+    { name: "Adamant", up: "atk", down: "spa" },
+    { name: "Naughty", up: "atk", down: "spd" },
+    { name: "Bold", up: "def", down: "atk" },
+    { name: "Relaxed", up: "def", down: "spe" },
+    { name: "Impish", up: "def", down: "spa" },
+    { name: "Lax", up: "def", down: "spd" },
+    { name: "Modest", up: "spa", down: "atk" },
+    { name: "Mild", up: "spa", down: "def" },
+    { name: "Quiet", up: "spa", down: "spe" },
+    { name: "Rash", up: "spa", down: "spd" },
+    { name: "Calm", up: "spd", down: "atk" },
+    { name: "Gentle", up: "spd", down: "def" },
+    { name: "Sassy", up: "spd", down: "spe" },
+    { name: "Careful", up: "spd", down: "spa" },
+    { name: "Timid", up: "spe", down: "atk" },
+    { name: "Hasty", up: "spe", down: "def" },
+    { name: "Jolly", up: "spe", down: "spa" },
+    { name: "Naive", up: "spe", down: "spd" },
+  ];
+  const NEUTRAL_NATURES = ["Hardy", "Docile", "Serious", "Bashful", "Quirky"];
 
   const ICONS = {
     plus: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
@@ -89,6 +120,51 @@
         return `<span class="type-pill type-${safe}">${escapeHtml(type)}</span>`;
       })
       .join("");
+  }
+
+  function prettyMoveName(slug) {
+    return String(slug)
+      .split("-")
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(" ");
+  }
+
+  function renderLearnset(slug) {
+    const species = state.data && state.data.species ? state.data.species[slug] : null;
+    if (!species || !Array.isArray(species.learnset) || !species.learnset.length) return "";
+    const moveData = (state.data && state.data.moves) || {};
+    const rows = species.learnset.map((entry) => {
+      const move = moveData[entry.move] || {
+        name: prettyMoveName(entry.move),
+        type: "normal",
+        power: null,
+        accuracy: null,
+        pp: null,
+      };
+      const levelLabel = entry.level > 0 ? `Lv ${entry.level}` : "Evo";
+      const power = move.power == null ? "—" : move.power;
+      const accuracy = move.accuracy == null ? "—" : move.accuracy;
+      const pp = move.pp == null ? "—" : move.pp;
+      return `<div class="move-row">
+        <span class="move-level">${escapeHtml(levelLabel)}</span>
+        <span class="move-copy">
+          <span class="move-name-line">
+            <span class="move-name">${escapeHtml(move.name)}</span>
+            <span class="type-pills">${typePills([move.type])}</span>
+          </span>
+          <span class="move-meta">Pow ${escapeHtml(String(power))} · Acc ${escapeHtml(String(accuracy))} · PP ${escapeHtml(String(pp))}</span>
+        </span>
+      </div>`;
+    }).join("");
+    return `<details class="learnset-panel">
+      <summary><span>Level-up learnset</span><span class="learnset-count">${species.learnset.length} moves</span></summary>
+      <div class="learnset-list">${rows}</div>
+    </details>`;
+  }
+
+  function speciesFamily(slug) {
+    const species = state.data && state.data.species ? state.data.species[slug] : null;
+    return species && Array.isArray(species.family) && species.family.length ? species.family : [slug];
   }
 
   function itemKey(item) {
@@ -186,9 +262,11 @@
   }
 
   function findOtherRouteForSpecies(slug, currentRouteId) {
+    const family = new Set(speciesFamily(slug));
     for (const [routeId, selectedSlug] of Object.entries(state.encounters)) {
-      if (selectedSlug === slug && routeId !== currentRouteId) {
-        return state.routeById[routeId] || null;
+      if (routeId === currentRouteId) continue;
+      if (family.has(selectedSlug)) {
+        return { route: state.routeById[routeId] || null, slug: selectedSlug };
       }
     }
     return null;
@@ -374,7 +452,7 @@
     const selected = slug ? route.encounters.find((encounter) => encounter.slug === slug) : null;
     if (!selected) {
       const hint = state.dupesClause
-        ? "Choose one encounter below. Duplicates are greyed out."
+        ? "Choose one encounter below. Duplicates and evolutions are greyed out."
         : "Choose one encounter below.";
       target.innerHTML = `<div class="empty-selection">${icon("plus")} ${escapeHtml(hint)}</div>`;
       return;
@@ -383,14 +461,16 @@
       <img class="sprite" src="${escapeHtml(selected.sprite)}" alt="" width="46" height="46">
       <span class="selected-copy">
         <span class="selected-kicker">Caught here</span>
-        <span class="selected-name">${escapeHtml(selected.name)}</span>
-        <span class="type-pills">${typePills(selected.types)}</span>
+        <span class="selected-name-line">
+          <span class="selected-name">${escapeHtml(selected.name)}</span>
+          <span class="type-pills">${typePills(selected.types)}</span>
+        </span>
         <span class="selected-meta">${escapeHtml(selected.methodLabels.join(" · "))} · ${escapeHtml(levelRange(selected))}</span>
       </span>
       <span class="selected-actions">
         <button class="text-btn danger" type="button" data-action="clear" data-route="${escapeHtml(route.id)}">Clear</button>
       </span>
-    </div>`;
+    </div>${renderLearnset(selected.slug)}`;
   }
 
   function renderFilterChips(route) {
@@ -418,15 +498,25 @@
 
   function encounterRow(route, encounter) {
     const selected = state.encounters[route.id] === encounter.slug;
-    const otherRoute = findOtherRouteForSpecies(encounter.slug, route.id);
+    const otherMatch = findOtherRouteForSpecies(encounter.slug, route.id);
+    const otherRoute = otherMatch ? otherMatch.route : null;
     const isDupe = Boolean(otherRoute);
-    const disabled = isDupe && state.dupesClause;
+    const isEvolutionDupe = isDupe && otherMatch.slug !== encounter.slug;
+    const disabled = isDupe && state.dupesClause && !selected;
+    const dupeLabel = !isDupe
+      ? ""
+      : (isEvolutionDupe ? `Evo line: ${otherRoute.name}` : `Caught: ${otherRoute.name}`);
+    const dupeTitle = !isDupe
+      ? ""
+      : (isEvolutionDupe
+        ? `Evolution line already caught on ${otherRoute.name}`
+        : `Already caught on ${otherRoute.name}`);
     return `<button type="button" class="encounter-row${selected ? " is-selected" : ""}${isDupe ? " is-dupe" : ""}" data-action="select" data-route="${escapeHtml(route.id)}" data-slug="${escapeHtml(encounter.slug)}" aria-pressed="${selected}" ${disabled ? "disabled" : ""}>
       <img class="sprite" src="${escapeHtml(encounter.sprite)}" alt="" width="40" height="40" loading="lazy">
       <span class="encounter-copy">
         <span class="encounter-name-line">
           <span class="encounter-name">${escapeHtml(encounter.name)}</span>
-          ${isDupe ? `<span class="dupe-tag" title="Already caught on ${escapeHtml(otherRoute.name)}">Caught: ${escapeHtml(otherRoute.name)}</span>` : ""}
+          ${isDupe ? `<span class="dupe-tag" title="${escapeHtml(dupeTitle)}">${escapeHtml(dupeLabel)}</span>` : ""}
         </span>
         <span class="type-pills">${typePills(encounter.types)}</span>
         <span class="encounter-meta">${escapeHtml(encounter.methodLabels.join(" · "))} · ${escapeHtml(levelRange(encounter))} · ${encounter.chance}%</span>
@@ -579,9 +669,15 @@
     if (!route) return;
     const encounter = route.encounters.find((entry) => entry.slug === slug);
     if (!encounter) return;
-    const otherRoute = findOtherRouteForSpecies(slug, routeId);
-    if (otherRoute && state.dupesClause) {
-      showToast(`${encounter.name} is already caught on ${otherRoute.name}.`);
+    const otherMatch = findOtherRouteForSpecies(slug, routeId);
+    if (otherMatch && otherMatch.route && state.dupesClause) {
+      const otherName = state.data && state.data.species && state.data.species[otherMatch.slug]
+        ? state.data.species[otherMatch.slug].name
+        : otherMatch.slug;
+      const reason = otherMatch.slug !== slug
+        ? `${encounter.name} shares an evolution line with ${otherName} (caught on ${otherMatch.route.name}).`
+        : `${encounter.name} is already caught on ${otherMatch.route.name}.`;
+      showToast(reason);
       return;
     }
     state.encounters[routeId] = slug;
@@ -667,7 +763,39 @@
     renderCapsList();
   }
 
+  function renderNatures() {
+    $("#naturesList").innerHTML = NATURE_STAT_ORDER.map((stat) => {
+      const natures = NATURES.filter((nature) => nature.up === stat);
+      return `<section class="nature-group">
+        <header class="nature-group-head">
+          <span class="nature-stat">${escapeHtml(STAT_LABELS[stat])}</span>
+          <span class="nature-count">${natures.length} natures</span>
+        </header>
+        <div class="nature-grid">
+          ${natures.map((nature) => `<div class="nature-row">
+            <span class="nature-name">${escapeHtml(nature.name)}</span>
+            <span class="nature-effect">
+              <span class="nature-plus">+${escapeHtml(STAT_LABELS[nature.up])}</span>
+              <span class="nature-minus">−${escapeHtml(STAT_LABELS[nature.down])}</span>
+            </span>
+          </div>`).join("")}
+        </div>
+      </section>`;
+    }).join("");
+    $("#neutralNatures").innerHTML = `<div class="neutral-natures-head">Neutral natures · no stat changes</div>
+      <div class="neutral-list">${NEUTRAL_NATURES.map((name) => `<span class="neutral-chip">${escapeHtml(name)}</span>`).join("")}</div>`;
+  }
+
+  function backdropForSheet(sheet) {
+    if (sheet === $("#routeSheet")) return $("#backdrop");
+    if (sheet === $("#capsSheet")) return $("#capsBackdrop");
+    if (sheet === $("#naturesSheet")) return $("#naturesBackdrop");
+    return $("#backdrop");
+  }
+
   function showSheet(sheet, backdrop, focusTarget) {
+    const toast = $("#toast");
+    if (toast) toast.classList.remove("is-visible");
     if (openSheet) closeSheet(true);
     openSheet = sheet;
     lastFocused = document.activeElement;
@@ -684,7 +812,7 @@
   function closeSheet(instant = false) {
     if (!openSheet) return;
     const sheet = openSheet;
-    const backdrop = sheet === $("#routeSheet") ? $("#backdrop") : $("#capsBackdrop");
+    const backdrop = backdropForSheet(sheet);
     sheet.classList.remove("is-open");
     backdrop.classList.remove("is-open");
     document.body.classList.remove("sheet-open");
@@ -704,6 +832,11 @@
   function openCaps() {
     renderCaps();
     showSheet($("#capsSheet"), $("#capsBackdrop"), $("#capsClose"));
+  }
+
+  function openNatures() {
+    renderNatures();
+    showSheet($("#naturesSheet"), $("#naturesBackdrop"), $("#naturesClose"));
   }
 
   function showToast(message) {
@@ -760,10 +893,13 @@
 
     $("#sheetClose").addEventListener("click", () => closeSheet());
     $("#capsClose").addEventListener("click", () => closeSheet());
+    $("#naturesClose").addEventListener("click", () => closeSheet());
     $("#backdrop").addEventListener("click", () => closeSheet());
     $("#capsBackdrop").addEventListener("click", () => closeSheet());
+    $("#naturesBackdrop").addEventListener("click", () => closeSheet());
     $("#capsBtn").addEventListener("click", openCaps);
     $("#capsShortcut").addEventListener("click", openCaps);
+    $("#naturesBtn").addEventListener("click", openNatures);
     $("#resetBtn").addEventListener("click", armReset);
 
     $("#dupesToggle").addEventListener("change", (event) => {
@@ -773,7 +909,7 @@
         renderSelectedSummary(currentRoute);
         renderEncounterGroups(currentRoute);
       }
-      showToast(state.dupesClause ? "Dupes clause on." : "Dupes clause off.");
+      showToast(state.dupesClause ? "Dupes + evolutions on." : "Dupes + evolutions off.");
     });
 
     $("#encSearch").addEventListener("input", (event) => {
