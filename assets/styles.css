@@ -1796,6 +1796,47 @@ a:focus-visible {
   padding: 8px;
 }
 
+.learnset-stages {
+  display: flex;
+  flex-direction: column;
+}
+
+.learnset-stage + .learnset-stage {
+  border-top: 1px solid var(--line);
+}
+
+.learnset-stage-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 10px 2px;
+}
+
+.learnset-stage-head .sprite {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+
+.learnset-stage-name {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.learnset-stage-tag {
+  margin-left: auto;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-dim);
+  color: var(--accent-strong);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
 .move-row {
   display: grid;
   grid-template-columns: 38px minmax(0, 1fr);

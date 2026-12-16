@@ -46,13 +46,30 @@ RSE_BASE = "https://raw.githubusercontent.com/Altissimo1/altissimo1.github.io/ma
 
 STARTERS = {"treecko", "torchic", "mudkip"}
 
+# National dex #386 is the last Pokémon in Gen III / Emerald. Later evolutions
+# such as Ambipom, Magnezone and Gallade do not exist in Emerald.
+GEN3_MAX_ID = 386
+
 # PokéAPI uses modern typings; these species gained/changed types after Gen III.
 GEN3_TYPES = {
+    "azumarill": ["water"],
+    "azurill": ["normal"],
+    "clefable": ["normal"],
+    "clefairy": ["normal"],
+    "cleffa": ["normal"],
+    "gardevoir": ["psychic"],
+    "granbull": ["normal"],
+    "igglybuff": ["normal"],
     "jigglypuff": ["normal"],
+    "kirlia": ["psychic"],
     "marill": ["water"],
     "mawile": ["steel"],
+    "mr-mime": ["psychic"],
     "ralts": ["psychic"],
     "snubbull": ["normal"],
+    "togepi": ["normal"],
+    "togetic": ["normal"],
+    "wigglytuff": ["normal"],
 }
 
 
@@ -493,45 +510,45 @@ def parallel_map(func, items, workers: int = 6):
         return list(pool.map(func, items))
 
 
-def walk_evolution_chain(node: dict, names: list[str]) -> None:
-    names.append(node["species"]["name"])
+def walk_evolution_chain(node: dict, names: list[str], members: dict[str, int]) -> None:
+    slug = node["species"]["name"]
+    names.append(slug)
+    members[slug] = species_id(node["species"]["url"])
     for child in node.get("evolves_to", []):
-        walk_evolution_chain(child, names)
+        walk_evolution_chain(child, names, members)
+
+
+def collect_learnset(data: dict) -> list[tuple[int, str]]:
+    level_moves = set()
+    for entry in data.get("moves", []):
+        for detail in entry.get("version_group_details", []):
+            if (detail["version_group"]["name"] == "emerald"
+                    and detail["move_learn_method"]["name"] == "level-up"):
+                level_moves.add((int(detail["level_learned_at"]), entry["move"]["name"]))
+    return sorted(level_moves, key=lambda item: (item[0], item[1]))
 
 
 def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
-    for pid, info in pokemon.items():
+    def load_species_data(pid: int, slug: str, name: str | None = None) -> dict:
         data = pokeapi(f"pokemon/{pid}")
-        info["types"] = GEN3_TYPES.get(info["slug"], [t["type"]["name"] for t in data.get("types", [])])
         sprite_path = SPRITE_DIR / f"{pid}.png"
         if not sprite_path.exists():
             raw = fetch(data["sprites"]["front_default"], f"sprites/{pid}.png", binary=True)
             sprite_path.write_bytes(raw)
-        info["speciesId"] = species_id(data["species"]["url"])
-        level_moves = set()
-        for entry in data.get("moves", []):
-            for detail in entry.get("version_group_details", []):
-                if (detail["version_group"]["name"] == "emerald"
-                        and detail["move_learn_method"]["name"] == "level-up"):
-                    level_moves.add((int(detail["level_learned_at"]), entry["move"]["name"]))
-        info["learnset"] = sorted(level_moves, key=lambda item: (item[0], item[1]))
-
-    move_names = sorted({move for info in pokemon.values() for _, move in info["learnset"]})
-
-    def load_move(name: str) -> dict:
-        data = pokeapi(f"move/{name}")
         return {
-            "name": pretty_move(name),
-            "type": GEN3_MOVE_TYPES.get(name, data["type"]["name"]),
-            "power": data.get("power"),
-            "accuracy": data.get("accuracy"),
-            "pp": data.get("pp"),
-            "damageClass": (data.get("damage_class") or {}).get("name"),
+            "id": pid,
+            "slug": slug,
+            "name": name or pretty_species(slug),
+            "types": GEN3_TYPES.get(slug, [t["type"]["name"] for t in data.get("types", [])]),
+            "speciesId": species_id(data["species"]["url"]),
+            "learnset": collect_learnset(data),
         }
 
-    moves_payload = dict(zip(move_names, parallel_map(load_move, move_names)))
+    all_info: dict[str, dict] = {}
+    for pid, info in pokemon.items():
+        all_info[info["slug"]] = load_species_data(pid, info["slug"], info["name"])
 
-    species_ids = sorted({info["speciesId"] for info in pokemon.values() if info.get("speciesId")})
+    species_ids = sorted({info["speciesId"] for info in all_info.values() if info.get("speciesId")})
 
     def load_species(sid: int):
         return sid, pokeapi(f"pokemon-species/{sid}")
@@ -546,22 +563,68 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
     def load_chain(cid: int):
         data = pokeapi(f"evolution-chain/{cid}")
         names: list[str] = []
-        walk_evolution_chain(data["chain"], names)
-        return cid, names
+        members: dict[str, int] = {}
+        walk_evolution_chain(data["chain"], names, members)
+        return cid, names, members
 
-    chains = dict(parallel_map(load_chain, chain_ids))
+    chain_data = dict((cid, (names, members)) for cid, names, members in parallel_map(load_chain, chain_ids))
 
-    species_payload = {}
-    for info in pokemon.values():
+    # Evolutions and pre-evolutions are not wild encounters, but their Emerald
+    # learnsets are needed in the UI. Gen III ends at national dex #386; later
+    # evolutions (Ambipom, Magnezone, Gallade…) do not exist in Emerald.
+    extra_ids: dict[int, str] = {}
+    for info in list(all_info.values()):
         species_data = species_by_id.get(info["speciesId"], {})
         chain_url = (species_data.get("evolution_chain") or {}).get("url")
         chain_id = species_id(chain_url) if chain_url else None
+        if not chain_id or chain_id not in chain_data:
+            continue
+        for slug, pid in chain_data[chain_id][1].items():
+            if pid <= GEN3_MAX_ID and slug not in all_info and pid not in extra_ids:
+                extra_ids[pid] = slug
+
+    if extra_ids:
+        print(f"Fetching {len(extra_ids)} evolution-line species…", file=sys.stderr)
+        extra_species_ids = sorted(set(extra_ids))
+        new_species = dict(parallel_map(
+            lambda pid: (pid, pokeapi(f"pokemon-species/{pid}")),
+            [pid for pid in extra_species_ids if pid not in species_by_id],
+        ))
+        species_by_id.update(new_species)
+        extra_info = parallel_map(
+            lambda item: load_species_data(item[0], item[1], pretty_species(item[1])),
+            sorted(extra_ids.items()),
+        )
+        for info in extra_info:
+            all_info[info["slug"]] = info
+
+    move_names = sorted({move for info in all_info.values() for _, move in info["learnset"]})
+
+    def load_move(name: str) -> dict:
+        data = pokeapi(f"move/{name}")
+        return {
+            "name": pretty_move(name),
+            "type": GEN3_MOVE_TYPES.get(name, data["type"]["name"]),
+            "power": data.get("power"),
+            "accuracy": data.get("accuracy"),
+            "pp": data.get("pp"),
+            "damageClass": (data.get("damage_class") or {}).get("name"),
+        }
+
+    moves_payload = dict(zip(move_names, parallel_map(load_move, move_names)))
+
+    species_payload = {}
+    for info in all_info.values():
+        species_data = species_by_id.get(info["speciesId"], {})
+        chain_url = (species_data.get("evolution_chain") or {}).get("url")
+        chain_id = species_id(chain_url) if chain_url else None
+        chain_names = chain_data[chain_id][0] if chain_id in chain_data else [info["slug"]]
         species_payload[info["slug"]] = {
             "id": info["id"],
             "name": info["name"],
             "types": info["types"],
             "familyId": chain_id or info["speciesId"],
-            "family": chains.get(chain_id, [info["slug"]]),
+            "family": [name for name in chain_names if name in all_info],
             "learnset": [{"level": level, "move": move} for level, move in info["learnset"]],
         }
     return moves_payload, dict(sorted(species_payload.items()))
