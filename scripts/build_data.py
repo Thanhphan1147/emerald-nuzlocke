@@ -510,12 +510,69 @@ def parallel_map(func, items, workers: int = 6):
         return list(pool.map(func, items))
 
 
-def walk_evolution_chain(node: dict, names: list[str], members: dict[str, int]) -> None:
+GEN3_VERSION_GROUPS = {"ruby-sapphire", "emerald"}
+
+
+def pick_gen3_evolution_detail(details: list[dict]) -> dict:
+    """Emerald uses Gen III evolution mechanics; prefer a Gen III entry."""
+    if not details:
+        return {}
+    for detail in details:
+        if (detail.get("version_group") or {}).get("name") in GEN3_VERSION_GROUPS:
+            return detail
+    for detail in details:
+        if detail.get("is_default"):
+            return detail
+    return details[0]
+
+
+def walk_evolution_chain(
+    node: dict,
+    names: list[str],
+    members: dict[str, int],
+    edges: dict[str, dict],
+    parent: str | None = None,
+) -> None:
     slug = node["species"]["name"]
     names.append(slug)
     members[slug] = species_id(node["species"]["url"])
+    if parent:
+        edges[slug] = {
+            "from": parent,
+            "detail": pick_gen3_evolution_detail(node.get("evolution_details") or []),
+        }
     for child in node.get("evolves_to", []):
-        walk_evolution_chain(child, names, members)
+        walk_evolution_chain(child, names, members, edges, slug)
+
+
+def object_name(value) -> str | None:
+    if isinstance(value, dict):
+        return value.get("name")
+    return value
+
+
+def build_evolution_payload(edge: dict) -> dict:
+    detail = edge["detail"]
+    trigger = object_name(detail.get("trigger"))
+    payload = {"from": edge["from"], "trigger": trigger}
+    fields = {
+        "minLevel": detail.get("min_level"),
+        "minHappiness": detail.get("min_happiness"),
+        "minBeauty": detail.get("min_beauty"),
+        "minAffection": detail.get("min_affection"),
+        "item": object_name(detail.get("item")),
+        "heldItem": object_name(detail.get("held_item")),
+        "timeOfDay": object_name(detail.get("time_of_day")),
+        "knownMove": object_name(detail.get("known_move")),
+        "knownMoveType": object_name(detail.get("known_move_type")),
+        "location": object_name(detail.get("location")),
+        "tradeSpecies": object_name(detail.get("trade_species")),
+        "gender": detail.get("gender"),
+        "needsOverworldRain": detail.get("needs_overworld_rain"),
+        "turnUpsideDown": detail.get("turn_upside_down"),
+    }
+    payload.update({key: value for key, value in fields.items() if value not in (None, False, "", [])})
+    return payload
 
 
 def collect_learnset(data: dict) -> list[tuple[int, str]]:
@@ -564,10 +621,14 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
         data = pokeapi(f"evolution-chain/{cid}")
         names: list[str] = []
         members: dict[str, int] = {}
-        walk_evolution_chain(data["chain"], names, members)
-        return cid, names, members
+        edges: dict[str, dict] = {}
+        walk_evolution_chain(data["chain"], names, members, edges)
+        return cid, names, members, edges
 
-    chain_data = dict((cid, (names, members)) for cid, names, members in parallel_map(load_chain, chain_ids))
+    chain_data = dict(
+        (cid, (names, members, edges))
+        for cid, names, members, edges in parallel_map(load_chain, chain_ids)
+    )
 
     # Evolutions and pre-evolutions are not wild encounters, but their Emerald
     # learnsets are needed in the UI. Gen III ends at national dex #386; later
@@ -619,7 +680,9 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
         chain_url = (species_data.get("evolution_chain") or {}).get("url")
         chain_id = species_id(chain_url) if chain_url else None
         chain_names = chain_data[chain_id][0] if chain_id in chain_data else [info["slug"]]
-        species_payload[info["slug"]] = {
+        chain_edges = chain_data[chain_id][2] if chain_id in chain_data else {}
+        edge = chain_edges.get(info["slug"])
+        entry = {
             "id": info["id"],
             "name": info["name"],
             "types": info["types"],
@@ -627,6 +690,9 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
             "family": [name for name in chain_names if name in all_info],
             "learnset": [{"level": level, "move": move} for level, move in info["learnset"]],
         }
+        if edge and edge["from"] in all_info:
+            entry["evolution"] = build_evolution_payload(edge)
+        species_payload[info["slug"]] = entry
     return moves_payload, dict(sorted(species_payload.items()))
 
 

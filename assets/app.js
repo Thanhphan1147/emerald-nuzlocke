@@ -129,6 +129,55 @@
       .join(" ");
   }
 
+  const EVOLUTION_ITEM_NAMES = {
+    "kings-rock": "King's Rock",
+    "deep-sea-tooth": "Deep Sea Tooth",
+    "deep-sea-scale": "Deep Sea Scale",
+  };
+
+  function prettyItemName(slug) {
+    if (!slug) return "";
+    return EVOLUTION_ITEM_NAMES[slug] || prettyMoveName(slug);
+  }
+
+  function speciesName(slug) {
+    const species = state.data && state.data.species ? state.data.species[slug] : null;
+    return species ? species.name : prettyMoveName(slug);
+  }
+
+  function evolutionConditionText(evo) {
+    if (!evo) return "";
+    const from = speciesName(evo.from);
+    if (evo.trigger === "use-item") {
+      return `Evolves from ${from} with ${prettyItemName(evo.item)}`;
+    }
+    if (evo.trigger === "trade") {
+      let cond = "by trade";
+      if (evo.heldItem) cond += ` holding ${prettyItemName(evo.heldItem)}`;
+      if (evo.tradeSpecies) cond += ` for ${speciesName(evo.tradeSpecies)}`;
+      return `Evolves from ${from} ${cond}`;
+    }
+    if (evo.trigger === "shed") {
+      return `Evolves from ${from} with an empty party slot and a spare Poké Ball`;
+    }
+    if (evo.trigger === "level-up") {
+      const parts = [];
+      if (evo.minLevel) parts.push(`at Lv ${evo.minLevel}`);
+      if (evo.minHappiness) parts.push(`with Friendship ${evo.minHappiness}+`);
+      if (evo.minBeauty) parts.push(`with Beauty ${evo.minBeauty}+`);
+      if (evo.minAffection) parts.push(`with Affection ${evo.minAffection}+`);
+      if (evo.timeOfDay === "day") parts.push("during the day");
+      else if (evo.timeOfDay === "night") parts.push("at night");
+      if (evo.heldItem) parts.push(`holding ${prettyItemName(evo.heldItem)}`);
+      if (evo.knownMove) parts.push(`knowing ${prettyMoveName(evo.knownMove)}`);
+      if (evo.knownMoveType) parts.push(`with a ${titleCase(evo.knownMoveType)}-type move`);
+      if (evo.location) parts.push(`at ${prettyMoveName(evo.location)}`);
+      if (evo.needsOverworldRain) parts.push("in rain");
+      return `Evolves from ${from}${parts.length ? " " + parts.join(" ") : ""}`;
+    }
+    return `Evolves from ${from}${evo.trigger ? ` (${evo.trigger})` : ""}`;
+  }
+
   function renderMoveRows(learnset) {
     const moveData = (state.data && state.data.moves) || {};
     return learnset.map((entry) => {
@@ -174,6 +223,7 @@
     const totalMoves = stages.reduce((sum, member) => sum + member.learnset.length, 0);
     const stageMarkup = stages.map((member) => {
       const isCurrent = member === species;
+      const evoText = evolutionConditionText(member.evolution);
       return `<section class="learnset-stage${isCurrent ? " is-current" : ""}">
         <header class="learnset-stage-head">
           <img class="sprite" src="assets/sprites/${member.id}.png" alt="" width="30" height="30" loading="lazy">
@@ -181,6 +231,7 @@
           <span class="type-pills">${typePills(member.types)}</span>
           ${isCurrent ? '<span class="learnset-stage-tag">Caught here</span>' : ""}
         </header>
+        ${evoText ? `<p class="learnset-stage-evo">${escapeHtml(evoText)}</p>` : ""}
         <div class="learnset-list">${renderMoveRows(member.learnset)}</div>
       </section>`;
     }).join("");

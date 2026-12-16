@@ -17822,7 +17822,12 @@
           "level": 63,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "lairon",
+        "trigger": "level-up",
+        "minLevel": 42
+      }
     },
     "aipom": {
       "id": 190,
@@ -17938,7 +17943,11 @@
           "level": 43,
           "move": "trick"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "kadabra",
+        "trigger": "trade"
+      }
     },
     "altaria": {
       "id": 334,
@@ -18013,7 +18022,12 @@
           "level": 59,
           "move": "sky-attack"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "swablu",
+        "trigger": "level-up",
+        "minLevel": 35
+      }
     },
     "ampharos": {
       "id": 181,
@@ -18068,7 +18082,12 @@
           "level": 57,
           "move": "thunder"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "flaaffy",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "anorith": {
       "id": 347,
@@ -18186,7 +18205,12 @@
           "level": 63,
           "move": "psychic"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "spinarak",
+        "trigger": "level-up",
+        "minLevel": 22
+      }
     },
     "armaldo": {
       "id": 348,
@@ -18253,7 +18277,12 @@
           "level": 64,
           "move": "rock-blast"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "anorith",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
     },
     "aron": {
       "id": 304,
@@ -18380,7 +18409,12 @@
           "level": 57,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "marill",
+        "trigger": "level-up",
+        "minLevel": 18
+      }
     },
     "azurill": {
       "id": 298,
@@ -18603,7 +18637,12 @@
           "level": 64,
           "move": "grudge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "shuppet",
+        "trigger": "level-up",
+        "minLevel": 37
+      }
     },
     "barboach": {
       "id": 339,
@@ -18720,7 +18759,12 @@
           "level": 38,
           "move": "giga-drain"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "silcoon",
+        "trigger": "level-up",
+        "minLevel": 10
+      }
     },
     "beldum": {
       "id": 374,
@@ -18780,7 +18824,12 @@
           "level": 55,
           "move": "solar-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "gloom",
+        "trigger": "use-item",
+        "item": "sun-stone"
+      }
     },
     "blaziken": {
       "id": 257,
@@ -18860,7 +18909,12 @@
           "level": 59,
           "move": "sky-uppercut"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "combusken",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
     },
     "breloom": {
       "id": 286,
@@ -18931,7 +18985,12 @@
           "level": 54,
           "move": "dynamic-punch"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "shroomish",
+        "trigger": "level-up",
+        "minLevel": 23
+      }
     },
     "cacnea": {
       "id": 331,
@@ -19072,7 +19131,12 @@
           "level": 53,
           "move": "sandstorm"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "cacnea",
+        "trigger": "level-up",
+        "minLevel": 32
+      }
     },
     "camerupt": {
       "id": 323,
@@ -19139,7 +19203,12 @@
           "level": 55,
           "move": "fissure"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "numel",
+        "trigger": "level-up",
+        "minLevel": 33
+      }
     },
     "carvanha": {
       "id": 318,
@@ -19219,7 +19288,12 @@
           "level": 7,
           "move": "harden"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wurmple",
+        "trigger": "level-up",
+        "minLevel": 7
+      }
     },
     "castform": {
       "id": 351,
@@ -19486,7 +19560,12 @@
           "level": 55,
           "move": "explosion"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "baltoy",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
     },
     "combusken": {
       "id": 256,
@@ -19558,7 +19637,12 @@
           "level": 50,
           "move": "sky-uppercut"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "torchic",
+        "trigger": "level-up",
+        "minLevel": 16
+      }
     },
     "corphish": {
       "id": 341,
@@ -19737,7 +19821,12 @@
           "level": 60,
           "move": "swallow"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "lileep",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
     },
     "crawdaunt": {
       "id": 342,
@@ -19808,7 +19897,12 @@
           "level": 52,
           "move": "guillotine"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "corphish",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "crobat": {
       "id": 169,
@@ -19876,7 +19970,12 @@
           "level": 56,
           "move": "haze"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "golbat",
+        "trigger": "level-up",
+        "minHappiness": 160
+      }
     },
     "delcatty": {
       "id": 301,
@@ -19906,7 +20005,12 @@
           "level": 1,
           "move": "sing"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "skitty",
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
     },
     "ditto": {
       "id": 132,
@@ -19982,7 +20086,12 @@
           "level": 60,
           "move": "agility"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "doduo",
+        "trigger": "level-up",
+        "minLevel": 31
+      }
     },
     "doduo": {
       "id": 84,
@@ -20083,7 +20192,12 @@
           "level": 49,
           "move": "earthquake"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "phanpy",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "dusclops": {
       "id": 356,
@@ -20153,7 +20267,12 @@
           "level": 58,
           "move": "future-sight"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "duskull",
+        "trigger": "level-up",
+        "minLevel": 37
+      }
     },
     "duskull": {
       "id": 355,
@@ -20269,7 +20388,12 @@
           "level": 38,
           "move": "toxic"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "cascoon",
+        "trigger": "level-up",
+        "minLevel": 10
+      }
     },
     "electrike": {
       "id": 309,
@@ -20393,7 +20517,12 @@
           "level": 59,
           "move": "mirror-coat"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "voltorb",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "exploud": {
       "id": 295,
@@ -20468,7 +20597,12 @@
           "level": 63,
           "move": "hyper-voice"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "loudred",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
     },
     "feebas": {
       "id": 349,
@@ -20541,7 +20675,12 @@
           "level": 45,
           "move": "thunder"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "mareep",
+        "trigger": "level-up",
+        "minLevel": 15
+      }
     },
     "flygon": {
       "id": 330,
@@ -20605,7 +20744,12 @@
           "level": 65,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "vibrava",
+        "trigger": "level-up",
+        "minLevel": 45
+      }
     },
     "forretress": {
       "id": 205,
@@ -20660,7 +20804,12 @@
           "level": 59,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "pineco",
+        "trigger": "level-up",
+        "minLevel": 31
+      }
     },
     "gardevoir": {
       "id": 282,
@@ -20727,7 +20876,12 @@
           "level": 60,
           "move": "dream-eater"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "kirlia",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "geodude": {
       "id": 74,
@@ -20911,7 +21065,12 @@
           "level": 61,
           "move": "sheer-cold"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "snorunt",
+        "trigger": "level-up",
+        "minLevel": 42
+      }
     },
     "gligar": {
       "id": 207,
@@ -21014,7 +21173,12 @@
           "level": 44,
           "move": "petal-dance"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "oddish",
+        "trigger": "level-up",
+        "minLevel": 21
+      }
     },
     "golbat": {
       "id": 42,
@@ -21082,7 +21246,12 @@
           "level": 56,
           "move": "haze"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "zubat",
+        "trigger": "level-up",
+        "minLevel": 22
+      }
     },
     "goldeen": {
       "id": 118,
@@ -21194,7 +21363,12 @@
           "level": 58,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "psyduck",
+        "trigger": "level-up",
+        "minLevel": 33
+      }
     },
     "golem": {
       "id": 76,
@@ -21262,7 +21436,11 @@
           "level": 62,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "graveler",
+        "trigger": "trade"
+      }
     },
     "gorebyss": {
       "id": 368,
@@ -21309,7 +21487,12 @@
           "level": 50,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "clamperl",
+        "trigger": "trade",
+        "heldItem": "deep-sea-scale"
+      }
     },
     "granbull": {
       "id": 210,
@@ -21363,7 +21546,12 @@
           "level": 61,
           "move": "crunch"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "snubbull",
+        "trigger": "level-up",
+        "minLevel": 23
+      }
     },
     "graveler": {
       "id": 75,
@@ -21431,7 +21619,12 @@
           "level": 62,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "geodude",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "grimer": {
       "id": 88,
@@ -21556,7 +21749,12 @@
           "level": 53,
           "move": "false-swipe"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "treecko",
+        "trigger": "level-up",
+        "minLevel": 16
+      }
     },
     "grumpig": {
       "id": 326,
@@ -21626,7 +21824,12 @@
           "level": 55,
           "move": "bounce"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "spoink",
+        "trigger": "level-up",
+        "minLevel": 32
+      }
     },
     "gulpin": {
       "id": 316,
@@ -21735,7 +21938,12 @@
           "level": 55,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "magikarp",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "hariyama": {
       "id": 297,
@@ -21809,7 +22017,12 @@
           "level": 55,
           "move": "reversal"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "makuhita",
+        "trigger": "level-up",
+        "minLevel": 24
+      }
     },
     "heracross": {
       "id": 214,
@@ -22020,7 +22233,12 @@
           "level": 59,
           "move": "crunch"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "houndour",
+        "trigger": "level-up",
+        "minLevel": 24
+      }
     },
     "houndour": {
       "id": 228,
@@ -22122,7 +22340,12 @@
           "level": 50,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "clamperl",
+        "trigger": "trade",
+        "heldItem": "deep-sea-tooth"
+      }
     },
     "igglybuff": {
       "id": 174,
@@ -22269,7 +22492,12 @@
           "level": 49,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "igglybuff",
+        "trigger": "level-up",
+        "minHappiness": 160
+      }
     },
     "kadabra": {
       "id": 64,
@@ -22332,7 +22560,12 @@
           "level": 43,
           "move": "trick"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "abra",
+        "trigger": "level-up",
+        "minLevel": 16
+      }
     },
     "kecleon": {
       "id": 352,
@@ -22457,7 +22690,12 @@
           "level": 62,
           "move": "dragon-dance"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "seadra",
+        "trigger": "trade",
+        "heldItem": "dragon-scale"
+      }
     },
     "kirlia": {
       "id": 281,
@@ -22524,7 +22762,12 @@
           "level": 54,
           "move": "dream-eater"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "ralts",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "koffing": {
       "id": 109,
@@ -22654,7 +22897,12 @@
           "level": 53,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "aron",
+        "trigger": "level-up",
+        "minLevel": 32
+      }
     },
     "lanturn": {
       "id": 171,
@@ -22713,7 +22961,12 @@
           "level": 61,
           "move": "charge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "chinchou",
+        "trigger": "level-up",
+        "minLevel": 27
+      }
     },
     "ledian": {
       "id": 166,
@@ -22772,7 +23025,12 @@
           "level": 60,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "ledyba",
+        "trigger": "level-up",
+        "minLevel": 18
+      }
     },
     "ledyba": {
       "id": 165,
@@ -22952,7 +23210,12 @@
           "level": 53,
           "move": "belly-drum"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "zigzagoon",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "lombre": {
       "id": 271,
@@ -23008,7 +23271,12 @@
           "level": 49,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "lotad",
+        "trigger": "level-up",
+        "minLevel": 14
+      }
     },
     "lotad": {
       "id": 270,
@@ -23123,7 +23391,12 @@
           "level": 57,
           "move": "hyper-voice"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "whismur",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "ludicolo": {
       "id": 272,
@@ -23155,7 +23428,12 @@
           "level": 1,
           "move": "nature-power"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "lombre",
+        "trigger": "use-item",
+        "item": "water-stone"
+      }
     },
     "luvdisc": {
       "id": 370,
@@ -23271,7 +23549,11 @@
           "level": 59,
           "move": "dynamic-punch"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "machoke",
+        "trigger": "trade"
+      }
     },
     "machoke": {
       "id": 67,
@@ -23338,7 +23620,12 @@
           "level": 59,
           "move": "dynamic-punch"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "machop",
+        "trigger": "level-up",
+        "minLevel": 28
+      }
     },
     "machop": {
       "id": 66,
@@ -23460,7 +23747,12 @@
           "level": 60,
           "move": "body-slam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "slugma",
+        "trigger": "level-up",
+        "minLevel": 38
+      }
     },
     "magikarp": {
       "id": 129,
@@ -23612,7 +23904,12 @@
           "level": 62,
           "move": "zap-cannon"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "magnemite",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "makuhita": {
       "id": 296,
@@ -23748,7 +24045,12 @@
           "level": 53,
           "move": "charge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "electrike",
+        "trigger": "level-up",
+        "minLevel": 26
+      }
     },
     "mareep": {
       "id": 179,
@@ -23842,7 +24144,12 @@
           "level": 45,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "azurill",
+        "trigger": "level-up",
+        "minHappiness": 160
+      }
     },
     "marshtomp": {
       "id": 259,
@@ -23918,7 +24225,12 @@
           "level": 53,
           "move": "endeavor"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "mudkip",
+        "trigger": "level-up",
+        "minLevel": 16
+      }
     },
     "mawile": {
       "id": 303,
@@ -24047,7 +24359,12 @@
           "level": 77,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "metang",
+        "trigger": "level-up",
+        "minLevel": 45
+      }
     },
     "metang": {
       "id": 375,
@@ -24103,7 +24420,12 @@
           "level": 62,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "beldum",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "mightyena": {
       "id": 262,
@@ -24177,7 +24499,12 @@
           "level": 52,
           "move": "thief"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "poochyena",
+        "trigger": "level-up",
+        "minLevel": 18
+      }
     },
     "milotic": {
       "id": 350,
@@ -24235,7 +24562,12 @@
           "level": 50,
           "move": "safeguard"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "feebas",
+        "trigger": "level-up",
+        "minBeauty": 170
+      }
     },
     "miltank": {
       "id": 241,
@@ -24462,7 +24794,12 @@
           "level": 61,
           "move": "memento"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "grimer",
+        "trigger": "level-up",
+        "minLevel": 38
+      }
     },
     "natu": {
       "id": 177,
@@ -24599,7 +24936,12 @@
           "level": 45,
           "move": "fire-spin"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "vulpix",
+        "trigger": "use-item",
+        "item": "fire-stone"
+      }
     },
     "ninjask": {
       "id": 291,
@@ -24675,7 +25017,12 @@
           "level": 45,
           "move": "baton-pass"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "nincada",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "noctowl": {
       "id": 164,
@@ -24734,7 +25081,12 @@
           "level": 57,
           "move": "dream-eater"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "hoothoot",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "nosepass": {
       "id": 299,
@@ -24898,7 +25250,12 @@
           "level": 49,
           "move": "extrasensory"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "seedot",
+        "trigger": "level-up",
+        "minLevel": 14
+      }
     },
     "octillery": {
       "id": 224,
@@ -24948,7 +25305,12 @@
           "level": 70,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "remoraid",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "oddish": {
       "id": 43,
@@ -25064,7 +25426,12 @@
           "level": 61,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wingull",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "phanpy": {
       "id": 231,
@@ -25208,7 +25575,12 @@
           "level": 50,
           "move": "light-screen"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "pichu",
+        "trigger": "level-up",
+        "minHappiness": 220
+      }
     },
     "pineco": {
       "id": 204,
@@ -25535,7 +25907,12 @@
           "level": 61,
           "move": "mist"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wooper",
+        "trigger": "level-up",
+        "minLevel": 20
+      }
     },
     "raichu": {
       "id": 26,
@@ -25566,7 +25943,12 @@
           "level": 1,
           "move": "thunderbolt"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "pikachu",
+        "trigger": "use-item",
+        "item": "thunder-stone"
+      }
     },
     "ralts": {
       "id": 280,
@@ -25846,7 +26228,12 @@
           "level": 66,
           "move": "megahorn"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "rhyhorn",
+        "trigger": "level-up",
+        "minLevel": 42
+      }
     },
     "rhyhorn": {
       "id": 111,
@@ -26047,7 +26434,12 @@
           "level": 93,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "shelgon",
+        "trigger": "level-up",
+        "minLevel": 50
+      }
     },
     "sandshrew": {
       "id": 27,
@@ -26155,7 +26547,12 @@
           "level": 62,
           "move": "sandstorm"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "sandshrew",
+        "trigger": "level-up",
+        "minLevel": 22
+      }
     },
     "sceptile": {
       "id": 254,
@@ -26226,7 +26623,12 @@
           "level": 59,
           "move": "false-swipe"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "grovyle",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
     },
     "seadra": {
       "id": 117,
@@ -26285,7 +26687,12 @@
           "level": 62,
           "move": "dragon-dance"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "horsea",
+        "trigger": "level-up",
+        "minLevel": 32
+      }
     },
     "seaking": {
       "id": 119,
@@ -26343,7 +26750,12 @@
           "level": 61,
           "move": "agility"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "goldeen",
+        "trigger": "level-up",
+        "minLevel": 33
+      }
     },
     "sealeo": {
       "id": 364,
@@ -26411,7 +26823,12 @@
           "level": 55,
           "move": "sheer-cold"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "spheal",
+        "trigger": "level-up",
+        "minLevel": 32
+      }
     },
     "seedot": {
       "id": 273,
@@ -26578,7 +26995,12 @@
           "level": 53,
           "move": "agility"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "carvanha",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "shedinja": {
       "id": 292,
@@ -26634,7 +27056,11 @@
           "level": 45,
           "move": "grudge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "nincada",
+        "trigger": "shed"
+      }
     },
     "shelgon": {
       "id": 372,
@@ -26709,7 +27135,12 @@
           "level": 78,
           "move": "double-edge"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "bagon",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "shiftry": {
       "id": 275,
@@ -26741,7 +27172,12 @@
           "level": 1,
           "move": "pound"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "nuzleaf",
+        "trigger": "use-item",
+        "item": "leaf-stone"
+      }
     },
     "shroomish": {
       "id": 285,
@@ -26916,7 +27352,12 @@
           "level": 7,
           "move": "harden"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wurmple",
+        "trigger": "level-up",
+        "minLevel": 7
+      }
     },
     "skarmory": {
       "id": 227,
@@ -27095,7 +27536,12 @@
           "level": 43,
           "move": "flail"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "vigoroth",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
     },
     "slakoth": {
       "id": 287,
@@ -27733,7 +28179,12 @@
           "level": 33,
           "move": "confuse-ray"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "staryu",
+        "trigger": "use-item",
+        "item": "water-stone"
+      }
     },
     "staryu": {
       "id": 120,
@@ -27845,7 +28296,12 @@
           "level": 42,
           "move": "solar-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "sunkern",
+        "trigger": "use-item",
+        "item": "sun-stone"
+      }
     },
     "sunkern": {
       "id": 191,
@@ -28024,7 +28480,12 @@
           "level": 48,
           "move": "sludge-bomb"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "gulpin",
+        "trigger": "level-up",
+        "minLevel": 26
+      }
     },
     "swampert": {
       "id": 260,
@@ -28100,7 +28561,12 @@
           "level": 61,
           "move": "endeavor"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "marshtomp",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
     },
     "swellow": {
       "id": 277,
@@ -28159,7 +28625,12 @@
           "level": 49,
           "move": "agility"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "taillow",
+        "trigger": "level-up",
+        "minLevel": 22
+      }
     },
     "taillow": {
       "id": 276,
@@ -28374,7 +28845,12 @@
           "level": 55,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "tentacool",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "torchic": {
       "id": 255,
@@ -28720,7 +29196,12 @@
           "level": 49,
           "move": "thrash"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "teddiursa",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "vibrava": {
       "id": 329,
@@ -28784,7 +29265,12 @@
           "level": 57,
           "move": "hyper-beam"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "trapinch",
+        "trigger": "level-up",
+        "minLevel": 35
+      }
     },
     "vigoroth": {
       "id": 288,
@@ -28847,7 +29333,12 @@
           "level": 49,
           "move": "reversal"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "slakoth",
+        "trigger": "level-up",
+        "minLevel": 18
+      }
     },
     "vileplume": {
       "id": 45,
@@ -28884,7 +29375,12 @@
           "level": 44,
           "move": "petal-dance"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "gloom",
+        "trigger": "use-item",
+        "item": "leaf-stone"
+      }
     },
     "volbeat": {
       "id": 313,
@@ -29189,7 +29685,12 @@
           "level": 59,
           "move": "hydro-pump"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wailmer",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
     },
     "walrein": {
       "id": 365,
@@ -29257,7 +29758,12 @@
           "level": 61,
           "move": "sheer-cold"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "sealeo",
+        "trigger": "level-up",
+        "minLevel": 44
+      }
     },
     "weezing": {
       "id": 110,
@@ -29319,7 +29825,12 @@
           "level": 58,
           "move": "memento"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "koffing",
+        "trigger": "level-up",
+        "minLevel": 35
+      }
     },
     "whiscash": {
       "id": 340,
@@ -29390,7 +29901,12 @@
           "level": 56,
           "move": "fissure"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "barboach",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "whismur": {
       "id": 293,
@@ -29480,7 +29996,12 @@
           "level": 1,
           "move": "sing"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "jigglypuff",
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
     },
     "wingull": {
       "id": 278,
@@ -29557,7 +30078,12 @@
           "level": 1,
           "move": "safeguard"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "wynaut",
+        "trigger": "level-up",
+        "minLevel": 15
+      }
     },
     "wooper": {
       "id": 194,
@@ -29730,7 +30256,12 @@
           "level": 65,
           "move": "psychic"
         }
-      ]
+      ],
+      "evolution": {
+        "from": "natu",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "zigzagoon": {
       "id": 263,
