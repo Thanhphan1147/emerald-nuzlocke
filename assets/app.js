@@ -129,11 +129,9 @@
       .join(" ");
   }
 
-  function renderLearnset(slug) {
-    const species = state.data && state.data.species ? state.data.species[slug] : null;
-    if (!species || !Array.isArray(species.learnset) || !species.learnset.length) return "";
+  function renderMoveRows(learnset) {
     const moveData = (state.data && state.data.moves) || {};
-    const rows = species.learnset.map((entry) => {
+    return learnset.map((entry) => {
       const move = moveData[entry.move] || {
         name: prettyMoveName(entry.move),
         type: "normal",
@@ -156,9 +154,40 @@
         </span>
       </div>`;
     }).join("");
-    return `<details class="learnset-panel">
+  }
+
+  function renderLearnset(slug) {
+    const speciesMap = (state.data && state.data.species) || {};
+    const species = speciesMap[slug];
+    if (!species || !Array.isArray(species.learnset) || !species.learnset.length) return "";
+    const stages = speciesFamily(slug)
+      .map((member) => speciesMap[member])
+      .filter((member) => member && Array.isArray(member.learnset) && member.learnset.length);
+
+    if (stages.length <= 1) {
+      return `<details class="learnset-panel">
       <summary><span>Level-up learnset</span><span class="learnset-count">${species.learnset.length} moves</span></summary>
-      <div class="learnset-list">${rows}</div>
+      <div class="learnset-list">${renderMoveRows(species.learnset)}</div>
+    </details>`;
+    }
+
+    const totalMoves = stages.reduce((sum, member) => sum + member.learnset.length, 0);
+    const stageMarkup = stages.map((member) => {
+      const isCurrent = member === species;
+      return `<section class="learnset-stage${isCurrent ? " is-current" : ""}">
+        <header class="learnset-stage-head">
+          <img class="sprite" src="assets/sprites/${member.id}.png" alt="" width="30" height="30" loading="lazy">
+          <span class="learnset-stage-name">${escapeHtml(member.name)}</span>
+          <span class="type-pills">${typePills(member.types)}</span>
+          ${isCurrent ? '<span class="learnset-stage-tag">Caught here</span>' : ""}
+        </header>
+        <div class="learnset-list">${renderMoveRows(member.learnset)}</div>
+      </section>`;
+    }).join("");
+
+    return `<details class="learnset-panel">
+      <summary><span>Level-up learnsets</span><span class="learnset-count">${stages.length} stages · ${totalMoves} moves</span></summary>
+      <div class="learnset-stages">${stageMarkup}</div>
     </details>`;
   }
 

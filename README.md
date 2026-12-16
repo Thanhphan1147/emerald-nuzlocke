@@ -10,7 +10,7 @@ A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
 - Tap a route to pick one of its Emerald encounters.
 - Dupes clause is on by default and includes evolution lines: if you caught a Poochyena, later Mightyena encounters are greyed out too. Toggle it off if you play without the clause.
 - Key items and hidden items for every location, with optional check-offs.
-- Level-up learnsets for every caught Pokémon, pulled from Emerald move data.
+- Level-up learnsets for every caught Pokémon, plus the learnsets of its Emerald evolutions and pre-evolutions (e.g. catch a Poochyena and see Mightyena’s moves too).
 - A full 25-nature chart for planning stat changes.
 - Hardcore level caps for every rival, villain, gym leader, Elite Four member, and the champion.
 - Everything is saved locally in your browser. No account, no backend.
