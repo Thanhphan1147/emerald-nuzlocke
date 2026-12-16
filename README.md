@@ -1,17 +1,18 @@
-# Emerald Nuzlocke
+# Emerald & Platinum Nuzlocke
 
-A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
+A minimal, mobile-first Pokémon Nuzlocke tracker for Emerald (Gen III) and Platinum (Gen IV).
 
 **Live:** https://thanhphan1147.github.io/emerald-nuzlocke/
 
 ## What it does
 
-- Story-ordered route list, split into chapters from Littleroot to the Elite Four.
+- Game switcher in the header for Emerald (Hoenn) and Platinum (Sinnoh), each with its own saved run.
+- Story-ordered route list, split into chapters from the starter to the Elite Four and post-game.
 - Tap a route to pick one of its Emerald encounters.
 - Dupes clause is on by default and includes evolution lines: if you caught a Poochyena, later Mightyena encounters are greyed out too. Toggle it off if you play without the clause.
 - Key items and hidden items for every location, with optional check-offs.
-- Level-up learnsets for every caught Pokémon, plus the learnsets of its Emerald evolutions and pre-evolutions (e.g. catch a Poochyena and see Mightyena’s moves too).
-- Evolution conditions on each stage: level-up levels, stones, friendship, beauty, trade, and held-item trades.
+- Level-up learnsets for every caught Pokémon, plus the learnsets of its evolutions and pre-evolutions (e.g. catch a Poochyena and see Mightyena’s moves too).
+- Evolution conditions on each stage: level-up levels, stones, friendship, beauty, trade, held-item trades, location and move requirements, and gender-only evolutions.
 - A full 25-nature chart for planning stat changes.
 - Hardcore level caps for every rival, villain, gym leader, Elite Four member, and the champion.
 - Everything is saved locally in your browser. No account, no backend.
@@ -19,14 +20,14 @@ A minimal, mobile-first Pokémon Emerald Nuzlocke tracker.
 
 ## Data sources
 
-- **Encounters:** [PokéAPI](https://pokeapi.co/) location-area data, filtered to Emerald.
-- **Learnsets, evolution lines, and move data:** [PokéAPI](https://pokeapi.co/) Pokémon, species, evolution-chain, and move endpoints, filtered to Emerald level-up moves.
+- **Encounters:** [PokéAPI](https://pokeapi.co/) location-area data, filtered to Emerald or Platinum.
+- **Learnsets, evolution lines, and move data:** [PokéAPI](https://pokeapi.co/) Pokémon, species, evolution-chain, and move endpoints, filtered to each game's level-up moves and evolution mechanics.
 - **Level caps and boss teams:** [berger130706/pokemon-nuzlocke-level-caps](https://github.com/berger130706/pokemon-nuzlocke-level-caps).
-- **Items:** [Altissimo1's Ruby / Sapphire / Emerald location guides](https://github.com/Altissimo1/altissimo1.github.io).
+- **Items:** [Altissimo1's RSE and Sinnoh location guides](https://github.com/Altissimo1/altissimo1.github.io).
 - **Sprites:** [PokéAPI sprites](https://github.com/PokeAPI/sprites).
-- Story order and chapter grouping were assembled for this tracker from a normal Emerald playthrough.
+- Story order and chapter grouping were assembled for this tracker from normal playthroughs of each game.
 
-The generated `data/emerald.json` is committed, so the site has no runtime API dependency. Sprites are stored in `assets/sprites/`.
+The generated `data/emerald.json` and `data/platinum.json` are committed, so the site has no runtime API dependency. Sprites are stored in `assets/sprites/`.
 
 ## Run locally
 
@@ -43,7 +44,8 @@ Do not open `index.html` with the `file://` protocol; the data fetch needs HTTP.
 
 ```bash
 pip install beautifulsoup4
-python3 scripts/build_data.py
+python3 scripts/build_data.py                 # build both games
+python3 scripts/build_data.py --game platinum # rebuild one game
 ```
 
 Fetches are cached in `.cache/` to keep rebuilds quick and polite. Delete that folder to force fresh source data.

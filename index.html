@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="A minimal Pokémon Emerald Nuzlocke tracker: story-ordered routes, encounters, evolution-aware dupes clause, level caps, natures, learnsets, key items, and hidden items.">
+  <meta name="description" content="A minimal Pokémon Nuzlocke tracker for Emerald and Platinum: story-ordered routes, encounters, evolution-aware dupes clause, level caps, natures, learnsets, key items, and hidden items.">
   <meta name="theme-color" content="#f2f7f0">
   <title>Emerald Nuzlocke</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -27,8 +27,8 @@
           </svg>
         </span>
         <div class="brand-copy">
-          <span class="brand-kicker">Hoenn · Gen III</span>
-          <h1>Emerald Nuzlocke</h1>
+          <span class="brand-kicker" id="brandKicker">Hoenn · Gen III</span>
+          <h1 id="brandTitle">Emerald Nuzlocke</h1>
         </div>
       </div>
       <div class="topbar-actions">
@@ -48,6 +48,17 @@
     </header>
 
     <main>
+      <div class="game-switch" id="gameSwitcher" role="group" aria-label="Game">
+        <button type="button" class="game-tab is-active" data-game="emerald" aria-pressed="true">
+          <span class="game-tab-name">Emerald</span>
+          <span class="game-tab-meta">Hoenn · Gen III</span>
+        </button>
+        <button type="button" class="game-tab" data-game="platinum" aria-pressed="false">
+          <span class="game-tab-name">Platinum</span>
+          <span class="game-tab-meta">Sinnoh · Gen IV</span>
+        </button>
+      </div>
+
       <section class="run-summary" aria-label="Run summary">
         <div class="summary-top">
           <div>
@@ -86,7 +97,7 @@
       <nav class="chapter-nav" id="chapterNav" aria-label="Chapters"></nav>
 
       <div id="appLoading" class="loading-card">
-        <span class="loading-dot"></span> Loading the Hoenn field guide…
+        <span class="loading-dot"></span> <span id="loadingLabel">Loading the Hoenn field guide…</span>
       </div>
       <div id="routeFeed" class="route-feed"></div>
 
