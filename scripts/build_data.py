@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
-"""Build the static data set for the Emerald Nuzlocke tracker.
+"""Build the static data sets for the Nuzlocke tracker.
+
+Supported games
+---------------
+* Pokémon Emerald (Hoenn, Gen III) -> data/emerald.json
+* Pokémon Platinum (Sinnoh, Gen IV) -> data/platinum.json
 
 Sources
 -------
-* Encounters: PokéAPI location-area endpoints, filtered to Pokémon Emerald.
+* Encounters: PokéAPI location-area endpoints, filtered to the game version.
   https://pokeapi.co
 * Level caps + boss teams: berger130706/pokemon-nuzlocke-level-caps
   https://github.com/berger130706/pokemon-nuzlocke-level-caps
-* Items: Altissimo1's Ruby / Sapphire / Emerald location guides
+* Items: Altissimo1's location guides (RSE and Sinnoh-Locations).
   https://github.com/Altissimo1/altissimo1.github.io
 * Learnsets, evolution families, and move data: PokéAPI Pokémon, species,
-  evolution-chain, and move endpoints, filtered to Emerald level-up moves.
+  evolution-chain, and move endpoints, filtered to the game's level-up moves.
 * Sprites: PokéAPI sprites
   https://github.com/PokeAPI/sprites
 
-Run with:  python3 scripts/build_data.py
-The generated data/emerald.json and assets/sprites/*.png are committed, so the
+Run with:  python3 scripts/build_data.py [--game emerald|platinum]
+The generated data/*.json and assets/sprites/*.png are committed, so the
 site itself has no runtime dependencies.
 """
 
@@ -35,20 +40,23 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
-DATA_PATH = ROOT / "data" / "emerald.json"
+DATA_DIR = ROOT / "data"
 SPRITE_DIR = ROOT / "assets" / "sprites"
-USER_AGENT = "emerald-nuzlocke-tracker/1.0 (https://github.com/Thanhphan1147)"
+USER_AGENT = "nuzlocke-tracker/1.0 (https://github.com/Thanhphan1147)"
 
 POKEAPI = "https://pokeapi.co/api/v2"
-CAPS_REPO = "https://raw.githubusercontent.com/berger130706/pokemon-nuzlocke-level-caps/main/data/emerald.json"
-ALTISSIMO = "https://raw.githubusercontent.com/Altissimo1/altissimo1.github.io/main/Main-Series/Hoenn-Locations/"
-RSE_BASE = "https://raw.githubusercontent.com/Altissimo1/altissimo1.github.io/main/Main-Series/RSE/"
+CAPS_BASE = "https://raw.githubusercontent.com/berger130706/pokemon-nuzlocke-level-caps/main/data/"
+ALTISSIMO_BASE = "https://raw.githubusercontent.com/Altissimo1/altissimo1.github.io/main/Main-Series/"
+RSE_BASE = ALTISSIMO_BASE + "RSE/"
 
 STARTERS = {"treecko", "torchic", "mudkip"}
+PLATINUM_STARTERS = {"turtwig", "chimchar", "piplup"}
 
-# National dex #386 is the last Pokémon in Gen III / Emerald. Later evolutions
-# such as Ambipom, Magnezone and Gallade do not exist in Emerald.
+# National dex cut-offs: Gen III ends at #386, Gen IV at #493. Later evolutions
+# do not exist in those games (e.g. Ambipom/Magnezone/Gallade are Gen IV, so
+# they are only included for Platinum).
 GEN3_MAX_ID = 386
+GEN4_MAX_ID = 493
 
 # PokéAPI uses modern typings; these species gained/changed types after Gen III.
 GEN3_TYPES = {
@@ -70,6 +78,14 @@ GEN3_TYPES = {
     "togepi": ["normal"],
     "togetic": ["normal"],
     "wigglytuff": ["normal"],
+}
+
+# Gen IV keeps the Gen III typings and adds its new species (Fairy did not exist
+# until Gen VI, so Togekiss and Mime Jr. also need their original typings).
+GEN4_TYPES = {
+    **GEN3_TYPES,
+    "mime-jr": ["psychic"],
+    "togekiss": ["normal", "flying"],
 }
 
 
@@ -342,6 +358,279 @@ ROUTES = [
           note="Optional · random appearance", optional=True),
 ]
 
+# ---------------------------------------------------------------------------
+# Pokémon Platinum story order (Sinnoh, Gen IV). Same shape as Emerald above.
+# ---------------------------------------------------------------------------
+
+PLATINUM_CHAPTERS = [
+    {
+        "id": "ch1",
+        "navLabel": "Oreburgh",
+        "kicker": "Chapter 01",
+        "title": "Twinleaf → Oreburgh",
+        "blurb": "Pick a partner at Lake Verity and earn your first badge in Oreburgh.",
+        "caps": ["barry-b1", "barry-b2", "roark-1"],
+    },
+    {
+        "id": "ch2",
+        "navLabel": "Eterna",
+        "kicker": "Chapter 02",
+        "title": "Jubilife → Eterna",
+        "blurb": "Valley Windworks, Eterna Forest, and Team Galactic's first building.",
+        "caps": ["mars-mars1", "gardenia-2", "jupiter-jup1"],
+    },
+    {
+        "id": "ch3",
+        "navLabel": "Hearthome",
+        "kicker": "Chapter 03",
+        "title": "Eterna → Hearthome",
+        "blurb": "Cross Mt. Coronet, face Fantina, and walk the road to Solaceon.",
+        "caps": ["fantina-3", "barry-b3"],
+    },
+    {
+        "id": "ch4",
+        "navLabel": "Pastoria",
+        "kicker": "Chapter 04",
+        "title": "Veilstone → Pastoria",
+        "blurb": "Maylene's fighting gym, Valor Lakefront, and Crasher Wake's swamp.",
+        "caps": ["maylene-4", "barry-b4", "crasher-wake-5"],
+    },
+    {
+        "id": "ch5",
+        "navLabel": "Canalave",
+        "kicker": "Chapter 05",
+        "title": "Celestic → Canalave",
+        "blurb": "Cyrus at Celestic, Surf, Byron's steel gym, and Iron Island.",
+        "caps": ["cyrus-cyr1", "barry-b5", "byron-6"],
+    },
+    {
+        "id": "ch6",
+        "navLabel": "Snowpoint",
+        "kicker": "Chapter 06",
+        "title": "Snowpoint & the lakes",
+        "blurb": "Route 216's snow, Candice's ice gym, and Team Galactic's HQ.",
+        "caps": ["candice-7", "saturn-sat1", "mars-mars2"],
+    },
+    {
+        "id": "ch7",
+        "navLabel": "Spear Pillar",
+        "kicker": "Chapter 07",
+        "title": "Spear Pillar → Distortion World",
+        "blurb": "Cyrus's plan at the summit of Mt. Coronet and the broken world below.",
+        "caps": ["cyrus-cyr2", "saturn-sat2", "mars-jupiter-mnj", "cyrus-cyr3"],
+    },
+    {
+        "id": "ch8",
+        "navLabel": "League",
+        "kicker": "Chapter 08",
+        "title": "Sunyshore → Pokémon League",
+        "blurb": "Volkner, the last badge, Victory Road, and the Elite Four.",
+        "caps": ["volkner-8", "barry-b6", "aaron-e1", "bertha-e2", "flint-e3", "lucian-e4", "cynthia-c"],
+    },
+    {
+        "id": "ch9",
+        "navLabel": "Post-game",
+        "kicker": "Post-game",
+        "title": "Battle Zone & optional areas",
+        "blurb": "The Fight Area, Stark Mountain, event islands, and detours.",
+        "caps": [],
+    },
+]
+
+PLATINUM_ROUTES = [
+    route("starter", "Starter", "Route 201", "ch1", areas=["sinnoh-route-201-area"], alt=None,
+          note="Gift starter · Turtwig / Chimchar / Piplup", filter_kind="starter"),
+    route("twinleaf-town", "Twinleaf Town", "Twinleaf Town", "ch1", areas=["twinleaf-town-area"], alt="twinleaf-town.html"),
+    route("lake-verity", "Lake Verity", "Lake Verity", "ch1",
+          areas=["lake-verity-before-galactic-intervention", "lake-verity-after-galactic-intervention"],
+          alt="lake-verity.html", note="First visit · Mesprit's lake"),
+    route("route-201", "Route 201", "Route 201", "ch1", areas=["sinnoh-route-201-area"], alt="route-201.html"),
+    route("sandgem-town", "Sandgem Town", "Sandgem Town", "ch1", areas=[], alt="sandgem-town.html"),
+    route("route-202", "Route 202", "Route 202", "ch1", areas=["sinnoh-route-202-area"], alt="route-202.html"),
+    route("jubilife-city", "Jubilife City", "Jubilife City", "ch1", areas=[], alt="jubilife-city.html"),
+    route("route-203", "Route 203", "Route 203", "ch1", areas=["sinnoh-route-203-area"], alt="route-203.html",
+          note="Barry · Lv 9"),
+    route("oreburgh-gate", "Oreburgh Gate", "Oreburgh Gate", "ch1",
+          areas=["oreburgh-gate-1f", "oreburgh-gate-b1f"], alt="oreburgh-gate.html"),
+    route("oreburgh-city", "Oreburgh City", "Oreburgh City", "ch1", areas=[], alt="oreburgh-city.html",
+          note="Roark · Lv 14"),
+    route("oreburgh-mine", "Oreburgh Mine", "Oreburgh Mine", "ch1",
+          areas=["oreburgh-mine-1f", "oreburgh-mine-b1f"], alt="oreburgh-mine.html"),
+
+    route("route-204", "Route 204", "Route 204", "ch2",
+          areas=["sinnoh-route-204-south-towards-jubilife-city", "sinnoh-route-204-north-towards-floaroma-town"],
+          alt="route-204.html"),
+    route("ravaged-path", "Ravaged Path", "Route 204", "ch2", areas=["ravaged-path-area"], alt="ravaged-path.html",
+          optional=True, note="Optional · needs Rock Smash"),
+    route("floaroma-town", "Floaroma Town", "Floaroma Town", "ch2", areas=[], alt="floaroma-town.html"),
+    route("floaroma-meadow", "Floaroma Meadow", "Floaroma Meadow", "ch2", areas=["floaroma-meadow-area"],
+          alt="floaroma-meadow.html"),
+    route("valley-windworks", "Valley Windworks", "Valley Windworks", "ch2", areas=["valley-windworks-area"],
+          alt="valley-windworks.html", note="Mars · Lv 17"),
+    route("route-205", "Route 205", "Route 205", "ch2",
+          areas=["sinnoh-route-205-south-towards-floaroma-town", "sinnoh-route-205-east-towards-eterna-city"],
+          alt="route-205.html"),
+    route("fuego-ironworks", "Fuego Ironworks", "Fuego Ironworks", "ch2", areas=["fuego-ironworks-area"],
+          alt="fuego-ironworks.html", optional=True, note="Optional · east of Route 205"),
+    route("eterna-forest", "Eterna Forest", "Eterna Forest", "ch2", areas=["eterna-forest-area"], alt="eterna-forest.html"),
+    route("old-chateau", "Old Chateau", "Eterna Forest", "ch2",
+          areas=["old-chateau-entrance", "old-chateau-dining-room", "old-chateau-2f", "old-chateau-2f-private-room",
+                 "old-chateau-2f-leftmost-room", "old-chateau-2f-left-room", "old-chateau-2f-middle-room",
+                 "old-chateau-2f-right-room", "old-chateau-2f-rightmost-room"],
+          alt="old-chateau.html", optional=True, note="Optional · Rotom's room"),
+    route("eterna-city", "Eterna City", "Eterna City", "ch2",
+          areas=["eterna-city-area", "eterna-city-west-gate", "eterna-city-eterna-condominiums"],
+          alt="eterna-city.html", note="Gardenia · Lv 22"),
+    route("team-galactic-eterna-building", "Team Galactic Eterna Building", "Eterna City", "ch2", areas=[],
+          alt="team-galactic-eterna-building.html", note="Jupiter · Lv 23"),
+
+    route("route-211", "Route 211", "Route 211", "ch3",
+          areas=["sinnoh-route-211-west-towards-eterna-city", "sinnoh-route-211-east-towards-celestic-town"],
+          alt="route-211.html"),
+    route("wayward-cave", "Wayward Cave", "Route 211", "ch3",
+          areas=["wayward-cave-1f", "wayward-cave-b1f"], alt="wayward-cave.html",
+          optional=True, note="Optional · under the Cycling Road"),
+    route("mt-coronet", "Mt. Coronet", "Mt. Coronet", "ch3",
+          areas=["mt-coronet-1f-route-207", "mt-coronet-2f", "mt-coronet-3f", "mt-coronet-exterior-snowfall",
+                 "mt-coronet-exterior-blizzard", "mt-coronet-4f", "mt-coronet-4f-small-room", "mt-coronet-5f",
+                 "mt-coronet-6f", "mt-coronet-1f-from-exterior", "mt-coronet-1f-route-216",
+                 "mt-coronet-1f-route-211", "mt-coronet-b1f"],
+          alt="mt-coronet.html", note="Crossed several times across the story"),
+    route("route-208", "Route 208", "Route 208", "ch3", areas=["sinnoh-route-208-area"], alt="route-208.html"),
+    route("hearthome-city", "Hearthome City", "Hearthome City", "ch3", areas=["hearthome-city-area"],
+          alt="hearthome-city.html", note="Fantina · Lv 26"),
+    route("route-209", "Route 209", "Route 209", "ch3", areas=["sinnoh-route-209-area"], alt="route-209.html"),
+    route("lost-tower", "Lost Tower", "Route 209", "ch3", areas=["lost-tower-1f", "lost-tower-2f", "lost-tower-3f", "lost-tower-4f", "lost-tower-5f"],
+          alt="lost-tower.html"),
+    route("solaceon-town", "Solaceon Town", "Solaceon Town", "ch3", areas=[], alt="solaceon-town.html"),
+    route("solaceon-ruins", "Solaceon Ruins", "Solaceon Town", "ch3",
+          areas=["solaceon-ruins-1f", "solaceon-ruins-2f", "solaceon-ruins-b1f-a", "solaceon-ruins-b1f-b",
+                 "solaceon-ruins-b1f-c", "solaceon-ruins-b2f-a", "solaceon-ruins-b2f-b", "solaceon-ruins-b2f-c",
+                 "solaceon-ruins-b3f-a", "solaceon-ruins-b3f-b", "solaceon-ruins-b3f-c", "solaceon-ruins-b3f-d",
+                 "solaceon-ruins-b3f-e", "solaceon-ruins-b4f-a", "solaceon-ruins-b4f-b", "solaceon-ruins-b4f-c",
+                 "solaceon-ruins-b4f-d", "solaceon-ruins-b5f"],
+          alt="solaceon-ruins.html"),
+    route("route-210-south", "Route 210 (south)", "Route 210", "ch3",
+          areas=["sinnoh-route-210-south-towards-solaceon-town"], alt="route-210.html"),
+
+    route("route-215", "Route 215", "Route 215", "ch4", areas=["sinnoh-route-215-area"], alt="route-215.html"),
+    route("veilstone-city", "Veilstone City", "Veilstone City", "ch4", areas=["veilstone-city-area"],
+          alt="veilstone-city.html", note="Maylene · Lv 32"),
+    route("route-214", "Route 214", "Route 214", "ch4", areas=["sinnoh-route-214-area"], alt="route-214.html"),
+    route("valor-lakefront", "Valor Lakefront", "Valor Lakefront", "ch4", areas=["valor-lakefront-area"],
+          alt="valor-lakefront.html"),
+    route("lake-valor", "Lake Valor", "Lake Valor", "ch4", areas=["lake-valor-area", "lake-valor-cavern"],
+          alt="lake-valor.html"),
+    route("route-213", "Route 213", "Route 213", "ch4", areas=["sinnoh-route-213-area"], alt="route-213.html"),
+    route("pastoria-city", "Pastoria City", "Pastoria City", "ch4", areas=["pastoria-city-area"],
+          alt="pastoria-city.html", note="Crasher Wake · Lv 37"),
+    route("great-marsh", "Great Marsh", "Great Marsh", "ch4",
+          areas=["great-marsh-area-1", "great-marsh-area-2", "great-marsh-area-3", "great-marsh-area-4",
+                 "great-marsh-area-5", "great-marsh-area-6"],
+          alt="great-marsh.html"),
+
+    route("route-212", "Route 212", "Route 212", "ch5",
+          areas=["sinnoh-route-212-north-towards-hearthome-city", "sinnoh-route-212-east-towards-pastoria-city"],
+          alt="route-212.html"),
+    route("pokemon-mansion", "Pokémon Mansion", "Route 212", "ch5", areas=[], alt="pokemon-mansion.html",
+          optional=True),
+    route("trophy-garden", "Trophy Garden", "Route 212", "ch5", areas=["trophy-garden-area"], alt="trophy-garden.html",
+          optional=True, note="Optional · behind the Pokémon Mansion"),
+    route("route-210-west", "Route 210 (west)", "Route 210", "ch5",
+          areas=["sinnoh-route-210-west-towards-celestic-town"], alt="route-210.html", note="Foggy section · needs Defog"),
+    route("celestic-town", "Celestic Town", "Celestic Town", "ch5", areas=["celestic-town-area"],
+          alt="celestic-town.html", note="Cyrus · Lv 36"),
+    route("route-218", "Route 218", "Route 218", "ch5", areas=["sinnoh-route-218-area"], alt="route-218.html"),
+    route("canalave-city", "Canalave City", "Canalave City", "ch5", areas=["canalave-city-area"],
+          alt="canalave-city.html", note="Byron · Lv 41"),
+    route("iron-island", "Iron Island", "Iron Island", "ch5",
+          areas=["iron-island-area", "iron-island-1f", "iron-island-b1f-left", "iron-island-b1f-right",
+                 "iron-island-b2f-left", "iron-island-b2f-right", "iron-island-b3f"],
+          alt="iron-island.html", note="Riley · Riolu egg"),
+    route("route-219", "Route 219", "Route 219", "ch5", areas=["sinnoh-route-219-area"], alt="route-219.html",
+          optional=True, note="Optional · needs Surf"),
+    route("route-220", "Route 220", "Route 220", "ch5", areas=["sinnoh-sea-route-220-area"], alt="route-220.html",
+          optional=True, note="Optional · needs Surf"),
+    route("route-221", "Route 221", "Route 221", "ch5", areas=["sinnoh-route-221-area"], alt="route-221.html",
+          optional=True, note="Optional · Pal Park"),
+
+    route("route-216", "Route 216", "Route 216", "ch6", areas=["sinnoh-route-216-area"], alt="route-216.html"),
+    route("route-217", "Route 217", "Route 217", "ch6", areas=["sinnoh-route-217-area"], alt="route-217.html"),
+    route("snowpoint-city", "Snowpoint City", "Snowpoint City", "ch6", areas=["snowpoint-city-north-west-house"],
+          alt="snowpoint-city.html", note="Candice · Lv 44"),
+    route("snowpoint-temple", "Snowpoint Temple", "Snowpoint City", "ch6",
+          areas=["snowpoint-temple-1f", "snowpoint-temple-b1f", "snowpoint-temple-b2f", "snowpoint-temple-b3f",
+                 "snowpoint-temple-b4f", "snowpoint-temple-b5f"],
+          alt="snowpoint-temple.html", optional=True, note="Optional · Regigigas"),
+    route("lake-acuity", "Lake Acuity", "Lake Acuity", "ch6", areas=["lake-acuity-area", "lake-acuity-cavern"],
+          alt="lake-acuity.html"),
+    route("team-galactic-hq", "Team Galactic HQ", "Veilstone City", "ch6", areas=[], alt="team-galactic-hq.html",
+          note="Saturn, Mars & Cyrus · Lv 44-48"),
+
+    route("spear-pillar", "Spear Pillar", "Mt. Coronet", "ch7", areas=["spear-pillar-area"], alt="spear-pillar.html",
+          note="Cyrus · Lv 46"),
+    route("distortion-world", "Distortion World", "Distortion World", "ch7", areas=["distortion-world-area"],
+          alt="distortion-world.html", note="Cyrus · Lv 48"),
+
+    route("route-222", "Route 222", "Route 222", "ch8", areas=["sinnoh-route-222-area"], alt="route-222.html"),
+    route("sunyshore-city", "Sunyshore City", "Sunyshore City", "ch8", areas=["sunyshore-city-area"],
+          alt="sunyshore-city.html", note="Volkner · Lv 50"),
+    route("route-223", "Route 223", "Route 223", "ch8", areas=["sinnoh-sea-route-223-area"], alt="route-223.html"),
+    route("victory-road", "Victory Road", "Victory Road", "ch8",
+          areas=["sinnoh-victory-road-1f", "sinnoh-victory-road-2f", "sinnoh-victory-road-b1f",
+                 "sinnoh-victory-road-inside", "sinnoh-victory-road-inside-b1f", "sinnoh-victory-road-inside-exit"],
+          alt="victory-road.html", note="Barry · Lv 51"),
+    route("pokemon-league", "Pokémon League", "Pokémon League", "ch8", areas=["sinnoh-pokemon-league-area"],
+          alt="pokemon-league.html", note="Elite Four & Cynthia"),
+
+    route("fight-area", "Fight Area", "Fight Area", "ch9", areas=[], alt="fight-area.html",
+          optional=True, note="Post-game"),
+    route("battle-frontier", "Battle Frontier", "Fight Area", "ch9", areas=[], alt="battle-frontier.html",
+          optional=True, note="Post-game"),
+    route("survival-area", "Survival Area", "Survival Area", "ch9", areas=[], alt="survival-area.html",
+          optional=True, note="Post-game"),
+    route("resort-area", "Resort Area", "Resort Area", "ch9", areas=["resort-area-area"], alt="resort-area.html",
+          optional=True, note="Post-game"),
+    route("stark-mountain", "Stark Mountain", "Stark Mountain", "ch9",
+          areas=["stark-mountain-area", "stark-mountain-entrance", "stark-mountain-inside", "stark-mountain-heatran-chamber"],
+          alt="stark-mountain.html", optional=True, note="Post-game · Heatran"),
+    route("route-224", "Route 224", "Route 224", "ch9", areas=["sinnoh-route-224-area"], alt="route-224.html",
+          optional=True, note="Post-game"),
+    route("route-225", "Route 225", "Route 225", "ch9", areas=["sinnoh-route-225-area"], alt="route-225.html",
+          optional=True, note="Post-game"),
+    route("route-226", "Route 226", "Route 226", "ch9",
+          areas=["sinnoh-sea-route-226-area", "sinnoh-sea-route-226-island-house"], alt="route-226.html",
+          optional=True, note="Post-game"),
+    route("route-227", "Route 227", "Route 227", "ch9", areas=["sinnoh-route-227-area"], alt="route-227.html",
+          optional=True, note="Post-game"),
+    route("route-228", "Route 228", "Route 228", "ch9", areas=["sinnoh-route-228-area"], alt="route-228.html",
+          optional=True, note="Post-game"),
+    route("route-229", "Route 229", "Route 229", "ch9", areas=["sinnoh-route-229-area"], alt="route-229.html",
+          optional=True, note="Post-game"),
+    route("route-230", "Route 230", "Route 230", "ch9", areas=["sinnoh-sea-route-230-area"], alt="route-230.html",
+          optional=True, note="Post-game"),
+    route("sendoff-spring", "Sendoff Spring", "Sendoff Spring", "ch9", areas=["sendoff-spring-area"],
+          alt="sendoff-spring.html", optional=True, note="Post-game · Turnback Cave entrance"),
+    route("turnback-cave", "Turnback Cave", "Sendoff Spring", "ch9",
+          areas=["turnback-cave-pillar-1", "turnback-cave-pillar-2", "turnback-cave-pillar-3",
+                 "turnback-cave-before-pillar-1", "turnback-cave-between-pillars-1-and-2",
+                 "turnback-cave-between-pillars-2-and-3", "turnback-cave-after-pillar-3"],
+          alt="turnback-cave.html", optional=True, note="Post-game · Giratina"),
+    route("flower-paradise", "Flower Paradise", "Flower Paradise", "ch9", areas=["flower-paradise-area"],
+          alt="flower-paradise.html", optional=True, note="Event · Oak's Letter"),
+    route("newmoon-island", "Newmoon Island", "Newmoon Island", "ch9", areas=["newmoon-island-area"],
+          alt="newmoon-island.html", optional=True, note="Event · Member Card · Darkrai"),
+    route("fullmoon-island", "Fullmoon Island", "Fullmoon Island", "ch9", areas=[],
+          alt="fullmoon-island.html", optional=True, note="Event · Lunar Feather · Cresselia"),
+    route("maniac-tunnel", "Maniac Tunnel", "Route 218", "ch9",
+          areas=["maniac-tunnel-26-plus-different-unown-caught"], alt="maniac-tunnel.html",
+          optional=True, note="Optional · Unown tunnel"),
+    route("hall-of-origin", "Hall of Origin", "Spear Pillar", "ch9", areas=["sinnoh-hall-of-origin-1-area"],
+          alt="hall-of-origin.html", optional=True, note="Unreleased Azure Flute event"),
+    route("amity-square", "Amity Square", "Hearthome City", "ch9", areas=[], alt="amity-square.html",
+          optional=True, note="Optional · Hearthome City"),
+]
+
 
 # ---------------------------------------------------------------------------
 # Encounters
@@ -388,6 +677,8 @@ def pretty_species(slug: str) -> str:
         "nidoran-f": "Nidoran♀",
         "nidoran-m": "Nidoran♂",
         "deoxys-normal": "Deoxys",
+        "porygon-z": "Porygon-Z",
+        "mime-jr": "Mime Jr.",
     }
     if slug in special:
         return special[slug]
@@ -398,9 +689,10 @@ def species_id(url: str) -> int:
     return int(url.rstrip("/").split("/")[-1])
 
 
-def build_encounters(routes: list[dict]) -> tuple[dict, dict]:
+def build_encounters(routes: list[dict], game: dict) -> tuple[dict, dict]:
     route_map: dict[str, list[dict]] = {r["id"]: [] for r in routes}
     pokemon: dict[int, dict] = {}
+    version = game["version"]
 
     for r in routes:
         if not r["areas"]:
@@ -409,22 +701,22 @@ def build_encounters(routes: list[dict]) -> tuple[dict, dict]:
         for area in r["areas"]:
             data = pokeapi(f"location-area/{area}")
             for entry in data.get("pokemon_encounters", []):
-                emerald = [v for v in entry.get("version_details", []) if v["version"]["name"] == "emerald"]
-                if not emerald:
+                version_details = [v for v in entry.get("version_details", []) if v["version"]["name"] == version]
+                if not version_details:
                     continue
                 slug = entry["pokemon"]["name"]
-                if r["filter"] == "starter" and slug not in STARTERS:
+                if r["filter"] == "starter" and slug not in game["starters"]:
                     continue
                 details = []
-                for v in emerald:
+                for v in version_details:
                     details.extend(v.get("encounter_details", []))
                 if r["filter"] == "starter":
                     details = [d for d in details if d["method"]["name"] in {"gift", "gift-egg"}]
                 if r["filter"] == "starter" and not details:
                     continue
-                if r["id"] == "route-101":
+                if r["id"] == game.get("stripGiftRoute"):
                     details = [d for d in details if d["method"]["name"] != "gift"]
-                if r["id"] == "route-130" and slug == "wynaut":
+                if game["id"] == "emerald" and r["id"] == "route-130" and slug == "wynaut":
                     # PokéAPI folds Mirage Island into Route 130's area; it has
                     # its own entry in the optional chapter.
                     continue
@@ -439,7 +731,7 @@ def build_encounters(routes: list[dict]) -> tuple[dict, dict]:
                     "chance": 0,
                     "notes": set(),
                 })
-                item["chance"] = max(item["chance"], max(d.get("max_chance", 0) for d in emerald))
+                item["chance"] = max(item["chance"], max(d.get("max_chance", 0) for d in version_details))
                 for detail in details:
                     method = detail["method"]["name"]
                     item["methods"].add(method)
@@ -510,15 +802,12 @@ def parallel_map(func, items, workers: int = 6):
         return list(pool.map(func, items))
 
 
-GEN3_VERSION_GROUPS = {"ruby-sapphire", "emerald"}
-
-
-def pick_gen3_evolution_detail(details: list[dict]) -> dict:
-    """Emerald uses Gen III evolution mechanics; prefer a Gen III entry."""
+def pick_evolution_detail(details: list[dict], version_groups: set[str]) -> dict:
+    """Pick the evolution mechanics for the game (else the default entry)."""
     if not details:
         return {}
     for detail in details:
-        if (detail.get("version_group") or {}).get("name") in GEN3_VERSION_GROUPS:
+        if (detail.get("version_group") or {}).get("name") in version_groups:
             return detail
     for detail in details:
         if detail.get("is_default"):
@@ -531,6 +820,7 @@ def walk_evolution_chain(
     names: list[str],
     members: dict[str, int],
     edges: dict[str, dict],
+    version_groups: set[str],
     parent: str | None = None,
 ) -> None:
     slug = node["species"]["name"]
@@ -539,10 +829,10 @@ def walk_evolution_chain(
     if parent:
         edges[slug] = {
             "from": parent,
-            "detail": pick_gen3_evolution_detail(node.get("evolution_details") or []),
+            "detail": pick_evolution_detail(node.get("evolution_details") or [], version_groups),
         }
     for child in node.get("evolves_to", []):
-        walk_evolution_chain(child, names, members, edges, slug)
+        walk_evolution_chain(child, names, members, edges, version_groups, slug)
 
 
 def object_name(value) -> str | None:
@@ -575,17 +865,17 @@ def build_evolution_payload(edge: dict) -> dict:
     return payload
 
 
-def collect_learnset(data: dict) -> list[tuple[int, str]]:
+def collect_learnset(data: dict, version_group: str) -> list[tuple[int, str]]:
     level_moves = set()
     for entry in data.get("moves", []):
         for detail in entry.get("version_group_details", []):
-            if (detail["version_group"]["name"] == "emerald"
+            if (detail["version_group"]["name"] == version_group
                     and detail["move_learn_method"]["name"] == "level-up"):
                 level_moves.add((int(detail["level_learned_at"]), entry["move"]["name"]))
     return sorted(level_moves, key=lambda item: (item[0], item[1]))
 
 
-def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
+def fetch_pokemon_meta(pokemon: dict[int, dict], game: dict) -> tuple[dict, dict]:
     def load_species_data(pid: int, slug: str, name: str | None = None) -> dict:
         data = pokeapi(f"pokemon/{pid}")
         sprite_path = SPRITE_DIR / f"{pid}.png"
@@ -596,9 +886,9 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
             "id": pid,
             "slug": slug,
             "name": name or pretty_species(slug),
-            "types": GEN3_TYPES.get(slug, [t["type"]["name"] for t in data.get("types", [])]),
+            "types": game["types"].get(slug, [t["type"]["name"] for t in data.get("types", [])]),
             "speciesId": species_id(data["species"]["url"]),
-            "learnset": collect_learnset(data),
+            "learnset": collect_learnset(data, game["version"]),
         }
 
     all_info: dict[str, dict] = {}
@@ -622,7 +912,7 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
         names: list[str] = []
         members: dict[str, int] = {}
         edges: dict[str, dict] = {}
-        walk_evolution_chain(data["chain"], names, members, edges)
+        walk_evolution_chain(data["chain"], names, members, edges, game["evolutionVersionGroups"])
         return cid, names, members, edges
 
     chain_data = dict(
@@ -630,9 +920,9 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
         for cid, names, members, edges in parallel_map(load_chain, chain_ids)
     )
 
-    # Evolutions and pre-evolutions are not wild encounters, but their Emerald
-    # learnsets are needed in the UI. Gen III ends at national dex #386; later
-    # evolutions (Ambipom, Magnezone, Gallade…) do not exist in Emerald.
+    # Evolutions and pre-evolutions are not wild encounters, but their
+    # learnsets are needed in the UI. The max national dex id keeps out
+    # evolutions from later generations that do not exist in the game.
     extra_ids: dict[int, str] = {}
     for info in list(all_info.values()):
         species_data = species_by_id.get(info["speciesId"], {})
@@ -641,7 +931,7 @@ def fetch_pokemon_meta(pokemon: dict[int, dict]) -> tuple[dict, dict]:
         if not chain_id or chain_id not in chain_data:
             continue
         for slug, pid in chain_data[chain_id][1].items():
-            if pid <= GEN3_MAX_ID and slug not in all_info and pid not in extra_ids:
+            if pid <= game["maxSpeciesId"] and slug not in all_info and pid not in extra_ids:
                 extra_ids[pid] = slug
 
     if extra_ids:
@@ -710,6 +1000,13 @@ KEY_ITEMS = {
     "Room 2 Key", "Room 4 Key", "Room 6 Key", "Shoal Shell", "Shoal Salt", "Master Ball", "Exp. Share",
 }
 
+PLATINUM_KEY_ITEMS = {
+    "Azure Flute", "Bicycle", "Bike", "Coin Case", "Coupon 1", "Coupon 2", "Coupon 3", "Dowsing MCHN", "Dowsing Machine",
+    "Explorer Kit", "Fashion Case", "Lunar Feather", "Member Card", "Odd Keystone", "Oak's Letter",
+    "Old Charm", "Pal Pad", "Poffin Case", "Pokétch", "Secret Key", "Sprayduck", "Storage Key", "Suite Key",
+    "Town Map", "Vs. Seeker", "Works Key",
+}
+
 ITEM_NAME_FIXES = {
     "Parlyz Heal": "Paralyze Heal",
     "Tinymushroom": "Tiny Mushroom",
@@ -743,7 +1040,12 @@ def clean_item_name(raw: str) -> tuple[str, int]:
 
 def base_item_name(raw: str) -> str:
     name, _ = clean_item_name(raw)
-    name = re.sub(r"\s*\((?:Emerald|Ruby|Sapphire|R/S|E)\)\s*$", "", name, flags=re.I).strip()
+    name = re.sub(
+        r"\s*\((?:Emerald|Ruby|Sapphire|R/S|E|Platinum|Diamond|Pearl|D/P|Pt)\)\s*$",
+        "",
+        name,
+        flags=re.I,
+    ).strip()
     return name
 
 
@@ -762,16 +1064,16 @@ def table_headers(table) -> list[str]:
     return headers
 
 
-def parse_item_tables(html_text: str) -> list[dict]:
+def parse_item_tables(html_text: str, game: dict) -> list[dict]:
     soup = BeautifulSoup(html_text, "html.parser")
     rows: list[dict] = []
     for caption in soup.find_all("caption"):
         cap = plain(caption.get_text(" ", strip=True))
-        if "Emerald" not in cap:
-            continue
-        if "Omega" in cap or "ORAS" in cap:
-            continue
         if "Item" not in cap:
+            continue
+        if not all(token in cap for token in game["itemCaptionMust"]):
+            continue
+        if any(token in cap for token in game["itemCaptionExclude"]):
             continue
         table = caption.find_parent("table")
         if not table:
@@ -792,7 +1094,7 @@ def parse_item_tables(html_text: str) -> list[dict]:
             raw_name = values[0]
             if not raw_name or raw_name.lower() == "item":
                 continue
-            if game_indexes:
+            if game_indexes and game.get("itemGameColumn") == "emerald":
                 game_values = [values[i] for i in game_indexes if i < len(values)]
                 if not any("E" in v.upper() for v in game_values):
                     continue
@@ -851,16 +1153,18 @@ def hidden_notes_for(item_name: str, area: str, hidden: list[dict]) -> list[str]
     return found
 
 
-def build_items(routes: list[dict], hidden_set: list[dict]) -> dict:
+def build_items(routes: list[dict], hidden_set: list[dict], game: dict) -> dict:
     out: dict[str, dict] = {}
     for r in routes:
         if not r.get("alt"):
             out[r["id"]] = {"key": [], "hidden": [], "other": []}
             continue
-        url = ALTISSIMO + r["alt"]
-        cache_key = "altissimo/" + re.sub(r"[^a-zA-Z0-9]+", "_", r["alt"]).strip("_") + ".html"
+        url = ALTISSIMO_BASE + game["altissimoDir"] + r["alt"]
+        cache_key = game.get("altissimoCachePrefix", "altissimo/") + re.sub(
+            r"[^a-zA-Z0-9]+", "_", r["alt"]
+        ).strip("_") + ".html"
         html_text = fetch(url, cache_key)
-        rows = parse_item_tables(html_text)
+        rows = parse_item_tables(html_text, game)
         groups: dict[tuple[str, bool], dict] = {}
         for row in rows:
             name, qty = clean_item_name(row["rawName"])
@@ -870,7 +1174,7 @@ def build_items(routes: list[dict], hidden_set: list[dict]) -> dict:
                 continue
             matched_hidden = hidden_notes_for(base_item_name(name), r["area"], hidden_set)
             hidden = row["hidden"] or bool(matched_hidden)
-            key = name in KEY_ITEMS or name.startswith("HM")
+            key = name in game["keyItems"] or name.startswith("HM")
             entry = groups.setdefault((name, hidden), {
                 "name": name,
                 "qty": 0,
@@ -926,8 +1230,8 @@ TIER_LABELS = {
 }
 
 
-def build_caps() -> list[dict]:
-    data = get_json(CAPS_REPO, "caps/emerald")
+def build_caps(game: dict) -> list[dict]:
+    data = get_json(CAPS_BASE + game["capsId"] + ".json", "caps/" + game["capsId"])
     caps = []
     for boss in data["bosses"]:
         caps.append({
@@ -950,29 +1254,79 @@ def build_caps() -> list[dict]:
     return caps
 
 
-def main() -> None:
-    SPRITE_DIR.mkdir(parents=True, exist_ok=True)
-    CACHE.mkdir(exist_ok=True)
-    caps = build_caps()
+def game_configs() -> list[dict]:
+    return [
+        {
+            "id": "emerald",
+            "name": "Pokémon Emerald",
+            "region": "Hoenn",
+            "generation": 3,
+            "version": "emerald",
+            "evolutionVersionGroups": {"ruby-sapphire", "emerald"},
+            "maxSpeciesId": GEN3_MAX_ID,
+            "types": GEN3_TYPES,
+            "starters": STARTERS,
+            "chapters": CHAPTERS,
+            "routes": ROUTES,
+            "capsId": "emerald",
+            "altissimoDir": "Hoenn-Locations/",
+            "altissimoCachePrefix": "altissimo/",
+            "itemCaptionMust": ["Emerald"],
+            "itemCaptionExclude": ["Omega", "ORAS"],
+            "itemGameColumn": "emerald",
+            "hiddenSet": True,
+            "keyItems": KEY_ITEMS,
+            "stripGiftRoute": "route-101",
+            "sourcesItemsLabel": "Altissimo1 RSE location guides",
+        },
+        {
+            "id": "platinum",
+            "name": "Pokémon Platinum",
+            "region": "Sinnoh",
+            "generation": 4,
+            "version": "platinum",
+            "evolutionVersionGroups": {"platinum", "diamond-pearl"},
+            "maxSpeciesId": GEN4_MAX_ID,
+            "types": GEN4_TYPES,
+            "starters": PLATINUM_STARTERS,
+            "chapters": PLATINUM_CHAPTERS,
+            "routes": PLATINUM_ROUTES,
+            "capsId": "platinum",
+            "altissimoDir": "Sinnoh-Locations/",
+            "altissimoCachePrefix": "altissimo/platinum_",
+            "itemCaptionMust": ["Platinum"],
+            "itemCaptionExclude": ["Brilliant", "Shining"],
+            "itemGameColumn": None,
+            "hiddenSet": False,
+            "keyItems": PLATINUM_KEY_ITEMS,
+            "stripGiftRoute": "route-201",
+            "sourcesItemsLabel": "Altissimo1 Sinnoh location guides",
+        },
+    ]
+
+
+def build_game(game: dict) -> None:
+    print(f"=== {game['name']} ===", file=sys.stderr)
+    caps = build_caps(game)
     caps_by_id = {c["id"]: c for c in caps}
     chapters = []
-    for chapter in CHAPTERS:
+    for chapter in game["chapters"]:
         chapters.append({
             **chapter,
             "caps": [caps_by_id[cid] for cid in chapter["caps"] if cid in caps_by_id],
-            "routeIds": [r["id"] for r in ROUTES if r["chapter"] == chapter["id"]],
+            "routeIds": [r["id"] for r in game["routes"] if r["chapter"] == chapter["id"]],
         })
 
     print("Fetching encounters…", file=sys.stderr)
-    encounters, pokemon = build_encounters(ROUTES)
+    encounters, pokemon = build_encounters(game["routes"], game)
     print(f"Fetching sprites, learnsets and evolutions for {len(pokemon)} species…", file=sys.stderr)
-    moves_payload, species_payload = fetch_pokemon_meta(pokemon)
+    moves_payload, species_payload = fetch_pokemon_meta(pokemon, game)
     print("Parsing items…", file=sys.stderr)
-    hidden_set = build_hidden_set()
-    items = build_items(ROUTES, hidden_set)
+    hidden_set = build_hidden_set() if game["hiddenSet"] else []
+    items = build_items(game["routes"], hidden_set, game)
 
     routes = []
-    for r in ROUTES:
+    for r in game["routes"]:
         enc = encounters.get(r["id"], [])
         for e in enc:
             meta = pokemon.get(e["id"], {})
@@ -994,10 +1348,10 @@ def main() -> None:
 
     data = {
         "game": {
-            "id": "emerald",
-            "name": "Pokémon Emerald",
-            "region": "Hoenn",
-            "generation": 3,
+            "id": game["id"],
+            "name": game["name"],
+            "region": game["region"],
+            "generation": game["generation"],
         },
         "chapters": chapters,
         "routes": routes,
@@ -1007,17 +1361,31 @@ def main() -> None:
         "sources": [
             {"label": "Encounters", "name": "PokéAPI", "url": "https://pokeapi.co/"},
             {"label": "Level caps", "name": "pokemon-nuzlocke-level-caps", "url": "https://github.com/berger130706/pokemon-nuzlocke-level-caps"},
-            {"label": "Items", "name": "Altissimo1 RSE location guides", "url": "https://github.com/Altissimo1/altissimo1.github.io"},
+            {"label": "Items", "name": game["sourcesItemsLabel"], "url": "https://github.com/Altissimo1/altissimo1.github.io"},
             {"label": "Sprites", "name": "PokéAPI sprites", "url": "https://github.com/PokeAPI/sprites"},
         ],
         "generatedAt": time.strftime("%Y-%m-%d"),
     }
-    DATA_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    data_path = DATA_DIR / f"{game['id']}.json"
+    data_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     total_enc = sum(r["encounterCount"] for r in routes)
     total_items = sum(r["itemCounts"]["total"] for r in routes)
-    print(f"Wrote {DATA_PATH.relative_to(ROOT)}: {len(routes)} locations, "
+    print(f"Wrote {data_path.relative_to(ROOT)}: {len(routes)} locations, "
           f"{total_enc} encounter entries, {total_items} item entries, "
           f"{len(species_payload)} species / {len(moves_payload)} moves", file=sys.stderr)
+
+
+def main() -> None:
+    SPRITE_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(exist_ok=True)
+    CACHE.mkdir(exist_ok=True)
+    wanted = None
+    if "--game" in sys.argv:
+        wanted = sys.argv[sys.argv.index("--game") + 1]
+    for game in game_configs():
+        if wanted and game["id"] != wanted:
+            continue
+        build_game(game)
 
 
 if __name__ == "__main__":

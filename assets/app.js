@@ -1,7 +1,23 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "emerald-nuzlocke-v1";
+  const GAME_CONFIGS = {
+    emerald: {
+      data: "data/emerald.json",
+      storageKey: "emerald-nuzlocke-v1",
+      title: "Emerald Nuzlocke",
+      kicker: "Hoenn · Gen III",
+      loading: "Loading the Hoenn field guide…",
+    },
+    platinum: {
+      data: "data/platinum.json",
+      storageKey: "platinum-nuzlocke-v1",
+      title: "Platinum Nuzlocke",
+      kicker: "Sinnoh · Gen IV",
+      loading: "Loading the Sinnoh field guide…",
+    },
+  };
+  const GAME_KEY = "nuzlocke-game";
   const CATEGORY_LABELS = {
     walk: "Grass & caves",
     surf: "Surfing",
@@ -65,6 +81,7 @@
   };
 
   const state = {
+    gameId: "emerald",
     data: null,
     routes: [],
     routeById: {},
@@ -145,17 +162,32 @@
     return species ? species.name : prettyMoveName(slug);
   }
 
+  function prettyLocationName(slug) {
+    if (!slug) return "";
+    if (slug === "mt-coronet") return "Mt. Coronet";
+    const route = slug.match(/^sinnoh-(?:sea-)?route-(\d+)$/);
+    if (route) return `Route ${route[1]}`;
+    return prettyMoveName(slug);
+  }
+
+  function genderNote(evo) {
+    if (evo.gender === 1) return " (female only)";
+    if (evo.gender === 2) return " (male only)";
+    return "";
+  }
+
   function evolutionConditionText(evo) {
     if (!evo) return "";
     const from = speciesName(evo.from);
+    const gender = genderNote(evo);
     if (evo.trigger === "use-item") {
-      return `Evolves from ${from} with ${prettyItemName(evo.item)}`;
+      return `Evolves from ${from} with ${prettyItemName(evo.item)}${gender}`;
     }
     if (evo.trigger === "trade") {
       let cond = "by trade";
       if (evo.heldItem) cond += ` holding ${prettyItemName(evo.heldItem)}`;
       if (evo.tradeSpecies) cond += ` for ${speciesName(evo.tradeSpecies)}`;
-      return `Evolves from ${from} ${cond}`;
+      return `Evolves from ${from} ${cond}${gender}`;
     }
     if (evo.trigger === "shed") {
       return `Evolves from ${from} with an empty party slot and a spare Poké Ball`;
@@ -171,7 +203,7 @@
       if (evo.heldItem) parts.push(`holding ${prettyItemName(evo.heldItem)}`);
       if (evo.knownMove) parts.push(`knowing ${prettyMoveName(evo.knownMove)}`);
       if (evo.knownMoveType) parts.push(`with a ${titleCase(evo.knownMoveType)}-type move`);
-      if (evo.location) parts.push(`at ${prettyMoveName(evo.location)}`);
+      if (evo.location) parts.push(`at ${prettyLocationName(evo.location)}`);
       if (evo.needsOverworldRain) parts.push("in rain");
       return `Evolves from ${from}${parts.length ? " " + parts.join(" ") : ""}`;
     }
@@ -253,7 +285,7 @@
 
   function saveState() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      localStorage.setItem(storageKey(), JSON.stringify({
         v: 1,
         encounters: state.encounters,
         items: state.items,
@@ -264,9 +296,14 @@
     }
   }
 
+  function storageKey() {
+    const config = GAME_CONFIGS[state.gameId] || GAME_CONFIGS.emerald;
+    return config.storageKey;
+  }
+
   function loadState() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
+      const raw = localStorage.getItem(storageKey());
       if (!raw) return;
       const saved = JSON.parse(raw);
       if (saved && typeof saved === "object") {
@@ -958,6 +995,12 @@
   }
 
   function bindEvents() {
+    $("#gameSwitcher").addEventListener("click", (event) => {
+      const tab = event.target.closest(".game-tab");
+      if (!tab || tab.dataset.game === state.gameId) return;
+      switchGame(tab.dataset.game);
+    });
+
     $("#routeFeed").addEventListener("click", (event) => {
       const card = event.target.closest(".route-card");
       if (card) openRoute(card.dataset.routeId);
@@ -1062,24 +1105,97 @@
     }, { passive: true });
   }
 
-  async function init() {
+  function preferredGameId() {
+    const fromQuery = new URLSearchParams(window.location.search).get("game");
+    if (fromQuery && GAME_CONFIGS[fromQuery]) return fromQuery;
     try {
-      const response = await fetch("data/emerald.json");
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
-      state.data = data;
-      state.routes = data.routes;
-      state.routeById = Object.fromEntries(data.routes.map((route) => [route.id, route]));
-      state.chapters = data.chapters;
-      state.caps = data.caps;
-      loadState();
-      sanitizeState();
-      renderChapterNav();
-      renderFeed();
-      renderSummary();
-      $("#appLoading").remove();
-      bindEvents();
-      updateActiveChapter();
+      const stored = localStorage.getItem(GAME_KEY);
+      if (stored && GAME_CONFIGS[stored]) return stored;
+    } catch (_) {
+      /* Storage unavailable. */
+    }
+    return "emerald";
+  }
+
+  function applyGameMeta(gameId) {
+    const config = GAME_CONFIGS[gameId] || GAME_CONFIGS.emerald;
+    document.documentElement.dataset.game = gameId;
+    $("#brandKicker").textContent = config.kicker;
+    $("#brandTitle").textContent = config.title;
+    document.title = config.title;
+    $$(".game-tab").forEach((tab) => {
+      const active = tab.dataset.game === gameId;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  function updateGameUrl(gameId) {
+    const url = new URL(window.location.href);
+    if (gameId === "emerald") url.searchParams.delete("game");
+    else url.searchParams.set("game", gameId);
+    window.history.replaceState(null, "", url);
+  }
+
+  async function loadGame(gameId) {
+    const config = GAME_CONFIGS[gameId] || GAME_CONFIGS.emerald;
+    const loading = $("#appLoading");
+    $("#loadingLabel").textContent = config.loading;
+    loading.hidden = false;
+    const response = await fetch(config.data);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+
+    if (state.data) saveState();
+    state.gameId = data.game && GAME_CONFIGS[data.game.id] ? data.game.id : gameId;
+    state.data = data;
+    state.routes = data.routes;
+    state.routeById = Object.fromEntries(data.routes.map((route) => [route.id, route]));
+    state.chapters = data.chapters;
+    state.caps = data.caps;
+    state.encounters = {};
+    state.items = {};
+    state.dupesClause = true;
+    encFilter = "all";
+    encSearch = "";
+    capFilter = "all";
+    currentRoute = null;
+    if (openSheet) closeSheet(true);
+    $("#encSearch").value = "";
+
+    loadState();
+    sanitizeState();
+    applyGameMeta(state.gameId);
+    $("#dupesToggle").checked = state.dupesClause;
+    try {
+      localStorage.setItem(GAME_KEY, state.gameId);
+    } catch (_) {
+      /* Storage unavailable. */
+    }
+    renderChapterNav();
+    renderFeed();
+    renderSummary();
+    loading.hidden = true;
+    updateActiveChapter();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  async function switchGame(gameId) {
+    if (!GAME_CONFIGS[gameId] || gameId === state.gameId) return;
+    try {
+      updateGameUrl(gameId);
+      await loadGame(gameId);
+      showToast(`Switched to ${GAME_CONFIGS[gameId].title.replace(" Nuzlocke", "")}.`);
+    } catch (error) {
+      console.error(error);
+      showToast("Could not load that game.");
+    }
+  }
+
+  async function init() {
+    bindEvents();
+    try {
+      await loadGame(preferredGameId());
     } catch (error) {
       console.error(error);
       $("#appLoading").innerHTML = "Could not load the field guide. If you opened the file directly, serve the folder over HTTP instead.";
