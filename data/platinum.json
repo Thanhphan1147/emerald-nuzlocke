@@ -35821,6 +35821,14 @@
         "grass",
         "ice"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 92,
+        "def": 75,
+        "spa": 92,
+        "spd": 85,
+        "spe": 60
+      },
       "familyId": 239,
       "family": [
         "snover",
@@ -35900,6 +35908,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 25,
+        "atk": 20,
+        "def": 15,
+        "spa": 105,
+        "spd": 55,
+        "spe": 90
+      },
       "familyId": 27,
       "family": [
         "abra",
@@ -35919,6 +35935,14 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 130,
+        "def": 60,
+        "spa": 75,
+        "spd": 60,
+        "spe": 75
+      },
       "familyId": 185,
       "family": [
         "absol"
@@ -36005,6 +36029,14 @@
         "rock",
         "flying"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 105,
+        "def": 65,
+        "spa": 60,
+        "spd": 75,
+        "spe": 130
+      },
       "familyId": 71,
       "family": [
         "aerodactyl"
@@ -36083,6 +36115,14 @@
         "steel",
         "rock"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 180,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
       "familyId": 151,
       "family": [
         "aron",
@@ -36171,6 +36211,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 70,
+        "def": 55,
+        "spa": 40,
+        "spd": 55,
+        "spe": 85
+      },
       "familyId": 93,
       "family": [
         "aipom",
@@ -36241,6 +36289,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 50,
+        "def": 45,
+        "spa": 135,
+        "spd": 95,
+        "spe": 120
+      },
       "familyId": 27,
       "family": [
         "abra",
@@ -36317,6 +36373,14 @@
         "dragon",
         "flying"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 70,
+        "def": 90,
+        "spa": 70,
+        "spd": 105,
+        "spe": 80
+      },
       "familyId": 168,
       "family": [
         "swablu",
@@ -36408,6 +36472,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 100,
+        "def": 66,
+        "spa": 60,
+        "spd": 66,
+        "spe": 115
+      },
       "familyId": 93,
       "family": [
         "aipom",
@@ -36491,6 +36563,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 75,
+        "def": 85,
+        "spa": 115,
+        "spd": 90,
+        "spe": 55
+      },
       "familyId": 89,
       "family": [
         "mareep",
@@ -36576,6 +36656,14 @@
         "rock",
         "bug"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 95,
+        "def": 50,
+        "spa": 40,
+        "spd": 50,
+        "spe": 75
+      },
       "familyId": 177,
       "family": [
         "anorith",
@@ -36638,6 +36726,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 95,
+        "def": 69,
+        "spa": 65,
+        "spd": 79,
+        "spe": 80
+      },
       "familyId": 9,
       "family": [
         "ekans",
@@ -36737,6 +36833,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 110,
+        "def": 80,
+        "spa": 100,
+        "spd": 80,
+        "spe": 95
+      },
       "familyId": 25,
       "family": [
         "growlithe",
@@ -36780,6 +36884,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 120,
+        "atk": 120,
+        "def": 120,
+        "spa": 120,
+        "spd": 120,
+        "spe": 120
+      },
       "familyId": 254,
       "family": [
         "arceus"
@@ -36850,6 +36962,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 70,
+        "spe": 40
+      },
       "familyId": 85,
       "family": [
         "spinarak",
@@ -36938,6 +37058,14 @@
         "rock",
         "bug"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 100,
+        "spa": 70,
+        "spd": 80,
+        "spe": 45
+      },
       "familyId": 177,
       "family": [
         "anorith",
@@ -37014,6 +37142,14 @@
         "steel",
         "rock"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 70,
+        "def": 100,
+        "spa": 40,
+        "spd": 40,
+        "spe": 30
+      },
       "familyId": 151,
       "family": [
         "aron",
@@ -37085,6 +37221,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 70,
+        "spa": 125,
+        "spd": 70,
+        "spe": 115
+      },
       "familyId": 243,
       "family": [
         "azelf"
@@ -37146,6 +37290,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 50,
+        "def": 80,
+        "spa": 60,
+        "spd": 80,
+        "spe": 50
+      },
       "familyId": 90,
       "family": [
         "azurill",
@@ -37222,6 +37374,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 20,
+        "def": 40,
+        "spa": 20,
+        "spd": 40,
+        "spe": 20
+      },
       "familyId": 90,
       "family": [
         "azurill",
@@ -37261,6 +37421,14 @@
       "types": [
         "dragon"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 75,
+        "def": 60,
+        "spa": 40,
+        "spd": 30,
+        "spe": 50
+      },
       "familyId": 191,
       "family": [
         "bagon",
@@ -37325,6 +37493,14 @@
         "ground",
         "psychic"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 40,
+        "def": 55,
+        "spa": 40,
+        "spd": 70,
+        "spe": 55
+      },
       "familyId": 175,
       "family": [
         "baltoy",
@@ -37395,6 +37571,14 @@
       "types": [
         "ghost"
       ],
+      "stats": {
+        "hp": 64,
+        "atk": 115,
+        "def": 65,
+        "spa": 83,
+        "spd": 63,
+        "spe": 65
+      },
       "familyId": 181,
       "family": [
         "shuppet",
@@ -37483,6 +37667,14 @@
         "water",
         "ground"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 48,
+        "def": 43,
+        "spa": 46,
+        "spd": 41,
+        "spe": 60
+      },
       "familyId": 173,
       "family": [
         "barboach",
@@ -37554,6 +37746,14 @@
         "rock",
         "steel"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 52,
+        "def": 168,
+        "spa": 47,
+        "spd": 138,
+        "spe": 30
+      },
       "familyId": 212,
       "family": [
         "shieldon",
@@ -37630,6 +37830,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 70,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 65
+      },
       "familyId": 135,
       "family": [
         "wurmple",
@@ -37697,6 +37905,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 40,
+        "spa": 45,
+        "spd": 80,
+        "spe": 75
+      },
       "familyId": 5,
       "family": [
         "weedle",
@@ -37766,6 +37982,14 @@
         "steel",
         "psychic"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 55,
+        "def": 80,
+        "spa": 35,
+        "spd": 60,
+        "spe": 30
+      },
       "familyId": 192,
       "family": [
         "beldum",
@@ -37785,6 +38009,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 80,
+        "def": 95,
+        "spa": 90,
+        "spd": 100,
+        "spe": 50
+      },
       "familyId": 18,
       "family": [
         "oddish",
@@ -37835,6 +38067,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 75,
+        "def": 35,
+        "spa": 70,
+        "spd": 30,
+        "spe": 40
+      },
       "familyId": 29,
       "family": [
         "bellsprout",
@@ -37903,6 +38143,14 @@
         "normal",
         "water"
       ],
+      "stats": {
+        "hp": 79,
+        "atk": 85,
+        "def": 60,
+        "spa": 55,
+        "spd": 60,
+        "spe": 71
+      },
       "familyId": 207,
       "family": [
         "bidoof",
@@ -37978,6 +38226,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 59,
+        "atk": 45,
+        "def": 40,
+        "spa": 35,
+        "spd": 40,
+        "spe": 31
+      },
       "familyId": 207,
       "family": [
         "bidoof",
@@ -38040,6 +38296,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 255,
+        "atk": 10,
+        "def": 10,
+        "spa": 75,
+        "spd": 135,
+        "spe": 55
+      },
       "familyId": 51,
       "family": [
         "happiny",
@@ -38116,6 +38380,14 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 80,
+        "def": 95,
+        "spa": 10,
+        "spd": 45,
+        "spe": 10
+      },
       "familyId": 91,
       "family": [
         "bonsly",
@@ -38183,6 +38455,14 @@
         "grass",
         "fighting"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 130,
+        "def": 80,
+        "spa": 60,
+        "spd": 60,
+        "spe": 70
+      },
       "familyId": 142,
       "family": [
         "shroomish",
@@ -38267,6 +38547,14 @@
         "steel",
         "psychic"
       ],
+      "stats": {
+        "hp": 67,
+        "atk": 89,
+        "def": 116,
+        "spa": 79,
+        "spd": 116,
+        "spe": 33
+      },
       "familyId": 224,
       "family": [
         "bronzor",
@@ -38359,6 +38647,14 @@
         "steel",
         "psychic"
       ],
+      "stats": {
+        "hp": 57,
+        "atk": 24,
+        "def": 86,
+        "spa": 24,
+        "spd": 86,
+        "spe": 23
+      },
       "familyId": 224,
       "family": [
         "bronzor",
@@ -38426,6 +38722,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 30,
+        "def": 35,
+        "spa": 50,
+        "spd": 70,
+        "spe": 55
+      },
       "familyId": 158,
       "family": [
         "budew",
@@ -38465,6 +38769,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 65,
+        "def": 35,
+        "spa": 60,
+        "spd": 30,
+        "spe": 85
+      },
       "familyId": 216,
       "family": [
         "buizel",
@@ -38523,6 +38835,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 66,
+        "def": 44,
+        "spa": 44,
+        "spd": 56,
+        "spe": 85
+      },
       "familyId": 220,
       "family": [
         "buneary",
@@ -38593,6 +38913,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 29,
+        "def": 45,
+        "spa": 29,
+        "spd": 45,
+        "spe": 36
+      },
       "familyId": 213,
       "family": [
         "burmy",
@@ -38625,6 +38953,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 45,
+        "def": 50,
+        "spa": 90,
+        "spd": 80,
+        "spe": 70
+      },
       "familyId": 4,
       "family": [
         "caterpie",
@@ -38701,6 +39037,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 40,
+        "spa": 85,
+        "spd": 40,
+        "spe": 35
+      },
       "familyId": 167,
       "family": [
         "cacnea",
@@ -38780,6 +39124,14 @@
         "grass",
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 115,
+        "def": 60,
+        "spa": 115,
+        "spd": 60,
+        "spe": 55
+      },
       "familyId": 167,
       "family": [
         "cacnea",
@@ -38876,6 +39228,14 @@
         "fire",
         "ground"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 105,
+        "spd": 75,
+        "spe": 40
+      },
       "familyId": 162,
       "family": [
         "numel",
@@ -38955,6 +39315,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 74,
+        "atk": 100,
+        "def": 72,
+        "spa": 90,
+        "spd": 72,
+        "spe": 46
+      },
       "familyId": 236,
       "family": [
         "carnivine"
@@ -39021,6 +39389,14 @@
         "water",
         "dark"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 90,
+        "def": 20,
+        "spa": 65,
+        "spd": 20,
+        "spe": 65
+      },
       "familyId": 160,
       "family": [
         "carvanha",
@@ -39087,6 +39463,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 35,
+        "def": 55,
+        "spa": 25,
+        "spd": 25,
+        "spe": 15
+      },
       "familyId": 135,
       "family": [
         "wurmple",
@@ -39117,6 +39501,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 70,
+        "def": 70,
+        "spa": 70,
+        "spd": 70,
+        "spe": 70
+      },
       "familyId": 179,
       "family": [
         "castform"
@@ -39162,6 +39554,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 30,
+        "def": 35,
+        "spa": 20,
+        "spd": 20,
+        "spe": 45
+      },
       "familyId": 4,
       "family": [
         "caterpie",
@@ -39189,6 +39589,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 250,
+        "atk": 5,
+        "def": 5,
+        "spa": 35,
+        "spd": 105,
+        "spe": 50
+      },
       "familyId": 51,
       "family": [
         "happiny",
@@ -39267,6 +39675,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 76,
+        "atk": 65,
+        "def": 45,
+        "spa": 92,
+        "spd": 42,
+        "spe": 91
+      },
       "familyId": 228,
       "family": [
         "chatot"
@@ -39328,6 +39744,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 60,
+        "def": 70,
+        "spa": 87,
+        "spd": 78,
+        "spe": 85
+      },
       "familyId": 217,
       "family": [
         "cherubi",
@@ -39395,6 +39819,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 35,
+        "def": 45,
+        "spa": 62,
+        "spd": 53,
+        "spe": 35
+      },
       "familyId": 217,
       "family": [
         "cherubi",
@@ -39449,6 +39881,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 44,
+        "atk": 58,
+        "def": 44,
+        "spa": 58,
+        "spd": 44,
+        "spe": 61
+      },
       "familyId": 204,
       "family": [
         "chimchar",
@@ -39512,6 +39952,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 50,
+        "def": 80,
+        "spa": 95,
+        "spd": 90,
+        "spe": 65
+      },
       "familyId": 184,
       "family": [
         "chingling",
@@ -39585,6 +40033,14 @@
         "water",
         "electric"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 38,
+        "def": 38,
+        "spa": 56,
+        "spd": 56,
+        "spe": 67
+      },
       "familyId": 86,
       "family": [
         "chinchou",
@@ -39655,6 +40111,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 30,
+        "def": 50,
+        "spa": 65,
+        "spd": 50,
+        "spe": 45
+      },
       "familyId": 184,
       "family": [
         "chingling",
@@ -39694,6 +40158,14 @@
         "ground",
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 70,
+        "def": 105,
+        "spa": 70,
+        "spd": 120,
+        "spe": 75
+      },
       "familyId": 175,
       "family": [
         "baltoy",
@@ -39785,6 +40257,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 70,
+        "def": 73,
+        "spa": 95,
+        "spd": 90,
+        "spe": 60
+      },
       "familyId": 14,
       "family": [
         "cleffa",
@@ -39821,6 +40301,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 45,
+        "def": 48,
+        "spa": 60,
+        "spd": 65,
+        "spe": 35
+      },
       "familyId": 14,
       "family": [
         "cleffa",
@@ -39909,6 +40397,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 25,
+        "def": 28,
+        "spa": 45,
+        "spd": 55,
+        "spe": 15
+      },
       "familyId": 14,
       "family": [
         "cleffa",
@@ -39953,6 +40449,14 @@
         "water",
         "ice"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 95,
+        "def": 180,
+        "spa": 85,
+        "spd": 45,
+        "spe": 70
+      },
       "familyId": 39,
       "family": [
         "shellder",
@@ -40001,6 +40505,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 30,
+        "def": 42,
+        "spa": 30,
+        "spd": 42,
+        "spe": 70
+      },
       "familyId": 214,
       "family": [
         "combee",
@@ -40027,6 +40539,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 43,
+        "atk": 80,
+        "def": 65,
+        "spa": 50,
+        "spd": 35,
+        "spe": 35
+      },
       "familyId": 174,
       "family": [
         "corphish",
@@ -40094,6 +40614,14 @@
         "water",
         "rock"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 55,
+        "def": 95,
+        "spa": 65,
+        "spd": 95,
+        "spe": 35
+      },
       "familyId": 113,
       "family": [
         "corsola"
@@ -40164,6 +40692,14 @@
         "rock",
         "grass"
       ],
+      "stats": {
+        "hp": 86,
+        "atk": 81,
+        "def": 97,
+        "spa": 81,
+        "spd": 107,
+        "spe": 43
+      },
       "familyId": 176,
       "family": [
         "lileep",
@@ -40243,6 +40779,14 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "hp": 67,
+        "atk": 125,
+        "def": 40,
+        "spa": 30,
+        "spd": 30,
+        "spe": 58
+      },
       "familyId": 211,
       "family": [
         "cranidos",
@@ -40302,6 +40846,14 @@
         "water",
         "dark"
       ],
+      "stats": {
+        "hp": 63,
+        "atk": 120,
+        "def": 85,
+        "spa": 90,
+        "spd": 55,
+        "spe": 55
+      },
       "familyId": 174,
       "family": [
         "corphish",
@@ -40390,6 +40942,14 @@
         "poison",
         "fighting"
       ],
+      "stats": {
+        "hp": 48,
+        "atk": 61,
+        "def": 40,
+        "spa": 61,
+        "spd": 40,
+        "spe": 50
+      },
       "familyId": 235,
       "family": [
         "croagunk",
@@ -40461,6 +41021,14 @@
         "poison",
         "flying"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 90,
+        "def": 80,
+        "spa": 70,
+        "spd": 80,
+        "spe": 130
+      },
       "familyId": 17,
       "family": [
         "zubat",
@@ -40541,6 +41109,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 50,
+        "def": 95,
+        "spa": 40,
+        "spd": 50,
+        "spe": 35
+      },
       "familyId": 46,
       "family": [
         "cubone",
@@ -40611,6 +41187,14 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 90,
+        "def": 90,
+        "spa": 135,
+        "spd": 90,
+        "spe": 125
+      },
       "familyId": 252,
       "family": [
         "darkrai"
@@ -40672,6 +41256,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 65,
+        "def": 65,
+        "spa": 55,
+        "spd": 55,
+        "spe": 90
+      },
       "familyId": 148,
       "family": [
         "skitty",
@@ -40708,6 +41300,14 @@
         "ice",
         "flying"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 55,
+        "def": 45,
+        "spa": 65,
+        "spd": 45,
+        "spe": 75
+      },
       "familyId": 115,
       "family": [
         "delibird"
@@ -40726,6 +41326,14 @@
         "water",
         "ice"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 70,
+        "def": 80,
+        "spa": 70,
+        "spd": 95,
+        "spe": 70
+      },
       "familyId": 37,
       "family": [
         "seel",
@@ -40826,6 +41434,14 @@
         "steel",
         "dragon"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 120,
+        "def": 120,
+        "spa": 150,
+        "spd": 100,
+        "spe": 90
+      },
       "familyId": 244,
       "family": [
         "dialga"
@@ -40883,6 +41499,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 10,
+        "atk": 55,
+        "def": 25,
+        "spa": 35,
+        "spd": 45,
+        "spe": 95
+      },
       "familyId": 21,
       "family": [
         "diglett",
@@ -40949,6 +41573,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 48,
+        "atk": 48,
+        "def": 48,
+        "spa": 48,
+        "spd": 48,
+        "spe": 48
+      },
       "familyId": 66,
       "family": [
         "ditto"
@@ -40967,6 +41599,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 110,
+        "def": 70,
+        "spa": 60,
+        "spd": 60,
+        "spe": 110
+      },
       "familyId": 36,
       "family": [
         "doduo",
@@ -41047,6 +41687,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 85,
+        "def": 45,
+        "spa": 35,
+        "spd": 35,
+        "spe": 75
+      },
       "familyId": 36,
       "family": [
         "doduo",
@@ -41109,6 +41757,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 120,
+        "def": 120,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
       "familyId": 119,
       "family": [
         "phanpy",
@@ -41192,6 +41848,14 @@
       "types": [
         "dragon"
       ],
+      "stats": {
+        "hp": 61,
+        "atk": 84,
+        "def": 65,
+        "spa": 70,
+        "spd": 70,
+        "spe": 70
+      },
       "familyId": 76,
       "family": [
         "dratini",
@@ -41273,6 +41937,14 @@
         "dragon",
         "flying"
       ],
+      "stats": {
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
       "familyId": 76,
       "family": [
         "dratini",
@@ -41370,6 +42042,14 @@
         "poison",
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 90,
+        "def": 110,
+        "spa": 60,
+        "spd": 75,
+        "spe": 95
+      },
       "familyId": 234,
       "family": [
         "skorupi",
@@ -41453,6 +42133,14 @@
       "types": [
         "dragon"
       ],
+      "stats": {
+        "hp": 41,
+        "atk": 64,
+        "def": 45,
+        "spa": 50,
+        "spd": 50,
+        "spe": 50
+      },
       "familyId": 76,
       "family": [
         "dratini",
@@ -41521,6 +42209,14 @@
         "ghost",
         "flying"
       ],
+      "stats": {
+        "hp": 150,
+        "atk": 80,
+        "def": 44,
+        "spa": 90,
+        "spd": 54,
+        "spe": 80
+      },
       "familyId": 219,
       "family": [
         "drifloon",
@@ -41601,6 +42297,14 @@
         "ghost",
         "flying"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 50,
+        "def": 34,
+        "spa": 60,
+        "spd": 44,
+        "spe": 70
+      },
       "familyId": 219,
       "family": [
         "drifloon",
@@ -41667,6 +42371,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 48,
+        "def": 45,
+        "spa": 43,
+        "spd": 90,
+        "spe": 42
+      },
       "familyId": 42,
       "family": [
         "drowzee",
@@ -41741,6 +42453,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 100,
+        "def": 50,
+        "spa": 50,
+        "spd": 70,
+        "spe": 120
+      },
       "familyId": 21,
       "family": [
         "diglett",
@@ -41828,6 +42548,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 70,
+        "def": 70,
+        "spa": 65,
+        "spd": 65,
+        "spe": 45
+      },
       "familyId": 103,
       "family": [
         "dunsparce"
@@ -41897,6 +42625,14 @@
       "types": [
         "ghost"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 70,
+        "def": 130,
+        "spa": 60,
+        "spd": 130,
+        "spe": 25
+      },
       "familyId": 182,
       "family": [
         "duskull",
@@ -41997,6 +42733,14 @@
       "types": [
         "ghost"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 100,
+        "def": 135,
+        "spa": 65,
+        "spd": 135,
+        "spe": 45
+      },
       "familyId": 182,
       "family": [
         "duskull",
@@ -42097,6 +42841,14 @@
       "types": [
         "ghost"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 40,
+        "def": 90,
+        "spa": 30,
+        "spd": 90,
+        "spe": 25
+      },
       "familyId": 182,
       "family": [
         "duskull",
@@ -42165,6 +42917,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 70,
+        "spa": 50,
+        "spd": 90,
+        "spe": 65
+      },
       "familyId": 135,
       "family": [
         "wurmple",
@@ -42231,6 +42991,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 55,
+        "def": 50,
+        "spa": 45,
+        "spd": 65,
+        "spe": 55
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -42295,6 +43063,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 60,
+        "def": 44,
+        "spa": 40,
+        "spd": 54,
+        "spe": 55
+      },
       "familyId": 9,
       "family": [
         "ekans",
@@ -42365,6 +43141,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 83,
+        "def": 57,
+        "spa": 95,
+        "spd": 85,
+        "spe": 105
+      },
       "familyId": 60,
       "family": [
         "elekid",
@@ -42437,6 +43221,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 123,
+        "def": 67,
+        "spa": 95,
+        "spd": 85,
+        "spe": 95
+      },
       "familyId": 60,
       "family": [
         "elekid",
@@ -42521,6 +43313,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 40,
+        "spa": 65,
+        "spd": 40,
+        "spe": 65
+      },
       "familyId": 153,
       "family": [
         "electrike",
@@ -42587,6 +43387,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 70,
+        "spa": 80,
+        "spd": 80,
+        "spe": 150
+      },
       "familyId": 44,
       "family": [
         "voltorb",
@@ -42674,6 +43482,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 63,
+        "def": 37,
+        "spa": 65,
+        "spd": 55,
+        "spe": 95
+      },
       "familyId": 60,
       "family": [
         "elekid",
@@ -42738,6 +43554,14 @@
         "water",
         "steel"
       ],
+      "stats": {
+        "hp": 84,
+        "atk": 86,
+        "def": 88,
+        "spa": 111,
+        "spd": 101,
+        "spe": 60
+      },
       "familyId": 205,
       "family": [
         "piplup",
@@ -42826,6 +43650,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 95,
+        "spe": 110
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -42909,6 +43741,14 @@
         "grass",
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 40,
+        "def": 80,
+        "spa": 60,
+        "spd": 45,
+        "spe": 40
+      },
       "familyId": 45,
       "family": [
         "exeggcute",
@@ -42980,6 +43820,14 @@
         "grass",
         "psychic"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 95,
+        "def": 85,
+        "spa": 125,
+        "spd": 75,
+        "spe": 55
+      },
       "familyId": 45,
       "family": [
         "exeggcute",
@@ -43035,6 +43883,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 104,
+        "atk": 91,
+        "def": 63,
+        "spa": 91,
+        "spd": 73,
+        "spe": 68
+      },
       "familyId": 145,
       "family": [
         "whismur",
@@ -43136,6 +43992,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 52,
+        "atk": 90,
+        "def": 55,
+        "spa": 58,
+        "spd": 62,
+        "spe": 60
+      },
       "familyId": 35,
       "family": [
         "farfetchd"
@@ -43214,6 +44078,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 65,
+        "spa": 61,
+        "spd": 61,
+        "spe": 100
+      },
       "familyId": 8,
       "family": [
         "spearow",
@@ -43289,6 +44161,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 15,
+        "def": 20,
+        "spa": 10,
+        "spd": 55,
+        "spe": 80
+      },
       "familyId": 178,
       "family": [
         "feebas",
@@ -43315,6 +44195,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 49,
+        "atk": 49,
+        "def": 56,
+        "spa": 49,
+        "spd": 61,
+        "spe": 66
+      },
       "familyId": 237,
       "family": [
         "finneon",
@@ -43381,6 +44269,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 55,
+        "def": 55,
+        "spa": 80,
+        "spd": 60,
+        "spe": 45
+      },
       "familyId": 89,
       "family": [
         "mareep",
@@ -43453,6 +44349,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 130,
+        "def": 60,
+        "spa": 95,
+        "spd": 110,
+        "spe": 65
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -43534,6 +44438,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 105,
+        "def": 55,
+        "spa": 85,
+        "spd": 50,
+        "spe": 115
+      },
       "familyId": 216,
       "family": [
         "buizel",
@@ -43610,6 +44522,14 @@
         "bug",
         "steel"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 140,
+        "spa": 60,
+        "spd": 60,
+        "spe": 40
+      },
       "familyId": 102,
       "family": [
         "pineco",
@@ -43710,6 +44630,14 @@
         "ice",
         "ghost"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 80,
+        "spd": 70,
+        "spe": 110
+      },
       "familyId": 186,
       "family": [
         "snorunt",
@@ -43791,6 +44719,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 76,
+        "def": 64,
+        "spa": 45,
+        "spd": 55,
+        "spe": 90
+      },
       "familyId": 82,
       "family": [
         "sentret",
@@ -43875,6 +44811,14 @@
         "dragon",
         "ground"
       ],
+      "stats": {
+        "hp": 68,
+        "atk": 90,
+        "def": 65,
+        "spa": 50,
+        "spd": 55,
+        "spe": 82
+      },
       "familyId": 230,
       "family": [
         "gible",
@@ -43940,6 +44884,14 @@
         "psychic",
         "fighting"
       ],
+      "stats": {
+        "hp": 68,
+        "atk": 125,
+        "def": 65,
+        "spa": 65,
+        "spd": 115,
+        "spe": 80
+      },
       "familyId": 140,
       "family": [
         "ralts",
@@ -44035,6 +44987,14 @@
         "dragon",
         "ground"
       ],
+      "stats": {
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
       "familyId": 230,
       "family": [
         "gible",
@@ -44115,6 +45075,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 65,
+        "spa": 125,
+        "spd": 115,
+        "spe": 80
+      },
       "familyId": 140,
       "family": [
         "ralts",
@@ -44205,6 +45173,14 @@
         "ghost",
         "poison"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 35,
+        "def": 30,
+        "spa": 100,
+        "spd": 35,
+        "spe": 80
+      },
       "familyId": 40,
       "family": [
         "gastly",
@@ -44277,6 +45253,14 @@
         "water",
         "ground"
       ],
+      "stats": {
+        "hp": 111,
+        "atk": 83,
+        "def": 68,
+        "spa": 92,
+        "spd": 82,
+        "spe": 39
+      },
       "familyId": 218,
       "family": [
         "shellos",
@@ -44349,6 +45333,14 @@
         "ghost",
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 75,
+        "spe": 110
+      },
       "familyId": 40,
       "family": [
         "gastly",
@@ -44433,6 +45425,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 80,
+        "def": 100,
+        "spa": 30,
+        "spd": 30,
+        "spe": 20
+      },
       "familyId": 31,
       "family": [
         "geodude",
@@ -44501,6 +45501,14 @@
         "dragon",
         "ground"
       ],
+      "stats": {
+        "hp": 58,
+        "atk": 70,
+        "def": 45,
+        "spa": 40,
+        "spd": 45,
+        "spe": 42
+      },
       "familyId": 230,
       "family": [
         "gible",
@@ -44557,6 +45565,14 @@
         "normal",
         "psychic"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 65,
+        "spa": 90,
+        "spd": 65,
+        "spe": 85
+      },
       "familyId": 101,
       "family": [
         "girafarig"
@@ -44635,6 +45651,14 @@
         "ghost",
         "dragon"
       ],
+      "stats": {
+        "hp": 150,
+        "atk": 100,
+        "def": 120,
+        "spa": 100,
+        "spd": 120,
+        "spe": 90
+      },
       "familyId": 248,
       "family": [
         "giratina"
@@ -44693,6 +45717,14 @@
         "ghost",
         "dragon"
       ],
+      "stats": {
+        "hp": 150,
+        "atk": 100,
+        "def": 120,
+        "spa": 100,
+        "spd": 120,
+        "spe": 90
+      },
       "familyId": 248,
       "family": [
         "giratina"
@@ -44750,6 +45782,14 @@
       "types": [
         "ice"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 60,
+        "def": 110,
+        "spa": 130,
+        "spd": 95,
+        "spe": 65
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -44831,6 +45871,14 @@
       "types": [
         "ice"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 80,
+        "spa": 80,
+        "spd": 80,
+        "spe": 80
+      },
       "familyId": 186,
       "family": [
         "snorunt",
@@ -44912,6 +45960,14 @@
         "ground",
         "flying"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 75,
+        "def": 105,
+        "spa": 35,
+        "spd": 65,
+        "spe": 85
+      },
       "familyId": 104,
       "family": [
         "gligar",
@@ -44979,6 +46035,14 @@
         "ground",
         "flying"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 125,
+        "spa": 45,
+        "spd": 75,
+        "spe": 95
+      },
       "familyId": 104,
       "family": [
         "gligar",
@@ -45076,6 +46140,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 70,
+        "spa": 85,
+        "spd": 75,
+        "spe": 40
+      },
       "familyId": 18,
       "family": [
         "oddish",
@@ -45154,6 +46226,14 @@
         "poison",
         "flying"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 80,
+        "def": 70,
+        "spa": 65,
+        "spd": 75,
+        "spe": 90
+      },
       "familyId": 17,
       "family": [
         "zubat",
@@ -45230,6 +46310,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 67,
+        "def": 60,
+        "spa": 35,
+        "spd": 50,
+        "spe": 63
+      },
       "familyId": 55,
       "family": [
         "goldeen",
@@ -45296,6 +46384,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 82,
+        "def": 78,
+        "spa": 95,
+        "spd": 80,
+        "spe": 85
+      },
       "familyId": 23,
       "family": [
         "psyduck",
@@ -45380,6 +46476,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 130,
+        "spa": 55,
+        "spd": 65,
+        "spe": 45
+      },
       "familyId": 31,
       "family": [
         "geodude",
@@ -45459,6 +46563,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 120,
+        "def": 75,
+        "spa": 60,
+        "spd": 60,
+        "spe": 45
+      },
       "familyId": 105,
       "family": [
         "snubbull",
@@ -45539,6 +46651,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 95,
+        "def": 115,
+        "spa": 45,
+        "spd": 45,
+        "spe": 35
+      },
       "familyId": 31,
       "family": [
         "geodude",
@@ -45619,6 +46739,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 50,
+        "spa": 40,
+        "spd": 50,
+        "spe": 25
+      },
       "familyId": 38,
       "family": [
         "grimer",
@@ -45689,6 +46817,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 89,
+        "def": 85,
+        "spa": 55,
+        "spd": 65,
+        "spe": 36
+      },
       "familyId": 203,
       "family": [
         "turtwig",
@@ -45761,6 +46897,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 70,
+        "def": 45,
+        "spa": 70,
+        "spd": 50,
+        "spe": 60
+      },
       "familyId": 25,
       "family": [
         "growlithe",
@@ -45835,6 +46979,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 45,
+        "def": 65,
+        "spa": 90,
+        "spd": 110,
+        "spe": 80
+      },
       "familyId": 164,
       "family": [
         "spoink",
@@ -45922,6 +47074,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 43,
+        "def": 53,
+        "spa": 43,
+        "spd": 53,
+        "spe": 40
+      },
       "familyId": 159,
       "family": [
         "gulpin",
@@ -45993,6 +47153,14 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
+      },
       "familyId": 64,
       "family": [
         "magikarp",
@@ -46056,6 +47224,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 5,
+        "def": 5,
+        "spa": 15,
+        "spd": 65,
+        "spe": 30
+      },
       "familyId": 51,
       "family": [
         "happiny",
@@ -46091,6 +47267,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 144,
+        "atk": 120,
+        "def": 60,
+        "spa": 40,
+        "spd": 60,
+        "spe": 50
+      },
       "familyId": 146,
       "family": [
         "makuhita",
@@ -46187,6 +47371,14 @@
         "ghost",
         "poison"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 50,
+        "def": 45,
+        "spa": 115,
+        "spd": 55,
+        "spe": 95
+      },
       "familyId": 40,
       "family": [
         "gastly",
@@ -46272,6 +47464,14 @@
         "fire",
         "steel"
       ],
+      "stats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 106,
+        "spa": 130,
+        "spd": 106,
+        "spe": 77
+      },
       "familyId": 246,
       "family": [
         "heatran"
@@ -46338,6 +47538,14 @@
         "bug",
         "fighting"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 125,
+        "def": 75,
+        "spa": 40,
+        "spd": 95,
+        "spe": 85
+      },
       "familyId": 108,
       "family": [
         "heracross"
@@ -46407,6 +47615,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 68,
+        "atk": 72,
+        "def": 78,
+        "spa": 38,
+        "spd": 42,
+        "spe": 32
+      },
       "familyId": 233,
       "family": [
         "hippopotas",
@@ -46461,6 +47677,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 108,
+        "atk": 112,
+        "def": 118,
+        "spa": 68,
+        "spd": 72,
+        "spe": 47
+      },
       "familyId": 233,
       "family": [
         "hippopotas",
@@ -46540,6 +47764,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 105,
+        "def": 79,
+        "spa": 35,
+        "spd": 110,
+        "spe": 76
+      },
       "familyId": 47,
       "family": [
         "tyrogue",
@@ -46625,6 +47857,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 120,
+        "def": 53,
+        "spa": 35,
+        "spd": 110,
+        "spe": 87
+      },
       "familyId": 47,
       "family": [
         "tyrogue",
@@ -46710,6 +47950,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 95,
+        "def": 95,
+        "spa": 35,
+        "spd": 110,
+        "spe": 70
+      },
       "familyId": 47,
       "family": [
         "tyrogue",
@@ -46788,6 +48036,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 30,
+        "def": 30,
+        "spa": 36,
+        "spd": 56,
+        "spe": 50
+      },
       "familyId": 83,
       "family": [
         "hoothoot",
@@ -46863,6 +48119,14 @@
         "grass",
         "flying"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 35,
+        "def": 40,
+        "spa": 35,
+        "spd": 55,
+        "spe": 50
+      },
       "familyId": 92,
       "family": [
         "hoppip",
@@ -46942,6 +48206,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 40,
+        "def": 70,
+        "spa": 70,
+        "spd": 25,
+        "spe": 60
+      },
       "familyId": 54,
       "family": [
         "horsea",
@@ -47006,6 +48278,14 @@
         "dark",
         "fire"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 50,
+        "spa": 110,
+        "spd": 80,
+        "spe": 95
+      },
       "familyId": 118,
       "family": [
         "houndour",
@@ -47094,6 +48374,14 @@
         "dark",
         "fire"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 60,
+        "def": 30,
+        "spa": 80,
+        "spd": 50,
+        "spe": 65
+      },
       "familyId": 118,
       "family": [
         "houndour",
@@ -47164,6 +48452,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 73,
+        "def": 70,
+        "spa": 73,
+        "spd": 115,
+        "spe": 67
+      },
       "familyId": 42,
       "family": [
         "drowzee",
@@ -47259,6 +48555,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 30,
+        "def": 15,
+        "spa": 40,
+        "spd": 20,
+        "spe": 15
+      },
       "familyId": 16,
       "family": [
         "igglybuff",
@@ -47298,6 +48602,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 47,
+        "def": 75,
+        "spa": 73,
+        "spd": 85,
+        "spe": 85
+      },
       "familyId": 157,
       "family": [
         "illumise"
@@ -47360,6 +48672,14 @@
         "fire",
         "fighting"
       ],
+      "stats": {
+        "hp": 76,
+        "atk": 104,
+        "def": 71,
+        "spa": 104,
+        "spd": 71,
+        "spe": 108
+      },
       "familyId": 204,
       "family": [
         "chimchar",
@@ -47440,6 +48760,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 115,
+        "atk": 45,
+        "def": 20,
+        "spa": 45,
+        "spd": 25,
+        "spe": 20
+      },
       "familyId": 16,
       "family": [
         "igglybuff",
@@ -47512,6 +48840,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 130
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -47594,6 +48930,14 @@
         "grass",
         "flying"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 55,
+        "def": 70,
+        "spa": 55,
+        "spd": 95,
+        "spe": 110
+      },
       "familyId": 92,
       "family": [
         "hoppip",
@@ -47691,6 +49035,14 @@
         "ice",
         "psychic"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 50,
+        "def": 35,
+        "spa": 115,
+        "spd": 95,
+        "spe": 95
+      },
       "familyId": 59,
       "family": [
         "smoochum",
@@ -47779,6 +49131,14 @@
         "rock",
         "water"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 80,
+        "def": 90,
+        "spa": 55,
+        "spd": 45,
+        "spe": 55
+      },
       "familyId": 70,
       "family": [
         "kabuto",
@@ -47842,6 +49202,14 @@
         "rock",
         "water"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 115,
+        "def": 105,
+        "spa": 65,
+        "spd": 70,
+        "spe": 80
+      },
       "familyId": 70,
       "family": [
         "kabuto",
@@ -47929,6 +49297,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 35,
+        "def": 30,
+        "spa": 120,
+        "spd": 70,
+        "spe": 105
+      },
       "familyId": 27,
       "family": [
         "abra",
@@ -48006,6 +49382,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 25,
+        "def": 50,
+        "spa": 25,
+        "spd": 25,
+        "spe": 35
+      },
       "familyId": 5,
       "family": [
         "weedle",
@@ -48034,6 +49418,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 105,
+        "atk": 95,
+        "def": 80,
+        "spa": 40,
+        "spd": 80,
+        "spe": 90
+      },
       "familyId": 53,
       "family": [
         "kangaskhan"
@@ -48103,6 +49495,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 120,
+        "spe": 40
+      },
       "familyId": 180,
       "family": [
         "kecleon"
@@ -48185,6 +49585,14 @@
         "water",
         "dragon"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 95,
+        "spa": 95,
+        "spd": 95,
+        "spe": 85
+      },
       "familyId": 54,
       "family": [
         "horsea",
@@ -48269,6 +49677,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 130,
+        "def": 115,
+        "spa": 50,
+        "spd": 50,
+        "spe": 75
+      },
       "familyId": 43,
       "family": [
         "krabby",
@@ -48352,6 +49768,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 38,
+        "atk": 35,
+        "def": 35,
+        "spa": 65,
+        "spd": 55,
+        "spe": 50
+      },
       "familyId": 140,
       "family": [
         "ralts",
@@ -48437,6 +49861,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 65,
+        "def": 95,
+        "spa": 60,
+        "spd": 45,
+        "spe": 35
+      },
       "familyId": 49,
       "family": [
         "koffing",
@@ -48503,6 +49935,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 105,
+        "def": 90,
+        "spa": 25,
+        "spd": 25,
+        "spe": 50
+      },
       "familyId": 43,
       "family": [
         "krabby",
@@ -48577,6 +50017,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 37,
+        "atk": 25,
+        "def": 41,
+        "spa": 25,
+        "spd": 41,
+        "spe": 25
+      },
       "familyId": 208,
       "family": [
         "kricketot",
@@ -48603,6 +50051,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 77,
+        "atk": 85,
+        "def": 51,
+        "spa": 55,
+        "spd": 51,
+        "spe": 65
+      },
       "familyId": 208,
       "family": [
         "kricketot",
@@ -48675,6 +50131,14 @@
         "steel",
         "rock"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 140,
+        "spa": 50,
+        "spd": 50,
+        "spe": 40
+      },
       "familyId": 151,
       "family": [
         "aron",
@@ -48764,6 +50228,14 @@
         "water",
         "electric"
       ],
+      "stats": {
+        "hp": 125,
+        "atk": 58,
+        "def": 58,
+        "spa": 76,
+        "spd": 76,
+        "spe": 67
+      },
       "familyId": 86,
       "family": [
         "chinchou",
@@ -48856,6 +50328,14 @@
         "water",
         "ice"
       ],
+      "stats": {
+        "hp": 130,
+        "atk": 85,
+        "def": 80,
+        "spa": 85,
+        "spd": 95,
+        "spe": 60
+      },
       "familyId": 65,
       "family": [
         "lapras"
@@ -48930,6 +50410,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 64,
+        "def": 50,
+        "spa": 45,
+        "spd": 50,
+        "spe": 41
+      },
       "familyId": 126,
       "family": [
         "larvitar",
@@ -48997,6 +50485,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 110,
+        "def": 130,
+        "spa": 60,
+        "spd": 65,
+        "spe": 95
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -49079,6 +50575,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 35,
+        "def": 50,
+        "spa": 55,
+        "spd": 110,
+        "spe": 85
+      },
       "familyId": 84,
       "family": [
         "ledyba",
@@ -49159,6 +50663,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 20,
+        "def": 30,
+        "spa": 40,
+        "spd": 80,
+        "spe": 55
+      },
       "familyId": 84,
       "family": [
         "ledyba",
@@ -49225,6 +50737,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 110,
+        "atk": 85,
+        "def": 95,
+        "spa": 80,
+        "spd": 95,
+        "spe": 50
+      },
       "familyId": 48,
       "family": [
         "lickitung",
@@ -49304,6 +50824,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 55,
+        "def": 75,
+        "spa": 60,
+        "spd": 75,
+        "spe": 30
+      },
       "familyId": 48,
       "family": [
         "lickitung",
@@ -49375,6 +50903,14 @@
         "rock",
         "grass"
       ],
+      "stats": {
+        "hp": 66,
+        "atk": 41,
+        "def": 77,
+        "spa": 61,
+        "spd": 87,
+        "spe": 23
+      },
       "familyId": 176,
       "family": [
         "lileep",
@@ -49441,6 +50977,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 78,
+        "atk": 70,
+        "def": 61,
+        "spa": 50,
+        "spd": 61,
+        "spe": 100
+      },
       "familyId": 134,
       "family": [
         "zigzagoon",
@@ -49525,6 +51069,14 @@
         "water",
         "grass"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 50,
+        "spa": 60,
+        "spd": 70,
+        "spe": 50
+      },
       "familyId": 136,
       "family": [
         "lotad",
@@ -49589,6 +51141,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 76,
+        "def": 84,
+        "spa": 54,
+        "spd": 96,
+        "spe": 105
+      },
       "familyId": 220,
       "family": [
         "buneary",
@@ -49673,6 +51233,14 @@
         "water",
         "grass"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 30,
+        "def": 30,
+        "spa": 40,
+        "spd": 50,
+        "spe": 30
+      },
       "familyId": 136,
       "family": [
         "lotad",
@@ -49732,6 +51300,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 84,
+        "atk": 71,
+        "def": 43,
+        "spa": 71,
+        "spd": 43,
+        "spe": 48
+      },
       "familyId": 145,
       "family": [
         "whismur",
@@ -49813,6 +51389,14 @@
         "fighting",
         "steel"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 70,
+        "spa": 115,
+        "spd": 70,
+        "spe": 90
+      },
       "familyId": 232,
       "family": [
         "riolu",
@@ -49898,6 +51482,14 @@
         "water",
         "grass"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 70,
+        "def": 70,
+        "spa": 90,
+        "spd": 100,
+        "spe": 70
+      },
       "familyId": 136,
       "family": [
         "lotad",
@@ -49934,6 +51526,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 69,
+        "atk": 69,
+        "def": 76,
+        "spa": 69,
+        "spd": 86,
+        "spe": 91
+      },
       "familyId": 237,
       "family": [
         "finneon",
@@ -50014,6 +51614,14 @@
         "rock",
         "psychic"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 55,
+        "def": 65,
+        "spa": 95,
+        "spd": 85,
+        "spe": 70
+      },
       "familyId": 171,
       "family": [
         "lunatone"
@@ -50079,6 +51687,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 43,
+        "atk": 30,
+        "def": 55,
+        "spa": 40,
+        "spd": 65,
+        "spe": 97
+      },
       "familyId": 190,
       "family": [
         "luvdisc"
@@ -50144,6 +51760,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 49,
+        "spa": 60,
+        "spd": 49,
+        "spe": 60
+      },
       "familyId": 209,
       "family": [
         "shinx",
@@ -50212,6 +51836,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 79,
+        "spa": 95,
+        "spd": 79,
+        "spe": 70
+      },
       "familyId": 209,
       "family": [
         "shinx",
@@ -50284,6 +51916,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 130,
+        "def": 80,
+        "spa": 65,
+        "spd": 85,
+        "spe": 55
+      },
       "familyId": 28,
       "family": [
         "machop",
@@ -50359,6 +51999,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 70,
+        "spa": 50,
+        "spd": 60,
+        "spe": 45
+      },
       "familyId": 28,
       "family": [
         "machop",
@@ -50435,6 +52083,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 50,
+        "spa": 35,
+        "spd": 35,
+        "spe": 35
+      },
       "familyId": 28,
       "family": [
         "machop",
@@ -50502,6 +52158,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 75,
+        "def": 37,
+        "spa": 70,
+        "spd": 55,
+        "spe": 83
+      },
       "familyId": 61,
       "family": [
         "magby",
@@ -50566,6 +52230,14 @@
         "fire",
         "rock"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 120,
+        "spa": 90,
+        "spd": 80,
+        "spe": 30
+      },
       "familyId": 111,
       "family": [
         "slugma",
@@ -50645,6 +52317,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 10,
+        "def": 55,
+        "spa": 15,
+        "spd": 20,
+        "spe": 80
+      },
       "familyId": 64,
       "family": [
         "magikarp",
@@ -50671,6 +52351,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 95,
+        "def": 57,
+        "spa": 100,
+        "spd": 85,
+        "spe": 93
+      },
       "familyId": 61,
       "family": [
         "magby",
@@ -50743,6 +52431,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 67,
+        "spa": 125,
+        "spd": 95,
+        "spe": 83
+      },
       "familyId": 61,
       "family": [
         "magby",
@@ -50828,6 +52524,14 @@
         "electric",
         "steel"
       ],
+      "stats": {
+        "hp": 25,
+        "atk": 35,
+        "def": 70,
+        "spa": 95,
+        "spd": 55,
+        "spe": 45
+      },
       "familyId": 34,
       "family": [
         "magnemite",
@@ -50904,6 +52608,14 @@
         "electric",
         "steel"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 60,
+        "def": 95,
+        "spa": 120,
+        "spd": 70,
+        "spe": 70
+      },
       "familyId": 34,
       "family": [
         "magnemite",
@@ -50997,6 +52709,14 @@
         "electric",
         "steel"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 70,
+        "def": 115,
+        "spa": 130,
+        "spd": 90,
+        "spe": 60
+      },
       "familyId": 34,
       "family": [
         "magnemite",
@@ -51093,6 +52813,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 72,
+        "atk": 60,
+        "def": 30,
+        "spa": 20,
+        "spd": 30,
+        "spe": 25
+      },
       "familyId": 146,
       "family": [
         "makuhita",
@@ -51172,6 +52900,14 @@
         "ice",
         "ground"
       ],
+      "stats": {
+        "hp": 110,
+        "atk": 130,
+        "def": 80,
+        "spa": 70,
+        "spd": 60,
+        "spe": 80
+      },
       "familyId": 112,
       "family": [
         "swinub",
@@ -51264,6 +53000,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 75,
+        "def": 60,
+        "spa": 105,
+        "spd": 60,
+        "spe": 105
+      },
       "familyId": 153,
       "family": [
         "electrike",
@@ -51351,6 +53095,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 80,
+        "def": 35,
+        "spa": 35,
+        "spd": 45,
+        "spe": 70
+      },
       "familyId": 24,
       "family": [
         "mankey",
@@ -51426,6 +53178,14 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 40,
+        "def": 70,
+        "spa": 80,
+        "spd": 140,
+        "spe": 70
+      },
       "familyId": 116,
       "family": [
         "mantyke",
@@ -51517,6 +53277,14 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 20,
+        "def": 50,
+        "spa": 60,
+        "spd": 120,
+        "spe": 50
+      },
       "familyId": 116,
       "family": [
         "mantyke",
@@ -51583,6 +53351,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 40,
+        "def": 40,
+        "spa": 65,
+        "spd": 45,
+        "spe": 35
+      },
       "familyId": 89,
       "family": [
         "mareep",
@@ -51642,6 +53418,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 20,
+        "def": 50,
+        "spa": 20,
+        "spd": 50,
+        "spe": 40
+      },
       "familyId": 90,
       "family": [
         "azurill",
@@ -51706,6 +53490,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 80,
+        "def": 110,
+        "spa": 50,
+        "spd": 80,
+        "spe": 45
+      },
       "familyId": 46,
       "family": [
         "cubone",
@@ -51794,6 +53586,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 60,
+        "def": 62,
+        "spa": 100,
+        "spd": 82,
+        "spe": 80
+      },
       "familyId": 141,
       "family": [
         "surskit",
@@ -51873,6 +53673,14 @@
       "types": [
         "steel"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 85,
+        "spa": 55,
+        "spd": 55,
+        "spe": 50
+      },
       "familyId": 150,
       "family": [
         "mawile"
@@ -51943,6 +53751,14 @@
         "fighting",
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 60,
+        "def": 75,
+        "spa": 60,
+        "spd": 75,
+        "spe": 80
+      },
       "familyId": 152,
       "family": [
         "meditite",
@@ -52043,6 +53859,14 @@
         "fighting",
         "psychic"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 40,
+        "def": 55,
+        "spa": 40,
+        "spd": 55,
+        "spe": 60
+      },
       "familyId": 152,
       "family": [
         "meditite",
@@ -52113,6 +53937,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 35,
+        "spa": 40,
+        "spd": 40,
+        "spe": 90
+      },
       "familyId": 22,
       "family": [
         "meowth",
@@ -52188,6 +54020,14 @@
         "steel",
         "psychic"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 135,
+        "def": 130,
+        "spa": 95,
+        "spd": 90,
+        "spe": 70
+      },
       "familyId": 192,
       "family": [
         "beldum",
@@ -52273,6 +54113,14 @@
         "steel",
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 75,
+        "def": 100,
+        "spa": 55,
+        "spd": 80,
+        "spe": 50
+      },
       "familyId": 192,
       "family": [
         "beldum",
@@ -52353,6 +54201,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 20,
+        "def": 55,
+        "spa": 25,
+        "spd": 25,
+        "spe": 30
+      },
       "familyId": 4,
       "family": [
         "caterpie",
@@ -52381,6 +54237,14 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 60,
+        "spe": 70
+      },
       "familyId": 133,
       "family": [
         "poochyena",
@@ -52468,6 +54332,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 60,
+        "def": 79,
+        "spa": 100,
+        "spd": 125,
+        "spe": 81
+      },
       "familyId": 178,
       "family": [
         "feebas",
@@ -52543,6 +54415,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 80,
+        "def": 105,
+        "spa": 40,
+        "spd": 70,
+        "spe": 100
+      },
       "familyId": 122,
       "family": [
         "miltank"
@@ -52608,6 +54488,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 25,
+        "def": 45,
+        "spa": 70,
+        "spd": 90,
+        "spe": 60
+      },
       "familyId": 57,
       "family": [
         "mime-jr",
@@ -52694,6 +54582,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 40,
+        "def": 50,
+        "spa": 75,
+        "spd": 85,
+        "spe": 95
+      },
       "familyId": 155,
       "family": [
         "minun"
@@ -52772,6 +54668,14 @@
         "fire",
         "fighting"
       ],
+      "stats": {
+        "hp": 64,
+        "atk": 78,
+        "def": 52,
+        "spa": 78,
+        "spd": 52,
+        "spe": 81
+      },
       "familyId": 204,
       "family": [
         "chimchar",
@@ -52849,6 +54753,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 94,
+        "def": 50,
+        "spa": 94,
+        "spd": 50,
+        "spe": 66
+      },
       "familyId": 213,
       "family": [
         "burmy",
@@ -52922,6 +54834,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 65,
+        "spa": 100,
+        "spd": 120,
+        "spe": 90
+      },
       "familyId": 57,
       "family": [
         "mime-jr",
@@ -53021,6 +54941,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 105,
+        "atk": 105,
+        "def": 75,
+        "spa": 65,
+        "spd": 100,
+        "spe": 50
+      },
       "familyId": 38,
       "family": [
         "grimer",
@@ -53104,6 +55032,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 135,
+        "atk": 85,
+        "def": 40,
+        "spa": 40,
+        "spd": 85,
+        "spe": 5
+      },
       "familyId": 72,
       "family": [
         "munchlax",
@@ -53179,6 +55115,14 @@
         "psychic",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 50,
+        "def": 45,
+        "spa": 70,
+        "spd": 45,
+        "spe": 70
+      },
       "familyId": 88,
       "family": [
         "natu",
@@ -53254,6 +55198,14 @@
         "poison",
         "ground"
       ],
+      "stats": {
+        "hp": 81,
+        "atk": 102,
+        "def": 77,
+        "spa": 85,
+        "spd": 75,
+        "spe": 85
+      },
       "familyId": 13,
       "family": [
         "nidoran-m",
@@ -53303,6 +55255,14 @@
         "poison",
         "ground"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 92,
+        "def": 87,
+        "spa": 75,
+        "spd": 85,
+        "spe": 76
+      },
       "familyId": 12,
       "family": [
         "nidoran-f",
@@ -53351,6 +55311,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 47,
+        "def": 52,
+        "spa": 40,
+        "spd": 40,
+        "spe": 41
+      },
       "familyId": 12,
       "family": [
         "nidoran-f",
@@ -53418,6 +55386,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 46,
+        "atk": 57,
+        "def": 40,
+        "spa": 40,
+        "spd": 40,
+        "spe": 50
+      },
       "familyId": 13,
       "family": [
         "nidoran-m",
@@ -53485,6 +55461,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 62,
+        "def": 67,
+        "spa": 55,
+        "spd": 55,
+        "spe": 56
+      },
       "familyId": 12,
       "family": [
         "nidoran-f",
@@ -53557,6 +55541,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 61,
+        "atk": 72,
+        "def": 57,
+        "spa": 55,
+        "spd": 55,
+        "spe": 65
+      },
       "familyId": 13,
       "family": [
         "nidoran-m",
@@ -53630,6 +55622,14 @@
         "bug",
         "ground"
       ],
+      "stats": {
+        "hp": 31,
+        "atk": 45,
+        "def": 90,
+        "spa": 30,
+        "spd": 30,
+        "spe": 40
+      },
       "familyId": 144,
       "family": [
         "nincada",
@@ -53685,6 +55685,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 73,
+        "atk": 76,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 100
+      },
       "familyId": 15,
       "family": [
         "vulpix",
@@ -53725,6 +55733,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 61,
+        "atk": 90,
+        "def": 45,
+        "spa": 50,
+        "spd": 50,
+        "spe": 160
+      },
       "familyId": 144,
       "family": [
         "nincada",
@@ -53814,6 +55830,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 50,
+        "def": 50,
+        "spa": 86,
+        "spd": 96,
+        "spe": 70
+      },
       "familyId": 83,
       "family": [
         "hoothoot",
@@ -53901,6 +55925,14 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 45,
+        "def": 135,
+        "spa": 45,
+        "spd": 90,
+        "spe": 30
+      },
       "familyId": 147,
       "family": [
         "nosepass",
@@ -53972,6 +56004,14 @@
         "fire",
         "ground"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 60,
+        "def": 40,
+        "spa": 65,
+        "spd": 45,
+        "spe": 35
+      },
       "familyId": 162,
       "family": [
         "numel",
@@ -54035,6 +56075,14 @@
         "grass",
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 70,
+        "def": 40,
+        "spa": 60,
+        "spd": 40,
+        "spe": 60
+      },
       "familyId": 137,
       "family": [
         "seedot",
@@ -54099,6 +56147,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 105,
+        "def": 75,
+        "spa": 105,
+        "spd": 75,
+        "spe": 45
+      },
       "familyId": 114,
       "family": [
         "remoraid",
@@ -54187,6 +56243,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 50,
+        "def": 55,
+        "spa": 75,
+        "spd": 65,
+        "spe": 30
+      },
       "familyId": 18,
       "family": [
         "oddish",
@@ -54252,6 +56316,14 @@
         "rock",
         "water"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 40,
+        "def": 100,
+        "spa": 90,
+        "spd": 55,
+        "spe": 35
+      },
       "familyId": 69,
       "family": [
         "omanyte",
@@ -54319,6 +56391,14 @@
         "rock",
         "water"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 60,
+        "def": 125,
+        "spa": 115,
+        "spd": 70,
+        "spe": 55
+      },
       "familyId": 69,
       "family": [
         "omanyte",
@@ -54399,6 +56479,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 45,
+        "def": 160,
+        "spa": 30,
+        "spd": 45,
+        "spe": 70
+      },
       "familyId": 41,
       "family": [
         "onix",
@@ -54481,6 +56569,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 45,
+        "def": 70,
+        "spa": 45,
+        "spd": 90,
+        "spe": 95
+      },
       "familyId": 215,
       "family": [
         "pachirisu"
@@ -54539,6 +56635,14 @@
         "water",
         "dragon"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 120,
+        "def": 100,
+        "spa": 150,
+        "spd": 120,
+        "spe": 100
+      },
       "familyId": 245,
       "family": [
         "palkia"
@@ -54597,6 +56701,14 @@
         "bug",
         "grass"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 70,
+        "def": 55,
+        "spa": 45,
+        "spd": 55,
+        "spe": 25
+      },
       "familyId": 19,
       "family": [
         "paras",
@@ -54652,6 +56764,14 @@
         "bug",
         "grass"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 95,
+        "def": 80,
+        "spa": 60,
+        "spd": 80,
+        "spe": 30
+      },
       "familyId": 19,
       "family": [
         "paras",
@@ -54728,6 +56848,14 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 100,
+        "spa": 95,
+        "spd": 70,
+        "spe": 65
+      },
       "familyId": 139,
       "family": [
         "wingull",
@@ -54815,6 +56943,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 70,
+        "def": 60,
+        "spa": 65,
+        "spd": 65,
+        "spe": 115
+      },
       "familyId": 22,
       "family": [
         "meowth",
@@ -54906,6 +57042,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 60,
+        "def": 60,
+        "spa": 40,
+        "spd": 40,
+        "spe": 40
+      },
       "familyId": 119,
       "family": [
         "phanpy",
@@ -54972,6 +57116,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 40,
+        "def": 15,
+        "spa": 35,
+        "spd": 35,
+        "spe": 60
+      },
       "familyId": 10,
       "family": [
         "pichu",
@@ -55012,6 +57164,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 83,
+        "atk": 80,
+        "def": 75,
+        "spa": 70,
+        "spd": 70,
+        "spe": 101
+      },
       "familyId": 6,
       "family": [
         "pidgey",
@@ -55097,6 +57257,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 63,
+        "atk": 60,
+        "def": 55,
+        "spa": 50,
+        "spd": 50,
+        "spe": 71
+      },
       "familyId": 6,
       "family": [
         "pidgey",
@@ -55178,6 +57346,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 40,
+        "spa": 35,
+        "spd": 35,
+        "spe": 56
+      },
       "familyId": 6,
       "family": [
         "pidgey",
@@ -55245,6 +57421,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 55,
+        "def": 40,
+        "spa": 50,
+        "spd": 50,
+        "spe": 90
+      },
       "familyId": 10,
       "family": [
         "pichu",
@@ -55318,6 +57502,14 @@
         "ice",
         "ground"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 100,
+        "def": 80,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
       "familyId": 112,
       "family": [
         "swinub",
@@ -55410,6 +57602,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 65,
+        "def": 90,
+        "spa": 35,
+        "spd": 35,
+        "spe": 15
+      },
       "familyId": 102,
       "family": [
         "pineco",
@@ -55480,6 +57680,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 125,
+        "def": 100,
+        "spa": 55,
+        "spd": 70,
+        "spe": 85
+      },
       "familyId": 62,
       "family": [
         "pinsir"
@@ -55549,6 +57757,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 53,
+        "atk": 51,
+        "def": 53,
+        "spa": 61,
+        "spd": 56,
+        "spe": 40
+      },
       "familyId": 205,
       "family": [
         "piplup",
@@ -55616,6 +57832,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 40,
+        "spa": 85,
+        "spd": 75,
+        "spe": 95
+      },
       "familyId": 154,
       "family": [
         "plusle"
@@ -55693,6 +57917,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 75,
+        "def": 75,
+        "spa": 90,
+        "spd": 100,
+        "spe": 70
+      },
       "familyId": 26,
       "family": [
         "poliwag",
@@ -55742,6 +57974,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 50,
+        "def": 40,
+        "spa": 40,
+        "spd": 40,
+        "spe": 90
+      },
       "familyId": 26,
       "family": [
         "poliwag",
@@ -55810,6 +58050,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 65,
+        "spa": 50,
+        "spd": 50,
+        "spe": 90
+      },
       "familyId": 26,
       "family": [
         "poliwag",
@@ -55892,6 +58140,14 @@
         "water",
         "fighting"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 95,
+        "def": 95,
+        "spa": 70,
+        "spd": 90,
+        "spe": 70
+      },
       "familyId": 26,
       "family": [
         "poliwag",
@@ -55937,6 +58193,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 55,
+        "spa": 65,
+        "spd": 65,
+        "spe": 90
+      },
       "familyId": 32,
       "family": [
         "ponyta",
@@ -55999,6 +58263,14 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 55,
+        "def": 35,
+        "spa": 30,
+        "spd": 30,
+        "spe": 35
+      },
       "familyId": 133,
       "family": [
         "poochyena",
@@ -56069,6 +58341,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 60,
+        "def": 70,
+        "spa": 85,
+        "spd": 75,
+        "spe": 40
+      },
       "familyId": 68,
       "family": [
         "porygon",
@@ -56144,6 +58424,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 80,
+        "def": 70,
+        "spa": 135,
+        "spd": 75,
+        "spe": 90
+      },
       "familyId": 68,
       "family": [
         "porygon",
@@ -56232,6 +58520,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 80,
+        "def": 90,
+        "spa": 105,
+        "spd": 95,
+        "spe": 60
+      },
       "familyId": 68,
       "family": [
         "porygon",
@@ -56316,6 +58612,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 105,
+        "def": 60,
+        "spa": 60,
+        "spd": 70,
+        "spe": 95
+      },
       "familyId": 24,
       "family": [
         "mankey",
@@ -56399,6 +58703,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 64,
+        "atk": 66,
+        "def": 68,
+        "spa": 81,
+        "spd": 76,
+        "spe": 50
+      },
       "familyId": 205,
       "family": [
         "piplup",
@@ -56480,6 +58792,14 @@
         "rock",
         "steel"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 55,
+        "def": 145,
+        "spa": 75,
+        "spd": 150,
+        "spe": 40
+      },
       "familyId": 147,
       "family": [
         "nosepass",
@@ -56575,6 +58895,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 52,
+        "def": 48,
+        "spa": 65,
+        "spd": 50,
+        "spe": 55
+      },
       "familyId": 23,
       "family": [
         "psyduck",
@@ -56642,6 +58970,14 @@
         "rock",
         "ground"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 84,
+        "def": 70,
+        "spa": 65,
+        "spd": 70,
+        "spe": 51
+      },
       "familyId": 126,
       "family": [
         "larvitar",
@@ -56723,6 +59059,14 @@
         "water",
         "ground"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 85,
+        "def": 85,
+        "spa": 65,
+        "spd": 65,
+        "spe": 35
+      },
       "familyId": 96,
       "family": [
         "wooper",
@@ -56799,6 +59143,14 @@
         "water",
         "poison"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 95,
+        "def": 85,
+        "spa": 55,
+        "spd": 55,
+        "spe": 85
+      },
       "familyId": 106,
       "family": [
         "qwilfish"
@@ -56884,6 +59236,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 55,
+        "spa": 90,
+        "spd": 80,
+        "spe": 110
+      },
       "familyId": 10,
       "family": [
         "pichu",
@@ -56920,6 +59280,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 28,
+        "atk": 25,
+        "def": 25,
+        "spa": 45,
+        "spd": 35,
+        "spe": 40
+      },
       "familyId": 140,
       "family": [
         "ralts",
@@ -56988,6 +59356,14 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "hp": 97,
+        "atk": 165,
+        "def": 60,
+        "spa": 65,
+        "spd": 50,
+        "spe": 58
+      },
       "familyId": 211,
       "family": [
         "cranidos",
@@ -57055,6 +59431,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 100,
+        "def": 70,
+        "spa": 80,
+        "spd": 80,
+        "spe": 105
+      },
       "familyId": 32,
       "family": [
         "ponyta",
@@ -57142,6 +59526,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 81,
+        "def": 60,
+        "spa": 50,
+        "spd": 70,
+        "spe": 97
+      },
       "familyId": 7,
       "family": [
         "rattata",
@@ -57229,6 +59621,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 56,
+        "def": 35,
+        "spa": 25,
+        "spd": 35,
+        "spe": 72
+      },
       "familyId": 7,
       "family": [
         "rattata",
@@ -57295,6 +59695,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 110,
+        "atk": 160,
+        "def": 110,
+        "spa": 80,
+        "spd": 110,
+        "spe": 100
+      },
       "familyId": 247,
       "family": [
         "regigigas"
@@ -57353,6 +59761,14 @@
         "water",
         "rock"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 90,
+        "def": 130,
+        "spa": 45,
+        "spd": 65,
+        "spe": 55
+      },
       "familyId": 189,
       "family": [
         "relicanth"
@@ -57418,6 +59834,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 65,
+        "def": 35,
+        "spa": 65,
+        "spd": 35,
+        "spe": 65
+      },
       "familyId": 114,
       "family": [
         "remoraid",
@@ -57477,6 +59901,14 @@
         "ground",
         "rock"
       ],
+      "stats": {
+        "hp": 105,
+        "atk": 130,
+        "def": 120,
+        "spa": 45,
+        "spd": 45,
+        "spe": 40
+      },
       "familyId": 50,
       "family": [
         "rhyhorn",
@@ -57554,6 +59986,14 @@
         "ground",
         "rock"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 85,
+        "def": 95,
+        "spa": 30,
+        "spd": 30,
+        "spe": 25
+      },
       "familyId": 50,
       "family": [
         "rhyhorn",
@@ -57614,6 +60054,14 @@
         "ground",
         "rock"
       ],
+      "stats": {
+        "hp": 115,
+        "atk": 140,
+        "def": 130,
+        "spa": 55,
+        "spd": 55,
+        "spe": 40
+      },
       "familyId": 50,
       "family": [
         "rhyhorn",
@@ -57698,6 +60146,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 70,
+        "def": 40,
+        "spa": 35,
+        "spd": 40,
+        "spe": 60
+      },
       "familyId": 232,
       "family": [
         "riolu",
@@ -57749,6 +60205,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 60,
+        "def": 45,
+        "spa": 100,
+        "spd": 80,
+        "spe": 65
+      },
       "familyId": 158,
       "family": [
         "budew",
@@ -57835,6 +60299,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 70,
+        "def": 65,
+        "spa": 125,
+        "spd": 105,
+        "spe": 90
+      },
       "familyId": 158,
       "family": [
         "budew",
@@ -57876,6 +60348,14 @@
         "electric",
         "ghost"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 50,
+        "def": 77,
+        "spa": 95,
+        "spd": 77,
+        "spe": 91
+      },
       "familyId": 240,
       "family": [
         "rotom"
@@ -57938,6 +60418,14 @@
         "dark",
         "ghost"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 75,
+        "def": 75,
+        "spa": 65,
+        "spd": 65,
+        "spe": 50
+      },
       "familyId": 149,
       "family": [
         "sableye"
@@ -58024,6 +60512,14 @@
         "dragon",
         "flying"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 135,
+        "def": 80,
+        "spa": 110,
+        "spd": 80,
+        "spe": 100
+      },
       "familyId": 191,
       "family": [
         "bagon",
@@ -58120,6 +60616,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 75,
+        "def": 85,
+        "spa": 20,
+        "spd": 30,
+        "spe": 40
+      },
       "familyId": 11,
       "family": [
         "sandshrew",
@@ -58186,6 +60690,14 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 100,
+        "def": 110,
+        "spa": 45,
+        "spd": 55,
+        "spe": 65
+      },
       "familyId": 11,
       "family": [
         "sandshrew",
@@ -58270,6 +60782,14 @@
         "bug",
         "steel"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 130,
+        "def": 100,
+        "spa": 55,
+        "spd": 80,
+        "spe": 65
+      },
       "familyId": 58,
       "family": [
         "scyther",
@@ -58362,6 +60882,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 80,
+        "spa": 55,
+        "spd": 80,
+        "spe": 105
+      },
       "familyId": 58,
       "family": [
         "scyther",
@@ -58448,6 +60976,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 65,
+        "def": 95,
+        "spa": 95,
+        "spd": 45,
+        "spe": 85
+      },
       "familyId": 54,
       "family": [
         "horsea",
@@ -58528,6 +61064,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 92,
+        "def": 65,
+        "spa": 65,
+        "spd": 80,
+        "spe": 68
+      },
       "familyId": 55,
       "family": [
         "goldeen",
@@ -58608,6 +61152,14 @@
         "ice",
         "water"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 60,
+        "def": 70,
+        "spa": 75,
+        "spd": 70,
+        "spe": 45
+      },
       "familyId": 187,
       "family": [
         "spheal",
@@ -58684,6 +61236,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 40,
+        "def": 50,
+        "spa": 30,
+        "spd": 30,
+        "spe": 30
+      },
       "familyId": 137,
       "family": [
         "seedot",
@@ -58727,6 +61287,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 45,
+        "def": 55,
+        "spa": 45,
+        "spd": 70,
+        "spe": 45
+      },
       "familyId": 37,
       "family": [
         "seel",
@@ -58805,6 +61373,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 46,
+        "def": 34,
+        "spa": 35,
+        "spd": 45,
+        "spe": 20
+      },
       "familyId": 82,
       "family": [
         "sentret",
@@ -58875,6 +61451,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 73,
+        "atk": 100,
+        "def": 60,
+        "spa": 100,
+        "spd": 60,
+        "spe": 65
+      },
       "familyId": 170,
       "family": [
         "seviper"
@@ -58941,6 +61525,14 @@
         "water",
         "dark"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 120,
+        "def": 40,
+        "spa": 95,
+        "spd": 40,
+        "spe": 95
+      },
       "familyId": 160,
       "family": [
         "carvanha",
@@ -59036,6 +61628,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 100,
+        "def": 100,
+        "spa": 100,
+        "spd": 100,
+        "spe": 100
+      },
       "familyId": 253,
       "family": [
         "shaymin"
@@ -59097,6 +61697,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 100,
+        "def": 100,
+        "spa": 100,
+        "spd": 100,
+        "spe": 100
+      },
       "familyId": 253,
       "family": [
         "shaymin"
@@ -59159,6 +61767,14 @@
         "bug",
         "ghost"
       ],
+      "stats": {
+        "hp": 1,
+        "atk": 90,
+        "def": 45,
+        "spa": 30,
+        "spd": 30,
+        "spe": 40
+      },
       "familyId": 144,
       "family": [
         "nincada",
@@ -59226,6 +61842,14 @@
       "types": [
         "dragon"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 95,
+        "def": 100,
+        "spa": 60,
+        "spd": 50,
+        "spe": 50
+      },
       "familyId": 191,
       "family": [
         "bagon",
@@ -59310,6 +61934,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 65,
+        "def": 100,
+        "spa": 45,
+        "spd": 25,
+        "spe": 40
+      },
       "familyId": 39,
       "family": [
         "shellder",
@@ -59376,6 +62008,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 76,
+        "atk": 48,
+        "def": 48,
+        "spa": 57,
+        "spd": 62,
+        "spe": 34
+      },
       "familyId": 218,
       "family": [
         "shellos",
@@ -59431,6 +62071,14 @@
         "rock",
         "steel"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 42,
+        "def": 118,
+        "spa": 42,
+        "spd": 88,
+        "spe": 30
+      },
       "familyId": 212,
       "family": [
         "shieldon",
@@ -59490,6 +62138,14 @@
         "grass",
         "dark"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 100,
+        "def": 60,
+        "spa": 90,
+        "spd": 60,
+        "spe": 80
+      },
       "familyId": 137,
       "family": [
         "seedot",
@@ -59530,6 +62186,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 65,
+        "def": 34,
+        "spa": 40,
+        "spd": 34,
+        "spe": 45
+      },
       "familyId": 209,
       "family": [
         "shinx",
@@ -59589,6 +62253,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 40,
+        "def": 60,
+        "spa": 40,
+        "spd": 60,
+        "spe": 35
+      },
       "familyId": 142,
       "family": [
         "shroomish",
@@ -59652,6 +62324,14 @@
         "bug",
         "rock"
       ],
+      "stats": {
+        "hp": 20,
+        "atk": 10,
+        "def": 230,
+        "spa": 10,
+        "spd": 230,
+        "spe": 5
+      },
       "familyId": 107,
       "family": [
         "shuckle"
@@ -59705,6 +62385,14 @@
       "types": [
         "ghost"
       ],
+      "stats": {
+        "hp": 44,
+        "atk": 75,
+        "def": 35,
+        "spa": 63,
+        "spd": 33,
+        "spe": 45
+      },
       "familyId": 181,
       "family": [
         "shuppet",
@@ -59775,6 +62463,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 35,
+        "def": 55,
+        "spa": 25,
+        "spd": 25,
+        "spe": 15
+      },
       "familyId": 135,
       "family": [
         "wurmple",
@@ -59806,6 +62502,14 @@
         "steel",
         "flying"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 80,
+        "def": 140,
+        "spa": 40,
+        "spd": 70,
+        "spe": 70
+      },
       "familyId": 117,
       "family": [
         "skarmory"
@@ -59876,6 +62580,14 @@
         "grass",
         "flying"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 45,
+        "def": 50,
+        "spa": 45,
+        "spd": 65,
+        "spe": 80
+      },
       "familyId": 92,
       "family": [
         "hoppip",
@@ -59972,6 +62684,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 45,
+        "def": 45,
+        "spa": 35,
+        "spd": 35,
+        "spe": 50
+      },
       "familyId": 148,
       "family": [
         "skitty",
@@ -60055,6 +62775,14 @@
         "poison",
         "bug"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 50,
+        "def": 90,
+        "spa": 30,
+        "spd": 55,
+        "spe": 65
+      },
       "familyId": 234,
       "family": [
         "skorupi",
@@ -60117,6 +62845,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 150,
+        "atk": 160,
+        "def": 100,
+        "spa": 95,
+        "spd": 65,
+        "spe": 100
+      },
       "familyId": 143,
       "family": [
         "slakoth",
@@ -60197,6 +62933,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 60,
+        "def": 60,
+        "spa": 35,
+        "spd": 35,
+        "spe": 30
+      },
       "familyId": 143,
       "family": [
         "slakoth",
@@ -60249,6 +62993,14 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 75,
+        "def": 110,
+        "spa": 100,
+        "spd": 80,
+        "spe": 30
+      },
       "familyId": 33,
       "family": [
         "slowpoke",
@@ -60338,6 +63090,14 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 75,
+        "def": 80,
+        "spa": 100,
+        "spd": 110,
+        "spe": 30
+      },
       "familyId": 33,
       "family": [
         "slowpoke",
@@ -60427,6 +63187,14 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 65,
+        "def": 65,
+        "spa": 40,
+        "spd": 40,
+        "spe": 15
+      },
       "familyId": 33,
       "family": [
         "slowpoke",
@@ -60502,6 +63270,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 40,
+        "def": 40,
+        "spa": 70,
+        "spd": 40,
+        "spe": 20
+      },
       "familyId": 111,
       "family": [
         "slugma",
@@ -60568,6 +63344,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 20,
+        "def": 35,
+        "spa": 20,
+        "spd": 45,
+        "spe": 75
+      },
       "familyId": 121,
       "family": [
         "smeargle"
@@ -60622,6 +63406,14 @@
         "ice",
         "psychic"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 30,
+        "def": 15,
+        "spa": 85,
+        "spd": 65,
+        "spe": 65
+      },
       "familyId": 59,
       "family": [
         "smoochum",
@@ -60693,6 +63485,14 @@
         "dark",
         "ice"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 95,
+        "def": 55,
+        "spa": 35,
+        "spd": 75,
+        "spe": 115
+      },
       "familyId": 109,
       "family": [
         "sneasel",
@@ -60759,6 +63559,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 160,
+        "atk": 110,
+        "def": 65,
+        "spa": 65,
+        "spd": 110,
+        "spe": 30
+      },
       "familyId": 72,
       "family": [
         "munchlax",
@@ -60834,6 +63642,14 @@
       "types": [
         "ice"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 50,
+        "def": 50,
+        "spa": 50,
+        "spd": 50,
+        "spe": 50
+      },
       "familyId": 186,
       "family": [
         "snorunt",
@@ -60898,6 +63714,14 @@
         "grass",
         "ice"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 62,
+        "def": 50,
+        "spa": 62,
+        "spd": 60,
+        "spe": 40
+      },
       "familyId": 239,
       "family": [
         "snover",
@@ -60960,6 +63784,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 80,
+        "def": 50,
+        "spa": 40,
+        "spd": 40,
+        "spe": 30
+      },
       "familyId": 105,
       "family": [
         "snubbull",
@@ -61035,6 +63867,14 @@
         "rock",
         "psychic"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 95,
+        "def": 85,
+        "spa": 55,
+        "spd": 65,
+        "spe": 70
+      },
       "familyId": 172,
       "family": [
         "solrock"
@@ -61101,6 +63941,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 60,
+        "def": 30,
+        "spa": 31,
+        "spd": 31,
+        "spe": 70
+      },
       "familyId": 8,
       "family": [
         "spearow",
@@ -61160,6 +64008,14 @@
         "ice",
         "water"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 40,
+        "def": 50,
+        "spa": 55,
+        "spd": 50,
+        "spe": 25
+      },
       "familyId": 187,
       "family": [
         "spheal",
@@ -61228,6 +64084,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 60,
+        "def": 40,
+        "spa": 40,
+        "spd": 40,
+        "spe": 30
+      },
       "familyId": 85,
       "family": [
         "spinarak",
@@ -61298,6 +64162,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 60,
+        "def": 60,
+        "spa": 60,
+        "spd": 60,
+        "spe": 60
+      },
       "familyId": 165,
       "family": [
         "spinda"
@@ -61364,6 +64236,14 @@
         "ghost",
         "dark"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 92,
+        "def": 108,
+        "spa": 92,
+        "spd": 108,
+        "spe": 35
+      },
       "familyId": 229,
       "family": [
         "spiritomb"
@@ -61429,6 +64309,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 25,
+        "def": 35,
+        "spa": 70,
+        "spd": 80,
+        "spe": 60
+      },
       "familyId": 164,
       "family": [
         "spoink",
@@ -61499,6 +64387,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 73,
+        "atk": 95,
+        "def": 62,
+        "spa": 85,
+        "spd": 65,
+        "spe": 85
+      },
       "familyId": 120,
       "family": [
         "stantler"
@@ -61569,6 +64465,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 120,
+        "def": 70,
+        "spa": 50,
+        "spd": 60,
+        "spe": 100
+      },
       "familyId": 206,
       "family": [
         "starly",
@@ -61646,6 +64550,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 75,
+        "def": 50,
+        "spa": 40,
+        "spd": 40,
+        "spe": 80
+      },
       "familyId": 206,
       "family": [
         "starly",
@@ -61715,6 +64627,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 55,
+        "def": 30,
+        "spa": 30,
+        "spd": 30,
+        "spe": 60
+      },
       "familyId": 206,
       "family": [
         "starly",
@@ -61775,6 +64695,14 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 75,
+        "def": 85,
+        "spa": 100,
+        "spd": 85,
+        "spe": 115
+      },
       "familyId": 56,
       "family": [
         "staryu",
@@ -61814,6 +64742,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 45,
+        "def": 55,
+        "spa": 70,
+        "spd": 55,
+        "spe": 85
+      },
       "familyId": 56,
       "family": [
         "staryu",
@@ -61885,6 +64821,14 @@
         "steel",
         "ground"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 85,
+        "def": 200,
+        "spa": 55,
+        "spd": 65,
+        "spe": 30
+      },
       "familyId": 41,
       "family": [
         "onix",
@@ -61984,6 +64928,14 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 115,
+        "spa": 30,
+        "spd": 65,
+        "spe": 30
+      },
       "familyId": 91,
       "family": [
         "bonsly",
@@ -62071,6 +65023,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 75,
+        "def": 55,
+        "spa": 105,
+        "spd": 85,
+        "spe": 30
+      },
       "familyId": 94,
       "family": [
         "sunkern",
@@ -62146,6 +65106,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 30,
+        "atk": 30,
+        "def": 30,
+        "spa": 30,
+        "spd": 30,
+        "spe": 30
+      },
       "familyId": 94,
       "family": [
         "sunkern",
@@ -62213,6 +65181,14 @@
         "bug",
         "water"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 30,
+        "def": 32,
+        "spa": 50,
+        "spd": 52,
+        "spe": 65
+      },
       "familyId": 141,
       "family": [
         "surskit",
@@ -62264,6 +65240,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 40,
+        "def": 60,
+        "spa": 40,
+        "spd": 75,
+        "spe": 50
+      },
       "familyId": 168,
       "family": [
         "swablu",
@@ -62330,6 +65314,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 73,
+        "def": 83,
+        "spa": 73,
+        "spd": 83,
+        "spe": 55
+      },
       "familyId": 159,
       "family": [
         "gulpin",
@@ -62422,6 +65414,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 60,
+        "spa": 75,
+        "spd": 50,
+        "spe": 125
+      },
       "familyId": 138,
       "family": [
         "taillow",
@@ -62494,6 +65494,14 @@
         "ice",
         "ground"
       ],
+      "stats": {
+        "hp": 50,
+        "atk": 50,
+        "def": 40,
+        "spa": 30,
+        "spd": 30,
+        "spe": 50
+      },
       "familyId": 112,
       "family": [
         "swinub",
@@ -62566,6 +65574,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 55,
+        "def": 30,
+        "spa": 30,
+        "spd": 30,
+        "spe": 85
+      },
       "familyId": 138,
       "family": [
         "taillow",
@@ -62620,6 +65636,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 55,
+        "def": 115,
+        "spa": 100,
+        "spd": 40,
+        "spe": 60
+      },
       "familyId": 52,
       "family": [
         "tangela",
@@ -62702,6 +65726,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 100,
+        "def": 125,
+        "spa": 110,
+        "spd": 50,
+        "spe": 50
+      },
       "familyId": 52,
       "family": [
         "tangela",
@@ -62793,6 +65825,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 100,
+        "def": 95,
+        "spa": 40,
+        "spd": 70,
+        "spe": 110
+      },
       "familyId": 63,
       "family": [
         "tauros"
@@ -62858,6 +65898,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 80,
+        "def": 50,
+        "spa": 50,
+        "spd": 50,
+        "spe": 40
+      },
       "familyId": 110,
       "family": [
         "teddiursa",
@@ -62929,6 +65977,14 @@
         "water",
         "poison"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 40,
+        "def": 35,
+        "spa": 50,
+        "spd": 100,
+        "spe": 70
+      },
       "familyId": 30,
       "family": [
         "tentacool",
@@ -62996,6 +66052,14 @@
         "water",
         "poison"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 70,
+        "def": 65,
+        "spa": 80,
+        "spd": 120,
+        "spe": 100
+      },
       "familyId": 30,
       "family": [
         "tentacool",
@@ -63076,6 +66140,14 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "hp": 85,
+        "atk": 50,
+        "def": 95,
+        "spa": 120,
+        "spd": 115,
+        "spe": 80
+      },
       "familyId": 87,
       "family": [
         "togepi",
@@ -63112,6 +66184,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 20,
+        "def": 65,
+        "spa": 40,
+        "spd": 65,
+        "spe": 20
+      },
       "familyId": 87,
       "family": [
         "togepi",
@@ -63179,6 +66259,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 40,
+        "def": 85,
+        "spa": 80,
+        "spd": 105,
+        "spe": 40
+      },
       "familyId": 87,
       "family": [
         "togepi",
@@ -63263,6 +66351,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 85,
+        "def": 140,
+        "spa": 85,
+        "spd": 70,
+        "spe": 20
+      },
       "familyId": 163,
       "family": [
         "torkoal"
@@ -63337,6 +66433,14 @@
         "grass",
         "ground"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 109,
+        "def": 105,
+        "spa": 75,
+        "spd": 85,
+        "spe": 56
+      },
       "familyId": 203,
       "family": [
         "turtwig",
@@ -63426,6 +66530,14 @@
         "poison",
         "fighting"
       ],
+      "stats": {
+        "hp": 83,
+        "atk": 106,
+        "def": 65,
+        "spa": 86,
+        "spd": 65,
+        "spe": 85
+      },
       "familyId": 235,
       "family": [
         "croagunk",
@@ -63510,6 +66622,14 @@
         "grass",
         "flying"
       ],
+      "stats": {
+        "hp": 99,
+        "atk": 68,
+        "def": 83,
+        "spa": 72,
+        "spd": 87,
+        "spe": 51
+      },
       "familyId": 183,
       "family": [
         "tropius"
@@ -63579,6 +66699,14 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 68,
+        "def": 64,
+        "spa": 45,
+        "spd": 55,
+        "spe": 31
+      },
       "familyId": 203,
       "family": [
         "turtwig",
@@ -63643,6 +66771,14 @@
         "rock",
         "dark"
       ],
+      "stats": {
+        "hp": 100,
+        "atk": 134,
+        "def": 110,
+        "spa": 95,
+        "spd": 100,
+        "spe": 61
+      },
       "familyId": 126,
       "family": [
         "larvitar",
@@ -63735,6 +66871,14 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "hp": 35,
+        "atk": 35,
+        "def": 35,
+        "spa": 35,
+        "spd": 35,
+        "spe": 35
+      },
       "familyId": 47,
       "family": [
         "tyrogue",
@@ -63767,6 +66911,14 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 65,
+        "def": 110,
+        "spa": 60,
+        "spd": 130,
+        "spe": 65
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -63849,6 +67001,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 48,
+        "atk": 72,
+        "def": 48,
+        "spa": 72,
+        "spd": 48,
+        "spe": 48
+      },
       "familyId": 99,
       "family": [
         "unown"
@@ -63866,6 +67026,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 90,
+        "atk": 130,
+        "def": 75,
+        "spa": 75,
+        "spd": 75,
+        "spe": 55
+      },
       "familyId": 110,
       "family": [
         "teddiursa",
@@ -63941,6 +67109,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 75,
+        "def": 130,
+        "spa": 75,
+        "spd": 130,
+        "spe": 95
+      },
       "familyId": 241,
       "family": [
         "uxie"
@@ -64002,6 +67178,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 130,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 65
+      },
       "familyId": 67,
       "family": [
         "eevee",
@@ -64084,6 +67268,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 65,
+        "def": 60,
+        "spa": 90,
+        "spd": 75,
+        "spe": 90
+      },
       "familyId": 20,
       "family": [
         "venonat",
@@ -64176,6 +67368,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 55,
+        "def": 50,
+        "spa": 40,
+        "spd": 55,
+        "spe": 45
+      },
       "familyId": 20,
       "family": [
         "venonat",
@@ -64247,6 +67447,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 102,
+        "spa": 80,
+        "spd": 102,
+        "spe": 40
+      },
       "familyId": 214,
       "family": [
         "combee",
@@ -64332,6 +67540,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 105,
+        "def": 65,
+        "spa": 100,
+        "spd": 70,
+        "spe": 70
+      },
       "familyId": 29,
       "family": [
         "bellsprout",
@@ -64388,6 +67604,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 80,
+        "spa": 55,
+        "spd": 55,
+        "spe": 90
+      },
       "familyId": 143,
       "family": [
         "slakoth",
@@ -64457,6 +67681,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 75,
+        "atk": 80,
+        "def": 85,
+        "spa": 110,
+        "spd": 90,
+        "spe": 50
+      },
       "familyId": 18,
       "family": [
         "oddish",
@@ -64502,6 +67734,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 73,
+        "def": 75,
+        "spa": 47,
+        "spd": 85,
+        "spe": 85
+      },
       "familyId": 156,
       "family": [
         "volbeat"
@@ -64567,6 +67807,14 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 30,
+        "def": 50,
+        "spa": 55,
+        "spd": 55,
+        "spe": 100
+      },
       "familyId": 44,
       "family": [
         "voltorb",
@@ -64637,6 +67885,14 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "hp": 38,
+        "atk": 41,
+        "def": 40,
+        "spa": 50,
+        "spd": 65,
+        "spe": 65
+      },
       "familyId": 15,
       "family": [
         "vulpix",
@@ -64711,6 +67967,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 130,
+        "atk": 70,
+        "def": 35,
+        "spa": 70,
+        "spd": 35,
+        "spe": 60
+      },
       "familyId": 161,
       "family": [
         "wailmer",
@@ -64785,6 +68049,14 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "hp": 170,
+        "atk": 90,
+        "def": 45,
+        "spa": 90,
+        "spd": 45,
+        "spe": 60
+      },
       "familyId": 161,
       "family": [
         "wailmer",
@@ -64877,6 +68149,14 @@
         "ice",
         "water"
       ],
+      "stats": {
+        "hp": 110,
+        "atk": 80,
+        "def": 90,
+        "spa": 95,
+        "spd": 90,
+        "spe": 65
+      },
       "familyId": 187,
       "family": [
         "spheal",
@@ -64962,6 +68242,14 @@
         "dark",
         "ice"
       ],
+      "stats": {
+        "hp": 70,
+        "atk": 120,
+        "def": 65,
+        "spa": 45,
+        "spd": 85,
+        "spe": 125
+      },
       "familyId": 109,
       "family": [
         "sneasel",
@@ -65051,6 +68339,14 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 35,
+        "def": 30,
+        "spa": 20,
+        "spd": 20,
+        "spe": 50
+      },
       "familyId": 5,
       "family": [
         "weedle",
@@ -65079,6 +68375,14 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 50,
+        "spa": 85,
+        "spd": 45,
+        "spe": 55
+      },
       "familyId": 29,
       "family": [
         "bellsprout",
@@ -65159,6 +68463,14 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 120,
+        "spa": 85,
+        "spd": 70,
+        "spe": 60
+      },
       "familyId": 49,
       "family": [
         "koffing",
@@ -65239,6 +68551,14 @@
         "water",
         "ground"
       ],
+      "stats": {
+        "hp": 110,
+        "atk": 78,
+        "def": 73,
+        "spa": 76,
+        "spd": 71,
+        "spe": 60
+      },
       "familyId": 173,
       "family": [
         "barboach",
@@ -65330,6 +68650,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 64,
+        "atk": 51,
+        "def": 23,
+        "spa": 51,
+        "spd": 23,
+        "spe": 28
+      },
       "familyId": 145,
       "family": [
         "whismur",
@@ -65389,6 +68717,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 140,
+        "atk": 70,
+        "def": 45,
+        "spa": 85,
+        "spd": 50,
+        "spe": 45
+      },
       "familyId": 16,
       "family": [
         "igglybuff",
@@ -65426,6 +68762,14 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 30,
+        "def": 30,
+        "spa": 55,
+        "spd": 30,
+        "spe": 85
+      },
       "familyId": 139,
       "family": [
         "wingull",
@@ -65488,6 +68832,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 190,
+        "atk": 33,
+        "def": 58,
+        "spa": 33,
+        "spd": 58,
+        "spe": 33
+      },
       "familyId": 100,
       "family": [
         "wynaut",
@@ -65524,6 +68876,14 @@
         "water",
         "ground"
       ],
+      "stats": {
+        "hp": 55,
+        "atk": 45,
+        "def": 45,
+        "spa": 25,
+        "spd": 25,
+        "spe": 15
+      },
       "familyId": 96,
       "family": [
         "wooper",
@@ -65591,6 +68951,14 @@
         "bug",
         "grass"
       ],
+      "stats": {
+        "hp": 60,
+        "atk": 59,
+        "def": 85,
+        "spa": 79,
+        "spd": 105,
+        "spe": 36
+      },
       "familyId": 213,
       "family": [
         "burmy",
@@ -65664,6 +69032,14 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "hp": 45,
+        "atk": 45,
+        "def": 35,
+        "spa": 20,
+        "spd": 30,
+        "spe": 20
+      },
       "familyId": 135,
       "family": [
         "wurmple",
@@ -65697,6 +69073,14 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "hp": 95,
+        "atk": 23,
+        "def": 48,
+        "spa": 23,
+        "spd": 48,
+        "spe": 23
+      },
       "familyId": 100,
       "family": [
         "wynaut",
@@ -65740,6 +69124,14 @@
         "psychic",
         "flying"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 75,
+        "def": 70,
+        "spa": 95,
+        "spd": 70,
+        "spe": 95
+      },
       "familyId": 88,
       "family": [
         "natu",
@@ -65824,6 +69216,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 45,
+        "spa": 75,
+        "spd": 45,
+        "spe": 95
+      },
       "familyId": 95,
       "family": [
         "yanma",
@@ -65903,6 +69303,14 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "hp": 86,
+        "atk": 76,
+        "def": 86,
+        "spa": 116,
+        "spd": 56,
+        "spe": 95
+      },
       "familyId": 95,
       "family": [
         "yanma",
@@ -66002,6 +69410,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 73,
+        "atk": 115,
+        "def": 60,
+        "spa": 60,
+        "spd": 60,
+        "spe": 90
+      },
       "familyId": 169,
       "family": [
         "zangoose"
@@ -66071,6 +69487,14 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "hp": 38,
+        "atk": 30,
+        "def": 41,
+        "spa": 30,
+        "spd": 41,
+        "spe": 60
+      },
       "familyId": 134,
       "family": [
         "zigzagoon",
@@ -66138,6 +69562,14 @@
         "poison",
         "flying"
       ],
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 35,
+        "spa": 30,
+        "spd": 40,
+        "spe": 55
+      },
       "familyId": 17,
       "family": [
         "zubat",

@@ -15,6 +15,7 @@ A minimal, mobile-first Pokémon Nuzlocke tracker for Emerald (Gen III) and Plat
 - Evolution conditions on each stage: level-up levels, stones, friendship, beauty, trade, held-item trades, location and move requirements, and gender-only evolutions.
 - A full 25-nature chart for planning stat changes.
 - Hardcore level caps for every rival, villain, gym leader, Elite Four member, and the champion.
+- Team builder tab: load the caught team from either game into a PC-style box (30 slots per box), pick a 6-slot party, and tap any sprite for base stats, evolution conditions, and the level-up learnsets of it and its evolutions.
 - Everything is saved locally in your browser. No account, no backend.
 - Optional routes and post-game areas are kept separate so the main story stays clean.
 
