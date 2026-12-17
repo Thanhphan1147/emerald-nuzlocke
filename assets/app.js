@@ -89,8 +89,14 @@
     caps: [],
     encounters: {},
     items: {},
+    party: [],
     dupesClause: true,
+    view: "tracker",
+    teamSourceGame: null,
+    teamBox: 0,
   };
+
+  const datasetCache = {};
 
   let currentRoute = null;
   let openSheet = null;
@@ -99,6 +105,10 @@
   let encSearch = "";
   let capFilter = "all";
   let resetTimer = null;
+  let teamDetailGame = null;
+  let teamDetailSlug = null;
+  let teamDetailCaughtSlug = null;
+  let teamRenderToken = 0;
   let toastTimer = null;
   let scrollFrame = 0;
 
@@ -237,7 +247,7 @@
     }).join("");
   }
 
-  function renderLearnset(slug) {
+  function renderLearnset(slug, options = {}) {
     const speciesMap = (state.data && state.data.species) || {};
     const species = speciesMap[slug];
     if (!species || !Array.isArray(species.learnset) || !species.learnset.length) return "";
@@ -245,8 +255,9 @@
       .map((member) => speciesMap[member])
       .filter((member) => member && Array.isArray(member.learnset) && member.learnset.length);
 
+    const openAttr = options.open ? " open" : "";
     if (stages.length <= 1) {
-      return `<details class="learnset-panel">
+      return `<details class="learnset-panel"${openAttr}>
       <summary><span>Level-up learnset</span><span class="learnset-count">${species.learnset.length} moves</span></summary>
       <div class="learnset-list">${renderMoveRows(species.learnset)}</div>
     </details>`;
@@ -268,7 +279,7 @@
       </section>`;
     }).join("");
 
-    return `<details class="learnset-panel">
+    return `<details class="learnset-panel"${openAttr}>
       <summary><span>Level-up learnsets</span><span class="learnset-count">${stages.length} stages · ${totalMoves} moves</span></summary>
       <div class="learnset-stages">${stageMarkup}</div>
     </details>`;
@@ -289,6 +300,7 @@
         v: 1,
         encounters: state.encounters,
         items: state.items,
+        party: state.party,
         dupesClause: state.dupesClause,
       }));
     } catch (_) {
@@ -312,6 +324,9 @@
         }
         if (saved.items && typeof saved.items === "object") {
           state.items = saved.items;
+        }
+        if (Array.isArray(saved.party)) {
+          state.party = saved.party.filter((slug) => typeof slug === "string");
         }
         if (typeof saved.dupesClause === "boolean") {
           state.dupesClause = saved.dupesClause;
@@ -343,6 +358,13 @@
       }
       if (!Object.keys(state.items[routeId]).length) delete state.items[routeId];
     }
+    const caught = new Set(Object.values(state.encounters));
+    const seen = new Set();
+    state.party = (Array.isArray(state.party) ? state.party : []).filter((slug) => {
+      if (typeof slug !== "string" || !caught.has(slug) || seen.has(slug)) return false;
+      seen.add(slug);
+      return true;
+    }).slice(0, 6);
   }
 
   function chapterOf(route) {
@@ -907,6 +929,7 @@
     if (sheet === $("#routeSheet")) return $("#backdrop");
     if (sheet === $("#capsSheet")) return $("#capsBackdrop");
     if (sheet === $("#naturesSheet")) return $("#naturesBackdrop");
+    if (sheet === $("#teamSheet")) return $("#teamBackdrop");
     return $("#backdrop");
   }
 
@@ -994,11 +1017,349 @@
     }, 3200);
   }
 
+  function teamGameId() {
+    const gameId = state.teamSourceGame || state.gameId;
+    return GAME_CONFIGS[gameId] ? gameId : state.gameId;
+  }
+
+  async function ensureDataset(gameId) {
+    if (datasetCache[gameId]) return datasetCache[gameId];
+    const response = await fetch(GAME_CONFIGS[gameId].data);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    datasetCache[gameId] = data;
+    return data;
+  }
+
+  function runStateFor(gameId) {
+    if (gameId === state.gameId) {
+      return { encounters: state.encounters, party: state.party };
+    }
+    try {
+      const raw = localStorage.getItem(GAME_CONFIGS[gameId].storageKey);
+      const saved = raw ? JSON.parse(raw) : null;
+      if (!saved || typeof saved !== "object") return { encounters: {}, party: [] };
+      return {
+        encounters: saved.encounters && typeof saved.encounters === "object" ? saved.encounters : {},
+        party: Array.isArray(saved.party) ? saved.party.filter((slug) => typeof slug === "string") : [],
+      };
+    } catch (_) {
+      return { encounters: {}, party: [] };
+    }
+  }
+
+  function writePartyFor(gameId, party) {
+    const unique = [];
+    for (const slug of party) {
+      if (typeof slug === "string" && !unique.includes(slug)) unique.push(slug);
+    }
+    const clean = unique.slice(0, 6);
+    if (gameId === state.gameId) {
+      state.party = clean;
+      saveState();
+      return;
+    }
+    try {
+      const key = GAME_CONFIGS[gameId].storageKey;
+      let saved = {};
+      try {
+        const raw = localStorage.getItem(key);
+        saved = raw ? JSON.parse(raw) : {};
+      } catch (_) {
+        saved = {};
+      }
+      if (!saved || typeof saved !== "object") saved = {};
+      saved.v = 1;
+      saved.party = clean;
+      localStorage.setItem(key, JSON.stringify(saved));
+    } catch (_) {
+      /* Storage unavailable: team stays in memory for this view. */
+    }
+  }
+
+  function caughtFor(data, run) {
+    const list = [];
+    for (const route of data.routes) {
+      const slug = run.encounters[route.id];
+      if (!slug) continue;
+      const encounter = route.encounters.find((entry) => entry.slug === slug);
+      const species = data.species[slug];
+      if (!encounter || !species) continue;
+      list.push({ slug, species, route, encounter });
+    }
+    return list;
+  }
+
+  function validParty(run, caught) {
+    const caughtSet = new Set(caught.map((item) => item.slug));
+    const party = [];
+    for (const slug of run.party) {
+      if (caughtSet.has(slug) && !party.includes(slug)) party.push(slug);
+    }
+    return party.slice(0, 6);
+  }
+
+  function setView(view) {
+    const next = view === "team" ? "team" : "tracker";
+    state.view = next;
+    $("#trackerView").hidden = next === "team";
+    $("#teamView").hidden = next !== "team";
+    $$(".view-tab").forEach((tab) => {
+      const active = tab.dataset.view === next;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    if (next === "team") {
+      state.teamSourceGame = state.teamSourceGame || state.gameId;
+      renderTeamBuilder();
+    } else {
+      updateActiveChapter();
+    }
+  }
+
+  function setTeamSource(gameId) {
+    if (!GAME_CONFIGS[gameId]) return;
+    state.teamSourceGame = gameId;
+    state.teamBox = 0;
+    renderTeamBuilder();
+  }
+
+  async function renderTeamBuilder() {
+    const token = ++teamRenderToken;
+    const gameId = teamGameId();
+    $$(".game-tab[data-team-game]").forEach((tab) => {
+      const active = tab.dataset.teamGame === gameId;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-pressed", String(active));
+    });
+
+    let data;
+    try {
+      data = await ensureDataset(gameId);
+    } catch (error) {
+      console.error(error);
+      if (token !== teamRenderToken) return;
+      $("#teamCount").textContent = "Could not load";
+      return;
+    }
+    if (token !== teamRenderToken) return;
+
+    const run = runStateFor(gameId);
+    const caught = caughtFor(data, run);
+    const party = validParty(run, caught);
+    const caughtSet = new Set(caught.map((item) => item.slug));
+    const config = GAME_CONFIGS[gameId];
+    const gameName = config.title.replace(" Nuzlocke", "");
+
+    const boxCount = Math.max(1, Math.ceil(caught.length / 30));
+    if (state.teamBox >= boxCount) state.teamBox = boxCount - 1;
+    if (state.teamBox < 0) state.teamBox = 0;
+
+    $("#teamCount").textContent = `${caught.length} caught`;
+    $("#teamEmpty").hidden = caught.length !== 0;
+    $("#teamPC").hidden = caught.length === 0;
+    if (!caught.length) {
+      $("#teamEmpty").innerHTML = `${icon("info")} No Pokémon caught yet in ${escapeHtml(gameName)}. Pick encounters in the Tracker tab and your catches will appear here.`;
+      return;
+    }
+
+    const boxStart = state.teamBox * 30;
+    const slots = [];
+    for (let i = 0; i < 30; i += 1) {
+      const item = caught[boxStart + i];
+      if (!item) {
+        slots.push('<div class="pc-slot is-empty" aria-hidden="true"></div>');
+        continue;
+      }
+      const inParty = party.includes(item.slug);
+      slots.push(`<button type="button" class="pc-slot is-filled${inParty ? " is-in-party" : ""}" data-slug="${escapeHtml(item.slug)}" aria-label="${escapeHtml(item.species.name)}">
+        <span class="pc-slot-no">${String(boxStart + i + 1).padStart(2, "0")}</span>
+        <img class="pc-sprite" src="assets/sprites/${item.species.id}.png" alt="" width="56" height="56" loading="lazy">
+        <span class="pc-slot-name">${escapeHtml(item.species.name)}</span>
+        ${inParty ? `<span class="pc-party-dot" aria-hidden="true">${icon("check")}</span>` : ""}
+      </button>`);
+    }
+    $("#pcGrid").innerHTML = slots.join("");
+    $("#pcBoxTitle").textContent = `Box ${state.teamBox + 1}`;
+    $("#pcPage").textContent = `Box ${state.teamBox + 1} / ${boxCount}`;
+    $("#pcPrev").disabled = state.teamBox === 0;
+    $("#pcNext").disabled = state.teamBox >= boxCount - 1;
+
+    const partySlots = [];
+    for (let i = 0; i < 6; i += 1) {
+      const item = caught.find((entry) => entry.slug === party[i]);
+      if (!item) {
+        partySlots.push(`<div class="party-slot is-empty"><span class="party-slot-no">${i + 1}</span></div>`);
+        continue;
+      }
+      partySlots.push(`<button type="button" class="party-slot is-filled" data-slug="${escapeHtml(item.slug)}" aria-label="${escapeHtml(item.species.name)}">
+        <img class="party-sprite" src="assets/sprites/${item.species.id}.png" alt="" width="54" height="54" loading="lazy">
+        <span class="party-slot-name">${escapeHtml(item.species.name)}</span>
+      </button>`);
+    }
+    $("#partyGrid").innerHTML = partySlots.join("");
+    $("#partyCount").textContent = `${party.filter((slug) => caughtSet.has(slug)).length}/6`;
+  }
+
+  function moveTeamBox(delta) {
+    const gameId = teamGameId();
+    const data = datasetCache[gameId];
+    if (!data) return;
+    const caught = caughtFor(data, runStateFor(gameId));
+    const boxCount = Math.max(1, Math.ceil(caught.length / 30));
+    const next = Math.min(boxCount - 1, Math.max(0, state.teamBox + delta));
+    if (next === state.teamBox) return;
+    state.teamBox = next;
+    renderTeamBuilder();
+  }
+
+  function statRows(species) {
+    const stats = species.stats || {};
+    const rows = [
+      ["hp", "HP"],
+      ["atk", "Attack"],
+      ["def", "Defense"],
+      ["spa", "Sp. Atk"],
+      ["spd", "Sp. Def"],
+      ["spe", "Speed"],
+    ];
+    const total = rows.reduce((sum, [key]) => sum + (stats[key] || 0), 0);
+    return `<div class="base-stats">
+      ${rows.map(([key, label]) => {
+        const value = stats[key] || 0;
+        const pct = Math.max(3, Math.min(100, Math.round((value / 180) * 100)));
+        return `<div class="stat-row">
+          <span class="stat-label">${escapeHtml(label)}</span>
+          <span class="stat-bar" aria-hidden="true"><span class="stat-fill" style="width:${pct}%"></span></span>
+          <span class="stat-value">${value}</span>
+        </div>`;
+      }).join("")}
+      <div class="stat-total"><span>Base stat total</span><strong>${total}</strong></div>
+    </div>`;
+  }
+
+  function openTeamDetail(slug, caughtSlug = slug, gameId = teamGameId()) {
+    teamDetailGame = gameId;
+    teamDetailSlug = slug;
+    teamDetailCaughtSlug = caughtSlug;
+    renderTeamDetail();
+    showSheet($("#teamSheet"), $("#teamBackdrop"), $("#teamClose"));
+  }
+
+  function renderTeamDetail() {
+    const gameId = teamDetailGame || teamGameId();
+    const data = datasetCache[gameId];
+    if (!data) return;
+    const species = data.species[teamDetailSlug];
+    const caughtSpecies = data.species[teamDetailCaughtSlug] || species;
+    if (!species || !caughtSpecies) return;
+    const run = runStateFor(gameId);
+    const caught = caughtFor(data, run);
+    const caughtEntry = caught.find((item) => item.slug === teamDetailCaughtSlug);
+    const party = validParty(run, caught);
+    const inParty = party.includes(teamDetailCaughtSlug);
+    const full = party.length >= 6 && !inParty;
+    const actionLabel = full
+      ? "Team full"
+      : inParty
+        ? `Remove ${caughtSpecies.name} from team`
+        : `Add ${caughtSpecies.name} to team`;
+    const familySlugs = caughtSpecies.family && caughtSpecies.family.length ? caughtSpecies.family : [teamDetailCaughtSlug];
+    const family = familySlugs
+      .filter((slug) => data.species[slug])
+      .map((slug) => ({ slug, ...data.species[slug] }));
+    const stageCards = family.map((member) => {
+      const cond = evolutionConditionText(member.evolution) || "Base form";
+      return `<button type="button" class="team-evo-stage${member.slug === teamDetailSlug ? " is-active" : ""}" data-evo-slug="${escapeHtml(member.slug)}" aria-pressed="${member.slug === teamDetailSlug}">
+        <img src="assets/sprites/${member.id}.png" alt="" width="52" height="52" loading="lazy">
+        <span class="team-evo-name">${escapeHtml(member.name)}</span>
+        <span class="team-evo-cond">${escapeHtml(cond)}</span>
+      </button>`;
+    }).join("");
+
+    $("#teamSheetKicker").textContent = caughtEntry ? `Caught on ${caughtEntry.route.name}` : "Caught team";
+    $("#teamSheetTitle").textContent = species.name;
+    $("#teamSheetMeta").textContent = `${data.game.name}${caughtEntry ? ` · ${caughtEntry.route.name}` : ""}`;
+    $("#teamSheetBody").innerHTML = `<div class="team-detail">
+      <div class="team-detail-top">
+        <div class="team-sprite-frame">
+          <img class="team-detail-sprite" src="assets/sprites/${species.id}.png" alt="${escapeHtml(species.name)}" width="120" height="120">
+        </div>
+        <div class="team-detail-panel">
+          <div class="team-detail-row">
+            <span class="type-pills">${typePills(species.types)}</span>
+            <button type="button" class="team-add-btn${inParty ? " is-added" : ""}" data-team-action="toggle" data-slug="${escapeHtml(teamDetailCaughtSlug)}" ${full ? "disabled" : ""}>${escapeHtml(actionLabel)}</button>
+          </div>
+          ${statRows(species)}
+        </div>
+      </div>
+      <section class="team-block">
+        <p class="eyebrow">Evolution line</p>
+        <div class="team-evo-grid">${stageCards}</div>
+      </section>
+      <section class="team-block">
+        <p class="eyebrow">Moves · level-up</p>
+        ${renderLearnset(teamDetailSlug, { open: true })}
+      </section>
+    </div>`;
+  }
+
+  function toggleCaughtParty(caughtSlug) {
+    const gameId = teamDetailGame || teamGameId();
+    const data = datasetCache[gameId];
+    if (!data) return;
+    const run = runStateFor(gameId);
+    const caught = caughtFor(data, run);
+    const caughtSet = new Set(caught.map((item) => item.slug));
+    if (!caughtSet.has(caughtSlug)) return;
+    let party = validParty(run, caught);
+    if (party.includes(caughtSlug)) party = party.filter((slug) => slug !== caughtSlug);
+    else if (party.length < 6) party.push(caughtSlug);
+    writePartyFor(gameId, party);
+    renderTeamBuilder();
+    renderTeamDetail();
+  }
+
   function bindEvents() {
     $("#gameSwitcher").addEventListener("click", (event) => {
       const tab = event.target.closest(".game-tab");
       if (!tab || tab.dataset.game === state.gameId) return;
       switchGame(tab.dataset.game);
+    });
+
+    $("#viewTabs").addEventListener("click", (event) => {
+      const tab = event.target.closest(".view-tab");
+      if (tab) setView(tab.dataset.view);
+    });
+
+    $("#teamSourceSwitch").addEventListener("click", (event) => {
+      const tab = event.target.closest(".game-tab");
+      if (tab) setTeamSource(tab.dataset.teamGame);
+    });
+
+    $("#pcPrev").addEventListener("click", () => moveTeamBox(-1));
+    $("#pcNext").addEventListener("click", () => moveTeamBox(1));
+    $("#pcGrid").addEventListener("click", (event) => {
+      const slot = event.target.closest(".pc-slot.is-filled");
+      if (slot) openTeamDetail(slot.dataset.slug, slot.dataset.slug, teamGameId());
+    });
+    $("#partyGrid").addEventListener("click", (event) => {
+      const slot = event.target.closest(".party-slot.is-filled");
+      if (slot) openTeamDetail(slot.dataset.slug, slot.dataset.slug, teamGameId());
+    });
+    $("#teamClose").addEventListener("click", () => closeSheet());
+    $("#teamBackdrop").addEventListener("click", () => closeSheet());
+    $("#teamSheetBody").addEventListener("click", (event) => {
+      const action = event.target.closest("[data-team-action='toggle']");
+      if (action) {
+        toggleCaughtParty(action.dataset.slug);
+        return;
+      }
+      const evo = event.target.closest(".team-evo-stage");
+      if (evo) {
+        teamDetailSlug = evo.dataset.evoSlug;
+        renderTeamDetail();
+      }
     });
 
     $("#routeFeed").addEventListener("click", (event) => {
@@ -1153,8 +1514,12 @@
     state.routeById = Object.fromEntries(data.routes.map((route) => [route.id, route]));
     state.chapters = data.chapters;
     state.caps = data.caps;
+    datasetCache[state.gameId] = data;
     state.encounters = {};
     state.items = {};
+    state.party = [];
+    state.teamSourceGame = state.gameId;
+    state.teamBox = 0;
     state.dupesClause = true;
     encFilter = "all";
     encSearch = "";
@@ -1176,7 +1541,8 @@
     renderFeed();
     renderSummary();
     loading.hidden = true;
-    updateActiveChapter();
+    if (state.view === "team") renderTeamBuilder();
+    else updateActiveChapter();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 

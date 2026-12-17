@@ -892,11 +892,25 @@ def fetch_pokemon_meta(pokemon: dict[int, dict], game: dict) -> tuple[dict, dict
         if not sprite_path.exists():
             raw = fetch(data["sprites"]["front_default"], f"sprites/{pid}.png", binary=True)
             sprite_path.write_bytes(raw)
+        stat_names = {
+            "hp": "hp",
+            "attack": "atk",
+            "defense": "def",
+            "special-attack": "spa",
+            "special-defense": "spd",
+            "speed": "spe",
+        }
+        stats = {
+            stat_names[entry["stat"]["name"]]: entry["base_stat"]
+            for entry in data.get("stats", [])
+            if entry["stat"]["name"] in stat_names
+        }
         return {
             "id": pid,
             "slug": slug,
             "name": name or pretty_species(slug),
             "types": game["types"].get(slug, [t["type"]["name"] for t in data.get("types", [])]),
+            "stats": stats,
             "speciesId": species_id(data["species"]["url"]),
             "learnset": collect_learnset(data, game["version"]),
         }
@@ -986,6 +1000,7 @@ def fetch_pokemon_meta(pokemon: dict[int, dict], game: dict) -> tuple[dict, dict
             "id": info["id"],
             "name": info["name"],
             "types": info["types"],
+            "stats": info["stats"],
             "familyId": chain_id or info["speciesId"],
             "family": [name for name in chain_names if name in all_info],
             "learnset": [{"level": level, "move": move} for level, move in info["learnset"]],
