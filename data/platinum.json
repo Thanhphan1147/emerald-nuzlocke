@@ -103,7 +103,8 @@
         "route-203",
         "oreburgh-gate",
         "oreburgh-city",
-        "oreburgh-mine"
+        "oreburgh-mine",
+        "route-207"
       ]
     },
     {
@@ -211,7 +212,8 @@
         "eterna-forest",
         "old-chateau",
         "eterna-city",
-        "team-galactic-eterna-building"
+        "team-galactic-eterna-building",
+        "route-206"
       ]
     },
     {
@@ -430,6 +432,7 @@
         "route-215",
         "veilstone-city",
         "route-214",
+        "ruin-maniac-cave",
         "valor-lakefront",
         "lake-valor",
         "route-213",
@@ -704,6 +707,7 @@
         "route-217",
         "snowpoint-city",
         "snowpoint-temple",
+        "acuity-lakefront",
         "lake-acuity",
         "team-galactic-hq"
       ]
@@ -3363,12 +3367,200 @@
       "name": "Oreburgh City",
       "area": "Oreburgh City",
       "chapter": "ch1",
-      "areas": [],
+      "areas": [
+        "oreburgh-city-oreburgh-mining-museum",
+        "oreburgh-city-north-west-house"
+      ],
       "alt": "oreburgh-city.html",
-      "note": "Roark · Lv 14",
+      "note": "Roark · Lv 14 · fossil gifts & Abra trade",
       "optional": false,
       "filter": null,
-      "encounters": [],
+      "encounters": [
+        {
+          "slug": "abra",
+          "name": "Abra",
+          "id": 63,
+          "sprite": "assets/sprites/63.png",
+          "methods": [
+            "npc-trade"
+          ],
+          "methodLabels": [
+            "In-game trade"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 1,
+          "levelMax": 100,
+          "chance": 100,
+          "notes": [
+            "trade machop"
+          ],
+          "types": []
+        },
+        {
+          "slug": "aerodactyl",
+          "name": "Aerodactyl",
+          "id": 142,
+          "sprite": "assets/sprites/142.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item old amber"
+          ],
+          "types": []
+        },
+        {
+          "slug": "anorith",
+          "name": "Anorith",
+          "id": 347,
+          "sprite": "assets/sprites/347.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item claw fossil"
+          ],
+          "types": []
+        },
+        {
+          "slug": "cranidos",
+          "name": "Cranidos",
+          "id": 408,
+          "sprite": "assets/sprites/408.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item skull fossil"
+          ],
+          "types": []
+        },
+        {
+          "slug": "kabuto",
+          "name": "Kabuto",
+          "id": 140,
+          "sprite": "assets/sprites/140.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item dome fossil"
+          ],
+          "types": []
+        },
+        {
+          "slug": "lileep",
+          "name": "Lileep",
+          "id": 345,
+          "sprite": "assets/sprites/345.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item root fossil"
+          ],
+          "types": []
+        },
+        {
+          "slug": "omanyte",
+          "name": "Omanyte",
+          "id": 138,
+          "sprite": "assets/sprites/138.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item helix fossil"
+          ],
+          "types": []
+        },
+        {
+          "slug": "shieldon",
+          "name": "Shieldon",
+          "id": 410,
+          "sprite": "assets/sprites/410.png",
+          "methods": [
+            "gift"
+          ],
+          "methodLabels": [
+            "Gift"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 20,
+          "levelMax": 20,
+          "chance": 100,
+          "notes": [
+            "item armor fossil"
+          ],
+          "types": []
+        }
+      ],
       "items": {
         "key": [],
         "hidden": [
@@ -3482,7 +3674,7 @@
         "other": 7,
         "total": 10
       },
-      "encounterCount": 0,
+      "encounterCount": 8,
       "typeCounts": []
     },
     {
@@ -3636,6 +3828,530 @@
         "total": 5
       },
       "encounterCount": 3,
+      "typeCounts": []
+    },
+    {
+      "id": "route-207",
+      "name": "Route 207",
+      "area": "Route 207",
+      "chapter": "ch1",
+      "areas": [
+        "sinnoh-route-207-area"
+      ],
+      "alt": "route-207.html",
+      "note": "North of Oreburgh · needs Rock Smash",
+      "optional": false,
+      "filter": null,
+      "encounters": [
+        {
+          "slug": "munchlax",
+          "name": "Munchlax",
+          "id": 446,
+          "sprite": "assets/sprites/446.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 100,
+          "notes": [
+            "honey tree group c"
+          ],
+          "types": []
+        },
+        {
+          "slug": "burmy",
+          "name": "Burmy",
+          "id": 412,
+          "sprite": "assets/sprites/412.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 60,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "combee",
+          "name": "Combee",
+          "id": 415,
+          "sprite": "assets/sprites/415.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 60,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "cherubi",
+          "name": "Cherubi",
+          "id": 420,
+          "sprite": "assets/sprites/420.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 30,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "aipom",
+          "name": "Aipom",
+          "id": 190,
+          "sprite": "assets/sprites/190.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 25,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "wurmple",
+          "name": "Wurmple",
+          "id": 265,
+          "sprite": "assets/sprites/265.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 20,
+          "notes": [
+            "honey tree group a"
+          ],
+          "types": []
+        },
+        {
+          "slug": "heracross",
+          "name": "Heracross",
+          "id": 214,
+          "sprite": "assets/sprites/214.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 5,
+          "notes": [
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "machop",
+          "name": "Machop",
+          "id": 66,
+          "sprite": "assets/sprites/66.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 8,
+          "chance": 45,
+          "notes": [
+            "radar off",
+            "swarm no",
+            "time day"
+          ],
+          "types": []
+        },
+        {
+          "slug": "phanpy",
+          "name": "Phanpy",
+          "id": 231,
+          "sprite": "assets/sprites/231.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 7,
+          "chance": 40,
+          "notes": [
+            "swarm yes"
+          ],
+          "types": []
+        },
+        {
+          "slug": "ponyta",
+          "name": "Ponyta",
+          "id": 77,
+          "sprite": "assets/sprites/77.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 7,
+          "chance": 35,
+          "notes": [
+            "radar off",
+            "time day",
+            "time morning"
+          ],
+          "types": []
+        },
+        {
+          "slug": "geodude",
+          "name": "Geodude",
+          "id": 74,
+          "sprite": "assets/sprites/74.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 7,
+          "chance": 30,
+          "notes": [
+            "radar off",
+            "swarm no"
+          ],
+          "types": []
+        },
+        {
+          "slug": "stantler",
+          "name": "Stantler",
+          "id": 234,
+          "sprite": "assets/sprites/234.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 7,
+          "chance": 22,
+          "notes": [
+            "radar on"
+          ],
+          "types": []
+        },
+        {
+          "slug": "kricketot",
+          "name": "Kricketot",
+          "id": 401,
+          "sprite": "assets/sprites/401.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 6,
+          "chance": 20,
+          "notes": [
+            "time morning",
+            "time night"
+          ],
+          "types": []
+        },
+        {
+          "slug": "zubat",
+          "name": "Zubat",
+          "id": 41,
+          "sprite": "assets/sprites/41.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 5,
+          "levelMax": 5,
+          "chance": 10,
+          "notes": [
+            "time night"
+          ],
+          "types": []
+        }
+      ],
+      "items": {
+        "key": [
+          {
+            "name": "Dowsing Machine",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": true,
+            "locations": [
+              "Obtained from Lucas/Dawn"
+            ]
+          },
+          {
+            "name": "Vs. Seeker",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": true,
+            "locations": [
+              "Obtained from Lucas/Dawn"
+            ]
+          }
+        ],
+        "hidden": [
+          {
+            "name": "Great Ball",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "Five tiles west of the Mt. Coronet entrance"
+            ]
+          },
+          {
+            "name": "Poké Ball",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "On the empty tile in the northeast corner of the grass patch"
+            ]
+          },
+          {
+            "name": "Rare Candy",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "On the northwestern corner tile in the narrow cliff west of Hiker Kevin"
+            ]
+          },
+          {
+            "name": "Red Shard",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "Two tiles north and one east of the Timer Ball · Requires Strength, Surf, and Rock Climb. Due to a glitch, if the player picks up this Red Shard, they cannot also get the Red Shard in Wayward Cave."
+            ]
+          },
+          {
+            "name": "Revive",
+            "qty": 2,
+            "count": 2,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "Six tiles west and one north of the Trainer Tips sign near the Honey Tree",
+              "Two tiles west and one south of the northernmost tile of stairs south of the Mt. Coronet entrance"
+            ]
+          }
+        ],
+        "other": [
+          {
+            "name": "Bluk Berry",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the Berry tree in the soil to the northwest"
+            ]
+          },
+          {
+            "name": "Cheri Berry",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the Berry tree in the soil to the northwest"
+            ]
+          },
+          {
+            "name": "Dire Hit",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the cliff south of the wooden bridge"
+            ]
+          },
+          {
+            "name": "Iron",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the southeastern ledge, accessible from the higher exit from Mt. Coronet · Requires Surf and Rock Climb. In Platinum, it also requires Strength."
+            ]
+          },
+          {
+            "name": "Oran Berry",
+            "qty": 2,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the Berry trees in the soil to the northwest"
+            ]
+          },
+          {
+            "name": "Poké Ball",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "In the northwest part of the grass patch"
+            ]
+          },
+          {
+            "name": "Revive",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the cliff south of the wooden bridge"
+            ]
+          },
+          {
+            "name": "Super Potion",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Between the two air vents east of Camper Anthony and Picnicker Lauren"
+            ]
+          },
+          {
+            "name": "Timer Ball",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "South of the higher exit from Mt. Coronet · Requires Strength, Surf, and Rock Climb."
+            ]
+          }
+        ]
+      },
+      "itemCounts": {
+        "key": 2,
+        "hidden": 5,
+        "other": 9,
+        "total": 16
+      },
+      "encounterCount": 14,
       "typeCounts": []
     },
     {
@@ -8438,6 +9154,520 @@
         "total": 5
       },
       "encounterCount": 0,
+      "typeCounts": []
+    },
+    {
+      "id": "route-206",
+      "name": "Route 206",
+      "area": "Route 206",
+      "chapter": "ch2",
+      "areas": [
+        "sinnoh-route-206-area"
+      ],
+      "alt": "route-206.html",
+      "note": "Cycling Road · needs Bicycle",
+      "optional": false,
+      "filter": null,
+      "encounters": [
+        {
+          "slug": "munchlax",
+          "name": "Munchlax",
+          "id": 446,
+          "sprite": "assets/sprites/446.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 100,
+          "notes": [
+            "honey tree group c"
+          ],
+          "types": []
+        },
+        {
+          "slug": "burmy",
+          "name": "Burmy",
+          "id": 412,
+          "sprite": "assets/sprites/412.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 60,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "combee",
+          "name": "Combee",
+          "id": 415,
+          "sprite": "assets/sprites/415.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 60,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "cherubi",
+          "name": "Cherubi",
+          "id": 420,
+          "sprite": "assets/sprites/420.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 30,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "aipom",
+          "name": "Aipom",
+          "id": 190,
+          "sprite": "assets/sprites/190.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 25,
+          "notes": [
+            "honey tree group a",
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "wurmple",
+          "name": "Wurmple",
+          "id": 265,
+          "sprite": "assets/sprites/265.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 20,
+          "notes": [
+            "honey tree group a"
+          ],
+          "types": []
+        },
+        {
+          "slug": "heracross",
+          "name": "Heracross",
+          "id": 214,
+          "sprite": "assets/sprites/214.png",
+          "methods": [
+            "honey-tree"
+          ],
+          "methodLabels": [
+            "Honey Tree"
+          ],
+          "categories": [
+            "special"
+          ],
+          "category": "special",
+          "levelMin": 5,
+          "levelMax": 15,
+          "chance": 5,
+          "notes": [
+            "honey tree group b"
+          ],
+          "types": []
+        },
+        {
+          "slug": "larvitar",
+          "name": "Larvitar",
+          "id": 246,
+          "sprite": "assets/sprites/246.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 16,
+          "levelMax": 16,
+          "chance": 40,
+          "notes": [
+            "swarm yes"
+          ],
+          "types": []
+        },
+        {
+          "slug": "geodude",
+          "name": "Geodude",
+          "id": 74,
+          "sprite": "assets/sprites/74.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 16,
+          "levelMax": 18,
+          "chance": 30,
+          "notes": [
+            "radar off",
+            "swarm no"
+          ],
+          "types": []
+        },
+        {
+          "slug": "gligar",
+          "name": "Gligar",
+          "id": 207,
+          "sprite": "assets/sprites/207.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 16,
+          "levelMax": 18,
+          "chance": 30,
+          "notes": [
+            "radar off",
+            "time day",
+            "time morning"
+          ],
+          "types": []
+        },
+        {
+          "slug": "ponyta",
+          "name": "Ponyta",
+          "id": 77,
+          "sprite": "assets/sprites/77.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 16,
+          "levelMax": 17,
+          "chance": 30,
+          "notes": [
+            "swarm no",
+            "time day"
+          ],
+          "types": []
+        },
+        {
+          "slug": "baltoy",
+          "name": "Baltoy",
+          "id": 343,
+          "sprite": "assets/sprites/343.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 16,
+          "levelMax": 19,
+          "chance": 22,
+          "notes": [
+            "radar on"
+          ],
+          "types": []
+        },
+        {
+          "slug": "kricketune",
+          "name": "Kricketune",
+          "id": 402,
+          "sprite": "assets/sprites/402.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 17,
+          "levelMax": 18,
+          "chance": 20,
+          "notes": [
+            "time morning",
+            "time night"
+          ],
+          "types": []
+        },
+        {
+          "slug": "machop",
+          "name": "Machop",
+          "id": 66,
+          "sprite": "assets/sprites/66.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 17,
+          "levelMax": 19,
+          "chance": 20,
+          "notes": [
+            "radar off"
+          ],
+          "types": []
+        },
+        {
+          "slug": "zubat",
+          "name": "Zubat",
+          "id": 41,
+          "sprite": "assets/sprites/41.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 17,
+          "levelMax": 17,
+          "chance": 10,
+          "notes": [
+            "time night"
+          ],
+          "types": []
+        }
+      ],
+      "items": {
+        "key": [],
+        "hidden": [
+          {
+            "name": "Elixir",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "Three tiles east of the northeastern tile of the Honey Tree · Requires Cut."
+            ]
+          },
+          {
+            "name": "Ether",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "Three tiles east of the northeastern tile of the Honey Tree · Requires Cut."
+            ]
+          },
+          {
+            "name": "PP Up",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "East of the Cut tree south of the wooden bridge · Requires Cut."
+            ]
+          },
+          {
+            "name": "Potion",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "One tile east of the eastern grass tile in the southernmost row of the three-tile-high grass patch south of the Berry soil · Requires Cut."
+            ]
+          },
+          {
+            "name": "TinyMushroom",
+            "qty": 1,
+            "count": 1,
+            "hidden": true,
+            "key": false,
+            "locations": [
+              "One tile east of the eastern grass tile in the southernmost row of the three-tile-high grass patch south of the Berry soil · Requires Cut."
+            ]
+          }
+        ],
+        "other": [
+          {
+            "name": "Burn Heal",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Beneath the part of Cycling Road where the road splits · Requires Cut."
+            ]
+          },
+          {
+            "name": "Exp. Share",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Obtained from Lucas/Dawn's father in the northern gate · Only if the player has seen at least 35 Pokémon."
+            ]
+          },
+          {
+            "name": "Flag",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Obtained from a girl in the southern gate"
+            ]
+          },
+          {
+            "name": "Full Heal",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "East of the Cut tree south of the wooden bridge · Requires Cut."
+            ]
+          },
+          {
+            "name": "Poison Barb",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "North of the Berry soil · Requires Cut."
+            ]
+          },
+          {
+            "name": "Rawst Berry",
+            "qty": 2,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the Berry trees in the soil to the west · Requires Cut."
+            ]
+          },
+          {
+            "name": "Razz Berry",
+            "qty": 2,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "On the Berry trees in the soil southwest of the southern gate"
+            ]
+          },
+          {
+            "name": "Super Repel",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Northeast of the grassy area north of the Honey Tree · Requires Cut."
+            ]
+          }
+        ]
+      },
+      "itemCounts": {
+        "key": 0,
+        "hidden": 5,
+        "other": 8,
+        "total": 13
+      },
+      "encounterCount": 15,
       "typeCounts": []
     },
     {
@@ -15172,6 +16402,77 @@
         "total": 17
       },
       "encounterCount": 21,
+      "typeCounts": []
+    },
+    {
+      "id": "ruin-maniac-cave",
+      "name": "Ruin Maniac Cave",
+      "area": "Route 214",
+      "chapter": "ch4",
+      "areas": [
+        "ruin-maniac-cave-0-9-different-unown-caught",
+        "ruin-maniac-cave-10-25-different-unown-caught"
+      ],
+      "alt": null,
+      "note": "Optional · Unown tunnel",
+      "optional": true,
+      "filter": null,
+      "encounters": [
+        {
+          "slug": "geodude",
+          "name": "Geodude",
+          "id": 74,
+          "sprite": "assets/sprites/74.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 21,
+          "levelMax": 24,
+          "chance": 95,
+          "notes": [],
+          "types": []
+        },
+        {
+          "slug": "hippopotas",
+          "name": "Hippopotas",
+          "id": 449,
+          "sprite": "assets/sprites/449.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 22,
+          "levelMax": 25,
+          "chance": 10,
+          "notes": [],
+          "types": []
+        }
+      ],
+      "items": {
+        "key": [],
+        "hidden": [],
+        "other": []
+      },
+      "itemCounts": {
+        "key": 0,
+        "hidden": 0,
+        "other": 0,
+        "total": 0
+      },
+      "encounterCount": 2,
       "typeCounts": []
     },
     {
@@ -24439,6 +25740,180 @@
         "hidden": 1,
         "other": 3,
         "total": 4
+      },
+      "encounterCount": 5,
+      "typeCounts": []
+    },
+    {
+      "id": "acuity-lakefront",
+      "name": "Acuity Lakefront",
+      "area": "Acuity Lakefront",
+      "chapter": "ch6",
+      "areas": [
+        "acuity-lakefront-area"
+      ],
+      "alt": "acuity-lakefront.html",
+      "note": "Outside Lake Acuity",
+      "optional": false,
+      "filter": null,
+      "encounters": [
+        {
+          "slug": "snover",
+          "name": "Snover",
+          "id": 459,
+          "sprite": "assets/sprites/459.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 32,
+          "levelMax": 35,
+          "chance": 66,
+          "notes": [
+            "slot2 firered",
+            "slot2 leafgreen",
+            "slot2 none",
+            "slot2 ruby",
+            "slot2 sapphire",
+            "time day",
+            "time morning"
+          ],
+          "types": []
+        },
+        {
+          "slug": "sneasel",
+          "name": "Sneasel",
+          "id": 215,
+          "sprite": "assets/sprites/215.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 33,
+          "levelMax": 35,
+          "chance": 51,
+          "notes": [
+            "slot2 firered",
+            "slot2 leafgreen",
+            "slot2 none",
+            "slot2 ruby",
+            "slot2 sapphire",
+            "time day",
+            "time morning"
+          ],
+          "types": []
+        },
+        {
+          "slug": "swinub",
+          "name": "Swinub",
+          "id": 220,
+          "sprite": "assets/sprites/220.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 32,
+          "levelMax": 34,
+          "chance": 35,
+          "notes": [],
+          "types": []
+        },
+        {
+          "slug": "snorunt",
+          "name": "Snorunt",
+          "id": 361,
+          "sprite": "assets/sprites/361.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 32,
+          "levelMax": 33,
+          "chance": 20,
+          "notes": [
+            "time night"
+          ],
+          "types": []
+        },
+        {
+          "slug": "ursaring",
+          "name": "Ursaring",
+          "id": 217,
+          "sprite": "assets/sprites/217.png",
+          "methods": [
+            "walk"
+          ],
+          "methodLabels": [
+            "Walking"
+          ],
+          "categories": [
+            "walk"
+          ],
+          "category": "walk",
+          "levelMin": 35,
+          "levelMax": 35,
+          "chance": 8,
+          "notes": [
+            "slot2 emerald"
+          ],
+          "types": []
+        }
+      ],
+      "items": {
+        "key": [],
+        "hidden": [],
+        "other": [
+          {
+            "name": "Reaper Cloth",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "Near the entrance to Lake Acuity · Requires Rock Climb."
+            ]
+          },
+          {
+            "name": "Ultra Ball",
+            "qty": 1,
+            "count": 1,
+            "hidden": false,
+            "key": false,
+            "locations": [
+              "In the northeast area"
+            ]
+          }
+        ]
+      },
+      "itemCounts": {
+        "key": 0,
+        "hidden": 0,
+        "other": 2,
+        "total": 2
       },
       "encounterCount": 5,
       "typeCounts": []
@@ -34523,6 +35998,84 @@
         }
       ]
     },
+    "aerodactyl": {
+      "id": 142,
+      "name": "Aerodactyl",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "familyId": 71,
+      "family": [
+        "aerodactyl"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "fire-fang"
+        },
+        {
+          "level": 1,
+          "move": "ice-fang"
+        },
+        {
+          "level": 1,
+          "move": "scary-face"
+        },
+        {
+          "level": 1,
+          "move": "supersonic"
+        },
+        {
+          "level": 1,
+          "move": "thunder-fang"
+        },
+        {
+          "level": 1,
+          "move": "wing-attack"
+        },
+        {
+          "level": 9,
+          "move": "roar"
+        },
+        {
+          "level": 17,
+          "move": "agility"
+        },
+        {
+          "level": 25,
+          "move": "ancient-power"
+        },
+        {
+          "level": 33,
+          "move": "crunch"
+        },
+        {
+          "level": 41,
+          "move": "take-down"
+        },
+        {
+          "level": 49,
+          "move": "iron-head"
+        },
+        {
+          "level": 57,
+          "move": "hyper-beam"
+        },
+        {
+          "level": 65,
+          "move": "rock-slide"
+        },
+        {
+          "level": 73,
+          "move": "giga-impact"
+        }
+      ]
+    },
     "aggron": {
       "id": 306,
       "name": "Aggron",
@@ -35016,6 +36569,69 @@
         "minLevel": 30
       }
     },
+    "anorith": {
+      "id": 347,
+      "name": "Anorith",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "familyId": 177,
+      "family": [
+        "anorith",
+        "armaldo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 7,
+          "move": "mud-sport"
+        },
+        {
+          "level": 13,
+          "move": "water-gun"
+        },
+        {
+          "level": 19,
+          "move": "metal-claw"
+        },
+        {
+          "level": 25,
+          "move": "protect"
+        },
+        {
+          "level": 31,
+          "move": "ancient-power"
+        },
+        {
+          "level": 37,
+          "move": "fury-cutter"
+        },
+        {
+          "level": 43,
+          "move": "slash"
+        },
+        {
+          "level": 49,
+          "move": "rock-blast"
+        },
+        {
+          "level": 55,
+          "move": "crush-claw"
+        },
+        {
+          "level": 61,
+          "move": "x-scissor"
+        }
+      ]
+    },
     "arbok": {
       "id": 24,
       "name": "Arbok",
@@ -35313,6 +36929,82 @@
         "from": "spinarak",
         "trigger": "level-up",
         "minLevel": 22
+      }
+    },
+    "armaldo": {
+      "id": 348,
+      "name": "Armaldo",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "familyId": 177,
+      "family": [
+        "anorith",
+        "armaldo"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "mud-sport"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 1,
+          "move": "water-gun"
+        },
+        {
+          "level": 7,
+          "move": "mud-sport"
+        },
+        {
+          "level": 13,
+          "move": "water-gun"
+        },
+        {
+          "level": 19,
+          "move": "metal-claw"
+        },
+        {
+          "level": 25,
+          "move": "protect"
+        },
+        {
+          "level": 31,
+          "move": "ancient-power"
+        },
+        {
+          "level": 37,
+          "move": "fury-cutter"
+        },
+        {
+          "level": 46,
+          "move": "slash"
+        },
+        {
+          "level": 55,
+          "move": "rock-blast"
+        },
+        {
+          "level": 67,
+          "move": "crush-claw"
+        },
+        {
+          "level": 73,
+          "move": "x-scissor"
+        }
+      ],
+      "evolution": {
+        "from": "anorith",
+        "trigger": "level-up",
+        "minLevel": 40
       }
     },
     "aron": {
@@ -35626,6 +37318,77 @@
         }
       ]
     },
+    "baltoy": {
+      "id": 343,
+      "name": "Baltoy",
+      "types": [
+        "ground",
+        "psychic"
+      ],
+      "familyId": 175,
+      "family": [
+        "baltoy",
+        "claydol"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "confusion"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 5,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 11,
+          "move": "psybeam"
+        },
+        {
+          "level": 15,
+          "move": "rock-tomb"
+        },
+        {
+          "level": 19,
+          "move": "self-destruct"
+        },
+        {
+          "level": 25,
+          "move": "ancient-power"
+        },
+        {
+          "level": 31,
+          "move": "power-trick"
+        },
+        {
+          "level": 37,
+          "move": "sandstorm"
+        },
+        {
+          "level": 45,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 53,
+          "move": "earth-power"
+        },
+        {
+          "level": 61,
+          "move": "heal-block"
+        },
+        {
+          "level": 71,
+          "move": "explosion"
+        }
+      ]
+    },
     "banette": {
       "id": 354,
       "name": "Banette",
@@ -35783,6 +37546,82 @@
           "move": "fissure"
         }
       ]
+    },
+    "bastiodon": {
+      "id": 411,
+      "name": "Bastiodon",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "familyId": 212,
+      "family": [
+        "shieldon",
+        "bastiodon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "metal-sound"
+        },
+        {
+          "level": 1,
+          "move": "protect"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 1,
+          "move": "taunt"
+        },
+        {
+          "level": 6,
+          "move": "taunt"
+        },
+        {
+          "level": 10,
+          "move": "metal-sound"
+        },
+        {
+          "level": 15,
+          "move": "take-down"
+        },
+        {
+          "level": 19,
+          "move": "iron-defense"
+        },
+        {
+          "level": 24,
+          "move": "swagger"
+        },
+        {
+          "level": 28,
+          "move": "ancient-power"
+        },
+        {
+          "level": 30,
+          "move": "block"
+        },
+        {
+          "level": 36,
+          "move": "endure"
+        },
+        {
+          "level": 43,
+          "move": "metal-burst"
+        },
+        {
+          "level": 52,
+          "move": "iron-head"
+        }
+      ],
+      "evolution": {
+        "from": "shieldon",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "beautifly": {
       "id": 267,
@@ -37848,6 +39687,98 @@
         }
       ]
     },
+    "claydol": {
+      "id": 344,
+      "name": "Claydol",
+      "types": [
+        "ground",
+        "psychic"
+      ],
+      "familyId": 175,
+      "family": [
+        "baltoy",
+        "claydol"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "confusion"
+        },
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 1,
+          "move": "teleport"
+        },
+        {
+          "level": 3,
+          "move": "harden"
+        },
+        {
+          "level": 5,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 7,
+          "move": "mud-slap"
+        },
+        {
+          "level": 11,
+          "move": "psybeam"
+        },
+        {
+          "level": 15,
+          "move": "rock-tomb"
+        },
+        {
+          "level": 19,
+          "move": "self-destruct"
+        },
+        {
+          "level": 25,
+          "move": "ancient-power"
+        },
+        {
+          "level": 31,
+          "move": "power-trick"
+        },
+        {
+          "level": 36,
+          "move": "hyper-beam"
+        },
+        {
+          "level": 40,
+          "move": "sandstorm"
+        },
+        {
+          "level": 51,
+          "move": "cosmic-power"
+        },
+        {
+          "level": 62,
+          "move": "earth-power"
+        },
+        {
+          "level": 73,
+          "move": "heal-block"
+        },
+        {
+          "level": 86,
+          "move": "explosion"
+        }
+      ],
+      "evolution": {
+        "from": "baltoy",
+        "trigger": "level-up",
+        "minLevel": 36
+      }
+    },
     "clefable": {
       "id": 36,
       "name": "Clefable",
@@ -38223,6 +40154,144 @@
         {
           "level": 53,
           "move": "earth-power"
+        }
+      ]
+    },
+    "cradily": {
+      "id": 346,
+      "name": "Cradily",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "familyId": 176,
+      "family": [
+        "lileep",
+        "cradily"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "acid"
+        },
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 1,
+          "move": "ingrain"
+        },
+        {
+          "level": 8,
+          "move": "acid"
+        },
+        {
+          "level": 15,
+          "move": "ingrain"
+        },
+        {
+          "level": 22,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 29,
+          "move": "amnesia"
+        },
+        {
+          "level": 36,
+          "move": "ancient-power"
+        },
+        {
+          "level": 46,
+          "move": "gastro-acid"
+        },
+        {
+          "level": 56,
+          "move": "energy-ball"
+        },
+        {
+          "level": 66,
+          "move": "spit-up"
+        },
+        {
+          "level": 66,
+          "move": "stockpile"
+        },
+        {
+          "level": 66,
+          "move": "swallow"
+        },
+        {
+          "level": 76,
+          "move": "wring-out"
+        }
+      ],
+      "evolution": {
+        "from": "lileep",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
+    },
+    "cranidos": {
+      "id": 408,
+      "name": "Cranidos",
+      "types": [
+        "rock"
+      ],
+      "familyId": 211,
+      "family": [
+        "cranidos",
+        "rampardos"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "headbutt"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 6,
+          "move": "focus-energy"
+        },
+        {
+          "level": 10,
+          "move": "pursuit"
+        },
+        {
+          "level": 15,
+          "move": "take-down"
+        },
+        {
+          "level": 19,
+          "move": "scary-face"
+        },
+        {
+          "level": 24,
+          "move": "assurance"
+        },
+        {
+          "level": 28,
+          "move": "ancient-power"
+        },
+        {
+          "level": 33,
+          "move": "zen-headbutt"
+        },
+        {
+          "level": 37,
+          "move": "screech"
+        },
+        {
+          "level": 43,
+          "move": "head-smash"
         }
       ]
     },
@@ -39033,6 +41102,89 @@
           "move": "endeavor"
         }
       ]
+    },
+    "donphan": {
+      "id": 232,
+      "name": "Donphan",
+      "types": [
+        "ground"
+      ],
+      "familyId": 119,
+      "family": [
+        "phanpy",
+        "donphan"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "defense-curl"
+        },
+        {
+          "level": 1,
+          "move": "fire-fang"
+        },
+        {
+          "level": 1,
+          "move": "flail"
+        },
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "horn-attack"
+        },
+        {
+          "level": 1,
+          "move": "thunder-fang"
+        },
+        {
+          "level": 6,
+          "move": "rapid-spin"
+        },
+        {
+          "level": 10,
+          "move": "knock-off"
+        },
+        {
+          "level": 15,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "magnitude"
+        },
+        {
+          "level": 24,
+          "move": "slam"
+        },
+        {
+          "level": 25,
+          "move": "fury-attack"
+        },
+        {
+          "level": 31,
+          "move": "assurance"
+        },
+        {
+          "level": 39,
+          "move": "scary-face"
+        },
+        {
+          "level": 46,
+          "move": "earthquake"
+        },
+        {
+          "level": 54,
+          "move": "giga-impact"
+        }
+      ],
+      "evolution": {
+        "from": "phanpy",
+        "trigger": "level-up",
+        "minLevel": 25
+      }
     },
     "dragonair": {
       "id": 148,
@@ -42753,6 +44905,170 @@
         "minLevel": 42
       }
     },
+    "gligar": {
+      "id": 207,
+      "name": "Gligar",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "familyId": 104,
+      "family": [
+        "gligar",
+        "gliscor"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "poison-sting"
+        },
+        {
+          "level": 5,
+          "move": "sand-attack"
+        },
+        {
+          "level": 9,
+          "move": "harden"
+        },
+        {
+          "level": 12,
+          "move": "knock-off"
+        },
+        {
+          "level": 16,
+          "move": "quick-attack"
+        },
+        {
+          "level": 20,
+          "move": "fury-cutter"
+        },
+        {
+          "level": 23,
+          "move": "feint-attack"
+        },
+        {
+          "level": 27,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "slash"
+        },
+        {
+          "level": 34,
+          "move": "swords-dance"
+        },
+        {
+          "level": 38,
+          "move": "u-turn"
+        },
+        {
+          "level": 42,
+          "move": "x-scissor"
+        },
+        {
+          "level": 45,
+          "move": "guillotine"
+        }
+      ]
+    },
+    "gliscor": {
+      "id": 472,
+      "name": "Gliscor",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "familyId": 104,
+      "family": [
+        "gligar",
+        "gliscor"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "fire-fang"
+        },
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "ice-fang"
+        },
+        {
+          "level": 1,
+          "move": "knock-off"
+        },
+        {
+          "level": 1,
+          "move": "poison-jab"
+        },
+        {
+          "level": 1,
+          "move": "sand-attack"
+        },
+        {
+          "level": 1,
+          "move": "thunder-fang"
+        },
+        {
+          "level": 5,
+          "move": "sand-attack"
+        },
+        {
+          "level": 9,
+          "move": "harden"
+        },
+        {
+          "level": 12,
+          "move": "knock-off"
+        },
+        {
+          "level": 16,
+          "move": "quick-attack"
+        },
+        {
+          "level": 20,
+          "move": "fury-cutter"
+        },
+        {
+          "level": 23,
+          "move": "feint-attack"
+        },
+        {
+          "level": 27,
+          "move": "screech"
+        },
+        {
+          "level": 31,
+          "move": "night-slash"
+        },
+        {
+          "level": 34,
+          "move": "swords-dance"
+        },
+        {
+          "level": 38,
+          "move": "u-turn"
+        },
+        {
+          "level": 42,
+          "move": "x-scissor"
+        },
+        {
+          "level": 45,
+          "move": "guillotine"
+        }
+      ],
+      "evolution": {
+        "from": "gligar",
+        "trigger": "level-up",
+        "heldItem": "razor-fang",
+        "timeOfDay": "night"
+      }
+    },
     "gloom": {
       "id": 44,
       "name": "Gloom",
@@ -45456,6 +47772,157 @@
         "minLevel": 30
       }
     },
+    "kabuto": {
+      "id": 140,
+      "name": "Kabuto",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "familyId": 70,
+      "family": [
+        "kabuto",
+        "kabutops"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 6,
+          "move": "absorb"
+        },
+        {
+          "level": 11,
+          "move": "leer"
+        },
+        {
+          "level": 16,
+          "move": "mud-shot"
+        },
+        {
+          "level": 21,
+          "move": "sand-attack"
+        },
+        {
+          "level": 26,
+          "move": "endure"
+        },
+        {
+          "level": 31,
+          "move": "aqua-jet"
+        },
+        {
+          "level": 36,
+          "move": "mega-drain"
+        },
+        {
+          "level": 41,
+          "move": "metal-sound"
+        },
+        {
+          "level": 46,
+          "move": "ancient-power"
+        },
+        {
+          "level": 51,
+          "move": "wring-out"
+        }
+      ]
+    },
+    "kabutops": {
+      "id": 141,
+      "name": "Kabutops",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "familyId": 70,
+      "family": [
+        "kabuto",
+        "kabutops"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "absorb"
+        },
+        {
+          "level": 1,
+          "move": "feint"
+        },
+        {
+          "level": 1,
+          "move": "harden"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "scratch"
+        },
+        {
+          "level": 6,
+          "move": "absorb"
+        },
+        {
+          "level": 11,
+          "move": "leer"
+        },
+        {
+          "level": 16,
+          "move": "mud-shot"
+        },
+        {
+          "level": 21,
+          "move": "sand-attack"
+        },
+        {
+          "level": 26,
+          "move": "endure"
+        },
+        {
+          "level": 31,
+          "move": "aqua-jet"
+        },
+        {
+          "level": 36,
+          "move": "mega-drain"
+        },
+        {
+          "level": 40,
+          "move": "slash"
+        },
+        {
+          "level": 45,
+          "move": "metal-sound"
+        },
+        {
+          "level": 54,
+          "move": "ancient-power"
+        },
+        {
+          "level": 63,
+          "move": "wring-out"
+        },
+        {
+          "level": 72,
+          "move": "night-slash"
+        }
+      ],
+      "evolution": {
+        "from": "kabuto",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
+    },
     "kadabra": {
       "id": 64,
       "name": "Kadabra",
@@ -46456,6 +48923,74 @@
         }
       ]
     },
+    "larvitar": {
+      "id": 246,
+      "name": "Larvitar",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "familyId": 126,
+      "family": [
+        "larvitar",
+        "pupitar",
+        "tyranitar"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 5,
+          "move": "sandstorm"
+        },
+        {
+          "level": 10,
+          "move": "screech"
+        },
+        {
+          "level": 14,
+          "move": "rock-slide"
+        },
+        {
+          "level": 19,
+          "move": "scary-face"
+        },
+        {
+          "level": 23,
+          "move": "thrash"
+        },
+        {
+          "level": 28,
+          "move": "dark-pulse"
+        },
+        {
+          "level": 32,
+          "move": "payback"
+        },
+        {
+          "level": 37,
+          "move": "crunch"
+        },
+        {
+          "level": 41,
+          "move": "earthquake"
+        },
+        {
+          "level": 46,
+          "move": "stone-edge"
+        },
+        {
+          "level": 50,
+          "move": "hyper-beam"
+        }
+      ]
+    },
     "leafeon": {
       "id": 470,
       "name": "Leafeon",
@@ -46829,6 +49364,73 @@
         },
         {
           "level": 53,
+          "move": "wring-out"
+        }
+      ]
+    },
+    "lileep": {
+      "id": 345,
+      "name": "Lileep",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "familyId": 176,
+      "family": [
+        "lileep",
+        "cradily"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "astonish"
+        },
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 8,
+          "move": "acid"
+        },
+        {
+          "level": 15,
+          "move": "ingrain"
+        },
+        {
+          "level": 22,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 29,
+          "move": "amnesia"
+        },
+        {
+          "level": 36,
+          "move": "gastro-acid"
+        },
+        {
+          "level": 43,
+          "move": "ancient-power"
+        },
+        {
+          "level": 50,
+          "move": "energy-ball"
+        },
+        {
+          "level": 57,
+          "move": "spit-up"
+        },
+        {
+          "level": 57,
+          "move": "stockpile"
+        },
+        {
+          "level": 57,
+          "move": "swallow"
+        },
+        {
+          "level": 64,
           "move": "wring-out"
         }
       ]
@@ -51643,6 +54245,153 @@
         }
       ]
     },
+    "omanyte": {
+      "id": 138,
+      "name": "Omanyte",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "familyId": 69,
+      "family": [
+        "omanyte",
+        "omastar"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 1,
+          "move": "withdraw"
+        },
+        {
+          "level": 7,
+          "move": "bite"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 16,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "leer"
+        },
+        {
+          "level": 25,
+          "move": "mud-shot"
+        },
+        {
+          "level": 28,
+          "move": "brine"
+        },
+        {
+          "level": 34,
+          "move": "protect"
+        },
+        {
+          "level": 37,
+          "move": "ancient-power"
+        },
+        {
+          "level": 43,
+          "move": "tickle"
+        },
+        {
+          "level": 46,
+          "move": "rock-blast"
+        },
+        {
+          "level": 52,
+          "move": "hydro-pump"
+        }
+      ]
+    },
+    "omastar": {
+      "id": 139,
+      "name": "Omastar",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "familyId": 69,
+      "family": [
+        "omanyte",
+        "omastar"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "constrict"
+        },
+        {
+          "level": 1,
+          "move": "withdraw"
+        },
+        {
+          "level": 7,
+          "move": "bite"
+        },
+        {
+          "level": 10,
+          "move": "water-gun"
+        },
+        {
+          "level": 16,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "leer"
+        },
+        {
+          "level": 25,
+          "move": "mud-shot"
+        },
+        {
+          "level": 28,
+          "move": "brine"
+        },
+        {
+          "level": 34,
+          "move": "protect"
+        },
+        {
+          "level": 37,
+          "move": "ancient-power"
+        },
+        {
+          "level": 40,
+          "move": "spike-cannon"
+        },
+        {
+          "level": 48,
+          "move": "tickle"
+        },
+        {
+          "level": 56,
+          "move": "rock-blast"
+        },
+        {
+          "level": 67,
+          "move": "hydro-pump"
+        }
+      ],
+      "evolution": {
+        "from": "omanyte",
+        "trigger": "level-up",
+        "minLevel": 40
+      }
+    },
     "onix": {
       "id": 95,
       "name": "Onix",
@@ -52150,6 +54899,72 @@
         "trigger": "level-up",
         "minLevel": 28
       }
+    },
+    "phanpy": {
+      "id": 231,
+      "name": "Phanpy",
+      "types": [
+        "ground"
+      ],
+      "familyId": 119,
+      "family": [
+        "phanpy",
+        "donphan"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "defense-curl"
+        },
+        {
+          "level": 1,
+          "move": "growl"
+        },
+        {
+          "level": 1,
+          "move": "odor-sleuth"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "flail"
+        },
+        {
+          "level": 10,
+          "move": "take-down"
+        },
+        {
+          "level": 15,
+          "move": "rollout"
+        },
+        {
+          "level": 19,
+          "move": "natural-gift"
+        },
+        {
+          "level": 24,
+          "move": "slam"
+        },
+        {
+          "level": 28,
+          "move": "endure"
+        },
+        {
+          "level": 33,
+          "move": "charm"
+        },
+        {
+          "level": 37,
+          "move": "last-resort"
+        },
+        {
+          "level": 42,
+          "move": "double-edge"
+        }
+      ]
     },
     "pichu": {
       "id": 172,
@@ -53820,6 +56635,87 @@
         }
       ]
     },
+    "pupitar": {
+      "id": 247,
+      "name": "Pupitar",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "familyId": 126,
+      "family": [
+        "larvitar",
+        "pupitar",
+        "tyranitar"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "sandstorm"
+        },
+        {
+          "level": 1,
+          "move": "screech"
+        },
+        {
+          "level": 5,
+          "move": "sandstorm"
+        },
+        {
+          "level": 10,
+          "move": "screech"
+        },
+        {
+          "level": 14,
+          "move": "rock-slide"
+        },
+        {
+          "level": 19,
+          "move": "scary-face"
+        },
+        {
+          "level": 23,
+          "move": "thrash"
+        },
+        {
+          "level": 28,
+          "move": "dark-pulse"
+        },
+        {
+          "level": 34,
+          "move": "payback"
+        },
+        {
+          "level": 41,
+          "move": "crunch"
+        },
+        {
+          "level": 47,
+          "move": "earthquake"
+        },
+        {
+          "level": 54,
+          "move": "stone-edge"
+        },
+        {
+          "level": 60,
+          "move": "hyper-beam"
+        }
+      ],
+      "evolution": {
+        "from": "larvitar",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
+    },
     "quagsire": {
       "id": 195,
       "name": "Quagsire",
@@ -54085,6 +56981,73 @@
           "move": "dream-eater"
         }
       ]
+    },
+    "rampardos": {
+      "id": 409,
+      "name": "Rampardos",
+      "types": [
+        "rock"
+      ],
+      "familyId": 211,
+      "family": [
+        "cranidos",
+        "rampardos"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "headbutt"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 6,
+          "move": "focus-energy"
+        },
+        {
+          "level": 10,
+          "move": "pursuit"
+        },
+        {
+          "level": 15,
+          "move": "take-down"
+        },
+        {
+          "level": 19,
+          "move": "scary-face"
+        },
+        {
+          "level": 24,
+          "move": "assurance"
+        },
+        {
+          "level": 28,
+          "move": "ancient-power"
+        },
+        {
+          "level": 30,
+          "move": "endeavor"
+        },
+        {
+          "level": 36,
+          "move": "zen-headbutt"
+        },
+        {
+          "level": 43,
+          "move": "screech"
+        },
+        {
+          "level": 52,
+          "move": "head-smash"
+        }
+      ],
+      "evolution": {
+        "from": "cranidos",
+        "trigger": "level-up",
+        "minLevel": 30
+      }
     },
     "rapidash": {
       "id": 78,
@@ -56461,6 +59424,65 @@
         }
       ]
     },
+    "shieldon": {
+      "id": 410,
+      "name": "Shieldon",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "familyId": 212,
+      "family": [
+        "shieldon",
+        "bastiodon"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "protect"
+        },
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 6,
+          "move": "taunt"
+        },
+        {
+          "level": 10,
+          "move": "metal-sound"
+        },
+        {
+          "level": 15,
+          "move": "take-down"
+        },
+        {
+          "level": 19,
+          "move": "iron-defense"
+        },
+        {
+          "level": 24,
+          "move": "swagger"
+        },
+        {
+          "level": 28,
+          "move": "ancient-power"
+        },
+        {
+          "level": 33,
+          "move": "endure"
+        },
+        {
+          "level": 37,
+          "move": "metal-burst"
+        },
+        {
+          "level": 43,
+          "move": "iron-head"
+        }
+      ]
+    },
     "shiftry": {
       "id": 275,
       "name": "Shiftry",
@@ -58468,6 +61490,75 @@
         {
           "level": 48,
           "move": "bounce"
+        }
+      ]
+    },
+    "stantler": {
+      "id": 234,
+      "name": "Stantler",
+      "types": [
+        "normal"
+      ],
+      "familyId": 120,
+      "family": [
+        "stantler"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "tackle"
+        },
+        {
+          "level": 3,
+          "move": "leer"
+        },
+        {
+          "level": 7,
+          "move": "astonish"
+        },
+        {
+          "level": 10,
+          "move": "hypnosis"
+        },
+        {
+          "level": 13,
+          "move": "stomp"
+        },
+        {
+          "level": 16,
+          "move": "sand-attack"
+        },
+        {
+          "level": 21,
+          "move": "take-down"
+        },
+        {
+          "level": 23,
+          "move": "confuse-ray"
+        },
+        {
+          "level": 27,
+          "move": "calm-mind"
+        },
+        {
+          "level": 33,
+          "move": "role-play"
+        },
+        {
+          "level": 38,
+          "move": "zen-headbutt"
+        },
+        {
+          "level": 43,
+          "move": "imprison"
+        },
+        {
+          "level": 49,
+          "move": "captivate"
+        },
+        {
+          "level": 53,
+          "move": "me-first"
         }
       ]
     },
@@ -60544,6 +63635,99 @@
           "move": "leaf-storm"
         }
       ]
+    },
+    "tyranitar": {
+      "id": 248,
+      "name": "Tyranitar",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "familyId": 126,
+      "family": [
+        "larvitar",
+        "pupitar",
+        "tyranitar"
+      ],
+      "learnset": [
+        {
+          "level": 1,
+          "move": "bite"
+        },
+        {
+          "level": 1,
+          "move": "fire-fang"
+        },
+        {
+          "level": 1,
+          "move": "ice-fang"
+        },
+        {
+          "level": 1,
+          "move": "leer"
+        },
+        {
+          "level": 1,
+          "move": "sandstorm"
+        },
+        {
+          "level": 1,
+          "move": "screech"
+        },
+        {
+          "level": 1,
+          "move": "thunder-fang"
+        },
+        {
+          "level": 5,
+          "move": "sandstorm"
+        },
+        {
+          "level": 10,
+          "move": "screech"
+        },
+        {
+          "level": 14,
+          "move": "rock-slide"
+        },
+        {
+          "level": 19,
+          "move": "scary-face"
+        },
+        {
+          "level": 23,
+          "move": "thrash"
+        },
+        {
+          "level": 28,
+          "move": "dark-pulse"
+        },
+        {
+          "level": 34,
+          "move": "payback"
+        },
+        {
+          "level": 41,
+          "move": "crunch"
+        },
+        {
+          "level": 47,
+          "move": "earthquake"
+        },
+        {
+          "level": 54,
+          "move": "stone-edge"
+        },
+        {
+          "level": 70,
+          "move": "hyper-beam"
+        }
+      ],
+      "evolution": {
+        "from": "pupitar",
+        "trigger": "level-up",
+        "minLevel": 55
+      }
     },
     "tyrogue": {
       "id": 236,
@@ -66536,5 +69720,5 @@
       "url": "https://github.com/PokeAPI/sprites"
     }
   ],
-  "generatedAt": "2026-12-16"
+  "generatedAt": "2026-12-17"
 }
