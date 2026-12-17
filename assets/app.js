@@ -248,14 +248,34 @@
   }
 
   function renderLearnset(slug, options = {}) {
-    const speciesMap = (state.data && state.data.species) || {};
+    const data = options.data || state.data;
+    const speciesMap = (data && data.species) || {};
     const species = speciesMap[slug];
     if (!species || !Array.isArray(species.learnset) || !species.learnset.length) return "";
-    const stages = speciesFamily(slug)
+    const openAttr = options.open ? " open" : "";
+
+    if (options.singleStage) {
+      const evoText = evolutionConditionText(species.evolution);
+      return `<details class="learnset-panel"${openAttr}>
+      <summary><span>Level-up learnset</span><span class="learnset-count">${species.learnset.length} moves</span></summary>
+      <div class="learnset-stages">
+        <section class="learnset-stage is-current">
+          <header class="learnset-stage-head">
+            <img class="sprite" src="assets/sprites/${species.id}.png" alt="" width="30" height="30" loading="lazy">
+            <span class="learnset-stage-name">${escapeHtml(species.name)}</span>
+            <span class="type-pills">${typePills(species.types)}</span>
+          </header>
+          ${evoText ? `<p class="learnset-stage-evo">${escapeHtml(evoText)}</p>` : ""}
+          <div class="learnset-list">${renderMoveRows(species.learnset)}</div>
+        </section>
+      </div>
+    </details>`;
+    }
+
+    const stages = speciesFamily(slug, speciesMap)
       .map((member) => speciesMap[member])
       .filter((member) => member && Array.isArray(member.learnset) && member.learnset.length);
 
-    const openAttr = options.open ? " open" : "";
     if (stages.length <= 1) {
       return `<details class="learnset-panel"${openAttr}>
       <summary><span>Level-up learnset</span><span class="learnset-count">${species.learnset.length} moves</span></summary>
@@ -285,8 +305,9 @@
     </details>`;
   }
 
-  function speciesFamily(slug) {
-    const species = state.data && state.data.species ? state.data.species[slug] : null;
+  function speciesFamily(slug, speciesMap) {
+    const map = speciesMap || (state.data && state.data.species) || {};
+    const species = map[slug] || null;
     return species && Array.isArray(species.family) && species.family.length ? species.family : [slug];
   }
 
@@ -1299,7 +1320,7 @@
       </section>
       <section class="team-block">
         <p class="eyebrow">Moves · level-up</p>
-        ${renderLearnset(teamDetailSlug, { open: true })}
+        ${renderLearnset(teamDetailSlug, { open: true, singleStage: true, data })}
       </section>
     </div>`;
   }
