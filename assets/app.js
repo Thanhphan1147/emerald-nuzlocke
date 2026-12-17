@@ -1024,7 +1024,7 @@
 
   async function ensureDataset(gameId) {
     if (datasetCache[gameId]) return datasetCache[gameId];
-    const response = await fetch(GAME_CONFIGS[gameId].data);
+    const response = await fetch(GAME_CONFIGS[gameId].data, { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     datasetCache[gameId] = data;
@@ -1503,7 +1503,7 @@
     const loading = $("#appLoading");
     $("#loadingLabel").textContent = config.loading;
     loading.hidden = false;
-    const response = await fetch(config.data);
+    const response = await fetch(config.data, { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
 
